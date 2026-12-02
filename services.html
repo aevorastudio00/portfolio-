@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#D4AF37">
+  <meta name="description" content="Core services offered by Aevora Studios — web development, e-commerce, WordPress, UI/UX design, SEO, and launch support.">
+  <title>Services — Aevora Studios</title>
+  <link rel="icon" href="assets/images/favicon.png" type="image/png" sizes="192x192">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="portfolio-sections.css">
+  <link rel="stylesheet" href="footer.css">
+</head>
+<body>
+  <nav class="site-navbar" aria-label="Main navigation">
+    <a class="logo" href="index.html" aria-label="Aevora Studios home"><img src="assets/images/ae.webp" alt=""><span>Aevora Studios</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="services.html" class="active" aria-current="page">Services</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a class="nav-cta" href="contact.html">Let's Talk</a>
+    <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+  </nav>
+
+  <main class="page-main">
+    <section class="section-wrap">
+      <div class="page-header">
+        <div class="eyebrow">What we do</div>
+        <h1 class="page-title">Core <span>Services</span></h1>
+        <p class="page-subtitle">From concept to deployment — full-spectrum digital services crafted for businesses that care about quality.</p>
+      </div>
+
+      <section class="services-catalog" data-services-cards aria-label="Services offered"></section>
+
+      <div class="services-feature-banner" style="margin-top:3rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:1.5rem;align-items:center;background:#F8FAFC;border:1px solid var(--border);border-radius:18px;padding:clamp(1.25rem,3vw,2rem);">
+        <div>
+          <div class="eyebrow" style="margin-bottom:0.65rem;">Built for real businesses</div>
+          <h2 class="page-title" style="font-size:clamp(1.65rem,3vw,2.35rem);margin-bottom:0.75rem;">Strategy, design,<br><span>development, and launch.</span></h2>
+          <p class="page-subtitle" style="max-width:580px;">Every service is planned around usability, performance, maintainability, and your long-term growth.</p>
+        </div>
+        <img src="assets/images/aevora-development.webp" alt="Modern web development workspace" style="width:100%;height:260px;object-fit:cover;border-radius:14px;" loading="lazy" decoding="async">
+      </div>
+
+      <div class="services-workflow" style="margin-top:4rem;">
+        <div class="eyebrow">A clear process</div>
+        <h2 class="page-title" style="font-size:clamp(1.8rem,3.5vw,2.6rem);margin-top:0.5rem;">Development <span>Workflow</span></h2>
+        <div class="workflow-grid" style="margin-top:1.5rem;">
+          <article class="workflow-card workflow-step--discover">
+            <div class="workflow-card-top">
+              <span class="workflow-icon" aria-hidden="true"><i class="fa-solid fa-compass"></i></span>
+              <span class="workflow-index">01</span>
+            </div>
+            <span class="workflow-step-label">01 / DISCOVERY</span>
+            <h3>Start with the right questions</h3>
+            <p>We learn about your goals, audience, and requirements before settling on the right solution.</p>
+          </article>
+          <article class="workflow-card workflow-step--plan">
+            <div class="workflow-card-top">
+              <span class="workflow-icon" aria-hidden="true"><i class="fa-solid fa-diagram-project"></i></span>
+              <span class="workflow-index">02</span>
+            </div>
+            <span class="workflow-step-label">02 / ARCHITECTURE</span>
+            <h3>Plan for the right foundation</h3>
+            <p>We shape the structure, design direction, and feature plan around the people using the product.</p>
+          </article>
+          <article class="workflow-card workflow-step--build">
+            <div class="workflow-card-top">
+              <span class="workflow-icon" aria-hidden="true"><i class="fa-solid fa-code"></i></span>
+              <span class="workflow-index">03</span>
+            </div>
+            <span class="workflow-step-label">03 / BUILD</span>
+            <h3>Build with care</h3>
+            <p>We develop responsive pages and useful features, sharing progress so the work stays aligned.</p>
+          </article>
+          <article class="workflow-card workflow-step--launch">
+            <div class="workflow-card-top">
+              <span class="workflow-icon" aria-hidden="true"><i class="fa-solid fa-rocket"></i></span>
+              <span class="workflow-index">04</span>
+            </div>
+            <span class="workflow-step-label">04 / DEPLOY</span>
+            <h3>Test, launch, and improve</h3>
+            <p>We check the experience across devices, refine the details, and prepare for a confident launch.</p>
+          </article>
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-about">
+        <a class="footer-brand" href="index.html"><img src="assets/images/ae.webp" alt=""><span>Aevora Studios</span></a>
+        <p class="footer-description">Thoughtful websites and digital experiences built with clean design, dependable code, and measurable business goals.</p>
+        <div class="footer-socials" aria-label="Social profiles">
+          <a class="footer-social-link" href="https://www.linkedin.com/in/aevora-studio-879459431" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+          <a class="footer-social-link" href="https://www.instagram.com/aevorastudiopk/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+          <a class="footer-social-link" href="https://www.facebook.com/profile.php?id=61593982582330" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+        </div>
+      </div>
+      <div class="footer-column">
+        <h2 class="footer-heading">Explore</h2>
+        <div class="footer-links" role="navigation" aria-label="Footer navigation">
+          <a href="about.html">About</a><a href="services.html">Services</a><a href="projects.html">Projects</a>
+          <a href="skills.html">Skills</a><a href="contact.html">Contact</a>
+        </div>
+      </div>
+      <div class="footer-column">
+        <h2 class="footer-heading">Get in touch</h2>
+        <p class="footer-note">Available for thoughtful digital projects, wherever you're based.</p>
+        <address class="footer-contact">
+          <a href="mailto:infoaevora00@gmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i><span>infoaevora00@gmail.com</span></a>
+          <a href="tel:+923172807217"><i class="fa-solid fa-phone" aria-hidden="true"></i><span>+92 317 2807217</span></a>
+          <a href="contact.html"><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>Karachi, Pakistan</span></a>
+        </address>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Aevora Studios. Crafted with care in Karachi, Pakistan.</span>
+      <a class="footer-cta" href="contact.html">Start a project <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+    </div>
+  </footer>
+  <script>
+    const navToggle=document.getElementById('navToggle'),navLinks=document.getElementById('navLinks');
+    navToggle?.setAttribute('aria-expanded','false');
+    navToggle?.addEventListener('click',()=>{const open=navLinks.classList.toggle('open');navToggle.setAttribute('aria-expanded',String(open));});
+  </script>
+  <script src="services-data.js"></script>
+  <script src="services-cards.js"></script>
+</body>
+</html>

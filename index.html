@@ -4,19 +4,19 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#F8F9FA">
+  <meta name="theme-color" content="#D4AF37">
   <meta name="robots" content="index, follow">
-  <meta name="author" content="Aevora Studio">
-  <meta name="keywords" content="Aevora Studio, web developer Karachi, MERN developer, WordPress developer, Shopify developer, Python developer">
+  <meta name="author" content="Aevora Studios">
+  <meta name="keywords" content="Aevora Studios, web developer Karachi, MERN developer, WordPress developer, Shopify developer, Python developer">
   <meta name="description"
     content="Full-stack web developer specializing in MERN stack, WordPress, and custom Python solutions for scalable, high-performance web applications.">
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Aevora Studio">
-  <meta property="og:title" content="Aevora Studio — Web Development & Digital Experiences">
+  <meta property="og:site_name" content="Aevora Studios">
+  <meta property="og:title" content="Aevora Studios — Web Development & Digital Experiences">
   <meta property="og:description" content="Custom websites, Shopify stores, WordPress solutions, and full-stack web applications built in Karachi, Pakistan.">
   <meta property="og:image" content="assets/images/favicon.png">
   <meta name="twitter:card" content="summary_large_image">
-  <title>Aevora Studio — Web Developer in Karachi</title>
+  <title>Aevora Studios — Web Developer in Karachi</title>
   <link rel="icon" href="assets/images/favicon.png" type="image/png" sizes="192x192">
   <link rel="apple-touch-icon" href="assets/images/favicon.png">
   <link rel="preconnect" href="https://s.wordpress.com" crossorigin>
@@ -31,7 +31,7 @@
     {
       "@context": "https://schema.org",
       "@type": "ProfessionalService",
-      "name": "Aevora Studio",
+      "name": "Aevora Studios",
       "description": "Web development studio specializing in MERN, WordPress, Shopify, and Python solutions.",
       "email": "infoaevora00@gmail.com",
       "telephone": "+92-317-2807217",
@@ -136,6 +136,104 @@
 
     nav ul a:hover {
       color: var(--blue);
+    }
+
+    .global-reach-v2 {
+      position: relative;
+      width: 100%;
+      max-width: 460px;
+      margin: 0 auto;
+      height: 390px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: visible;
+      background: transparent;
+    }
+
+    #globeCanvas {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      z-index: 2;
+      width: 300px;
+      height: 300px;
+    }
+
+    .globe-service-labels {
+      position: absolute;
+      inset: 0;
+      z-index: 10;
+      pointer-events: none;
+    }
+
+    .gsv-label {
+      position: absolute;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.36rem 0.78rem;
+      border: 1px solid rgba(15, 23, 42, 0.14);
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.94);
+      color: #0F172A;
+      font-family: var(--font-head);
+      font-size: 0.75rem;
+      font-weight: 600;
+      white-space: nowrap;
+      letter-spacing: 0.01em;
+      box-shadow: 0 6px 16px rgba(15, 23, 42, 0.08);
+    }
+
+    .gsv-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .gsv-arrow {
+      font-size: 0.7rem;
+      color: #0284C7;
+      opacity: 0.85;
+      margin-left: 2px;
+    }
+
+    .gsv-top          { top: 4%; left: 50%; transform: translateX(-50%); }
+    .gsv-left         { top: 38%; left: 2%; }
+    .gsv-right        { top: 38%; right: 2%; }
+    .gsv-bottom-left  { bottom: 13%; left: 6%; }
+    .gsv-bottom-right { bottom: 13%; right: 6%; }
+
+    .gsv-worldwide-label {
+      position: absolute;
+      bottom: 4px;
+      left: 50%;
+      transform: translateX(-50%);
+      color: #475569;
+      font-size: 0.72rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      white-space: nowrap;
+      z-index: 10;
+    }
+
+    .gsv-worldwide-label strong {
+      color: #0F172A;
+      font-weight: 700;
+      text-transform: none;
+      letter-spacing: 0;
+    }
+
+    @media (max-width: 560px) {
+      .global-reach-v2 { height: 350px; }
+      #globeCanvas { width: 250px !important; height: 250px !important; }
+      .gsv-label { padding: 0.3rem 0.62rem; font-size: 0.68rem; }
+      .gsv-left { left: 0; }
+      .gsv-right { right: 0; }
+      .gsv-bottom-left { left: 2%; }
+      .gsv-bottom-right { right: 2%; }
     }
 
     .nav-dropdown {
@@ -621,145 +719,6 @@
     /* PROJECTS */
     #projects {
       background: var(--surface);
-    }
-
-    #demos {
-      background: var(--bg);
-    }
-
-    .demos-heading {
-      max-width: 680px;
-      margin-bottom: 2rem;
-    }
-
-    .demos-intro {
-      max-width: 580px;
-      margin-top: 0.8rem;
-      color: var(--muted);
-      font-size: 0.92rem;
-      line-height: 1.75;
-    }
-
-    .demo-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
-      gap: 1.2rem;
-    }
-
-    .demo-card {
-      overflow: hidden;
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      background: var(--card);
-      box-shadow: none;
-      transition: transform 0.2s ease, border-color 0.2s ease;
-    }
-
-    .demo-card:hover {
-      transform: translateY(-4px);
-      border-color: var(--blue);
-      box-shadow: none;
-    }
-
-    .demo-preview {
-      position: relative;
-      display: flex;
-      aspect-ratio: 1.45 / 1;
-      align-items: flex-end;
-      justify-content: space-between;
-      overflow: hidden;
-      border-bottom: 1px solid var(--border);
-      background: var(--surface);
-    }
-
-    .demo-preview-image {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: top center;
-      transition: none;
-    }
-
-    .demo-card:hover .demo-preview-image { transform: none; }
-    .demo-preview--beauty,
-    .demo-preview--food,
-    .demo-preview--health,
-    .demo-preview--build,
-    .demo-preview--moto { background: var(--surface); }
-
-    .demo-content {
-      padding: 1.25rem 1.3rem 1.35rem;
-    }
-
-    .demo-actions {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 0.7rem;
-    }
-
-    .demo-category {
-      color: var(--blue);
-      font-size: 0.68rem;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-    }
-
-    .demo-title {
-      margin: 0.55rem 0 0.45rem;
-      color: var(--white);
-      font-family: var(--font-head);
-      font-size: 1.15rem;
-      font-weight: 700;
-    }
-
-    .demo-description {
-      min-height: 3.4em;
-      margin-bottom: 1rem;
-      color: var(--muted);
-      font-size: 0.84rem;
-      line-height: 1.7;
-    }
-
-    .demo-link {
-      display: inline-flex;
-      min-height: 42px;
-      align-items: center;
-      justify-content: center;
-      padding: 0.65rem 1rem;
-      border: 1px solid transparent;
-      border-radius: 9px;
-      background: var(--blue);
-      color: var(--bg);
-      font-size: 0.78rem;
-      font-weight: 700;
-      text-decoration: none;
-      transition: background 0.2s, transform 0.2s;
-    }
-
-    .demo-link:hover {
-      transform: translateY(-2px);
-      background: var(--cyan);
-    }
-
-    .demo-link:focus-visible {
-      outline: 2px solid var(--cyan);
-      outline-offset: 3px;
-    }
-
-    .demo-contact-link {
-      color: var(--muted);
-      font-size: 0.75rem;
-      font-weight: 600;
-      text-decoration: none;
-      transition: color 0.2s;
-    }
-
-    .demo-contact-link:hover {
-      color: var(--blue);
     }
 
     .projects-heading {
@@ -1459,10 +1418,6 @@
         display: none;
       }
 
-      nav ul > li.nav-demos {
-        display: list-item;
-      }
-
       .nav-dropdown summary {
         font-size: 0.68rem;
       }
@@ -1571,7 +1526,6 @@
 
     .nav-btn,
     .btn-primary,
-    .demo-link,
     .project-link.live {
       background: var(--blue);
       color: var(--bg);
@@ -1580,7 +1534,6 @@
 
     .nav-btn:hover,
     .btn-primary:hover,
-    .demo-link:hover,
     .project-link.live:hover {
       background: #E5C65A;
       color: var(--bg);
@@ -1612,7 +1565,6 @@
     }
 
     .skill-card,
-    .demo-card,
     .project-card,
     .exp-card,
     .stack-panel,
@@ -1623,13 +1575,11 @@
     }
 
     .skill-card,
-    .demo-card,
     .project-card {
       transition: transform 0.2s ease, border-color 0.2s ease;
     }
 
     .skill-card:hover,
-    .demo-card:hover,
     .project-card:hover {
       transform: translateY(-4px);
       border-color: var(--blue);
@@ -1640,18 +1590,15 @@
       transform-style: flat;
     }
 
-    .project-image,
-    .demo-preview-image {
+    .project-image {
       transition: none;
     }
 
-    .project-card:hover .project-image,
-    .demo-card:hover .demo-preview-image {
+    .project-card:hover .project-image {
       transform: none;
     }
 
-    .project-media,
-    .demo-preview {
+    .project-media {
       background-color: var(--surface);
     }
 
@@ -1751,6 +1698,8 @@
         font-size: clamp(2.35rem, 8vw, 3.6rem);
         letter-spacing: -0.045em;
       }
+      footer .footer-inner { grid-template-columns: 1fr; gap: 1.75rem; }
+      footer .footer-bottom { flex-direction: column; align-items: flex-start; }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -1820,6 +1769,24 @@
       background-size: cover;
     }
 
+    #hero-video {
+      position: absolute;
+      z-index: 0;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    #hero::before {
+      position: absolute;
+      z-index: 0;
+      inset: 0;
+      background: linear-gradient(90deg, rgba(10, 25, 49, 0.72), rgba(10, 25, 49, 0.36));
+      content: "";
+      pointer-events: none;
+    }
+
     .hero-grid {
       position: relative;
       z-index: 1;
@@ -1834,6 +1801,18 @@
     .hero-content {
       max-width: 1100px;
       margin: 0 auto;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      #hero-video {
+        display: none;
+      }
+
+      #hero::before {
+        background-image: linear-gradient(90deg, rgba(10, 25, 49, 0.72), rgba(10, 25, 49, 0.36)), url("assets/images/hero.webp");
+        background-position: center;
+        background-size: cover;
+      }
     }
 
     .hero-badge {
@@ -1946,8 +1925,7 @@
       background: var(--bg);
     }
 
-    #services,
-    #demos {
+    #services {
       background: var(--surface);
     }
 
@@ -2005,21 +1983,18 @@
     }
 
     .service-number,
-    .skill-label,
-    .demo-category {
+    .skill-label {
       color: #8A6B17;
     }
 
     .service-card h3,
     .skill-name,
-    .demo-title,
     .process-step h3 {
       color: #111827;
     }
 
     .service-card p,
     .skill-desc,
-    .demo-description,
     .projects-intro,
     .project-group-copy,
     .project-status,
@@ -2056,11 +2031,6 @@
       box-shadow: 0 14px 30px rgba(17, 24, 39, 0.06);
     }
 
-    .demo-grid {
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-    }
-
-    .demo-card,
     .project-card {
       border: 1px solid var(--border);
       border-radius: 10px;
@@ -2069,42 +2039,28 @@
       transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
     }
 
-    .demo-card:hover,
     .project-card:hover {
       transform: translateY(-4px);
       border-color: #D1D5DB;
       box-shadow: 0 14px 30px rgba(17, 24, 39, 0.08);
     }
 
-    .demo-preview {
-      border-bottom-color: var(--border);
-      background: #E5E7EB;
-    }
-
-    .demo-category {
-      letter-spacing: 0.09em;
-    }
-
-    .demo-link,
     .project-link.live {
       background: var(--blue);
       color: #111827;
       box-shadow: none;
     }
 
-    .demo-link:hover,
     .project-link.live:hover {
       transform: translateY(-2px);
       background: #C5A02F;
       color: #111827;
     }
 
-    .demo-contact-link,
     .project-see-all {
       color: #4B5563;
     }
 
-    .demo-contact-link:hover,
     .project-see-all:hover {
       color: #8A6B17;
     }
@@ -2365,11 +2321,6 @@
         display: none;
       }
 
-      nav ul > li.nav-demos {
-        display: list-item;
-      }
-
-      .demo-grid,
       .projects-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
       }
@@ -2443,10 +2394,6 @@
         display: none;
       }
 
-      nav ul > li.nav-demos {
-        display: list-item;
-      }
-
       .nav-dropdown summary {
         font-size: 0.68rem;
       }
@@ -2454,7 +2401,6 @@
       .skills-grid,
       .service-grid,
       .process-grid,
-      .demo-grid,
       .projects-grid {
         grid-template-columns: 1fr;
       }
@@ -2556,54 +2502,552 @@
         text-align: right;
       }
     }
+
+    /* ── SOFT ICE BLUE + CRISP WHITE + STEEL BLUE (#2563EB) + NAVY INK (#0F2A44) ── */
+    :root {
+      --bg: #F8FAFC;
+      --surface: #EFF6FF;
+      --card: #FFFFFF;
+      --blue: #2563EB;
+      --blue-glow: rgba(37, 99, 235, 0.1);
+      --cyan: #1D4ED8;
+      --white: #0F2A44;
+      --muted: #475569;
+      --border: #E2E8F0;
+    }
+
+    body {
+      background: #F8FAFC;
+      color: #0F2A44;
+    }
+
+    /* Nav */
+    nav {
+      background: rgba(255, 255, 255, 0.94);
+      border-bottom: 1px solid #E2E8F0;
+      backdrop-filter: blur(14px);
+    }
+    .logo,
+    nav ul a,
+    .nav-dropdown summary { color: #0F2A44; }
+    .logo span { color: #475569; }
+    nav ul a:hover,
+    .nav-dropdown details[open] summary { color: #2563EB; }
+    .nav-dropdown-menu {
+      background: #FFFFFF;
+      border-color: #E2E8F0;
+      box-shadow: 0 14px 36px rgba(15, 42, 68, 0.12);
+    }
+    .nav-dropdown-menu a { color: #334155; }
+    .nav-dropdown-menu a:hover { background: #EFF6FF; color: #2563EB; }
+    .nav-btn {
+      background: #2563EB;
+      color: #FFFFFF;
+      font-weight: 700;
+    }
+    .nav-btn:hover { background: #1D4ED8; color: #FFFFFF; }
+
+    /* Hero (#2563EB Vibrant Steel/Royal Blue) */
+    #hero {
+      background: #2563EB;
+      background-image: none;
+      align-items: center;
+      padding: clamp(4.5rem, 10vh, 6.5rem) max(2rem, calc((100vw - 1320px) / 2)) 4.5rem;
+      border-bottom: none;
+    }
+    #hero .hero-badge {
+      background: rgba(255, 255, 255, 0.16);
+      border-color: rgba(255, 255, 255, 0.32);
+      color: #FFFFFF;
+    }
+    #hero .badge-dot { background: #FFFFFF; }
+    #hero .hero-title { color: #FFFFFF; }
+    #hero .hero-desc { color: #E0E7FF; }
+    #hero .btn-primary { background: #FFFFFF; color: #1D4ED8; border-color: #FFFFFF; }
+    #hero .btn-primary:hover { background: #EFF6FF; border-color: #EFF6FF; color: #1E40AF; }
+    #hero .btn-outline {
+      background: transparent;
+      border-color: rgba(255, 255, 255, 0.45);
+      color: #FFFFFF;
+    }
+    #hero .btn-outline:hover {
+      border-color: #FFFFFF;
+      color: #FFFFFF;
+      background: rgba(255, 255, 255, 0.14);
+    }
+    #hero .hero-proof { border-top-color: rgba(255, 255, 255, 0.25); margin-left: auto; margin-right: auto; }
+    #hero .hero-proof strong { color: #FFFFFF; }
+    #hero .hero-proof span { color: #DBEAFE; }
+
+    /* Global White Section Defaults */
+    .section-tag { color: #2563EB; }
+    .section-tag::after { background: #BFDBFE; }
+    .section-title { color: #0F2A44; }
+    .section-title span,
+    .project-group-title span { color: #2563EB; }
+
+    /* Strict Alternating Vibrant Blue (#2563EB) -> White (#FFFFFF) Rhythm */
+    #about, #skills, #projects, #experience { background: #FFFFFF; }
+    #services, #process {
+      background: #2563EB;
+      border-top: none;
+      border-bottom: none;
+    }
+    #services .section-tag,
+    #process .section-tag { color: #DBEAFE; }
+    #services .section-tag::after,
+    #process .section-tag::after { background: rgba(255, 255, 255, 0.35); }
+    #services .section-title,
+    #process .section-title { color: #FFFFFF; }
+    #services .section-title span,
+    #process .section-title span { color: #DBEAFE; }
+    #about .about-text { color: #334155; }
+
+    /* Services, Skills, Process & Experience Cards */
+    .service-card,
+    .process-step,
+    .skill-card,
+    .exp-card {
+      background: #FFFFFF;
+      border: 1px solid #E2E8F0;
+      color: #0F2A44;
+      box-shadow: 0 4px 16px rgba(15, 42, 68, 0.04);
+    }
+    .service-card:hover,
+    .skill-card:hover,
+    .exp-card:hover {
+      background: #FFFFFF;
+      border-color: #2563EB;
+      box-shadow: 0 14px 30px rgba(37, 99, 235, 0.1);
+    }
+    .service-number,
+    .skill-label,
+    .process-step span { color: #2563EB; }
+    .service-card h3,
+    .skill-name,
+    .process-step h3,
+    .project-title,
+    .project-group-title,
+    .exp-company { color: #0F2A44; }
+    .service-card p,
+    .skill-desc,
+    .process-step p,
+    .projects-intro,
+    .project-group-copy,
+    .project-status,
+    .project-desc,
+    .exp-role,
+    .exp-text { color: #475569; }
+
+    .service-tags span,
+    .skill-tags span,
+    .stack-list span,
+    .exp-tag,
+    .tech-tag {
+      background: #EFF6FF;
+      border: 1px solid #DBEAFE;
+      color: #1E40AF;
+    }
+    .exp-card::after { background: #2563EB; }
+
+    .project-card {
+      background: #FFFFFF;
+      border: 1px solid #E2E8F0;
+      box-shadow: 0 6px 20px rgba(15, 42, 68, 0.05);
+    }
+    .project-card:hover {
+      border-color: #2563EB;
+      box-shadow: 0 16px 34px rgba(37, 99, 235, 0.12);
+    }
+    .project-media {
+      background: #E2E8F0;
+      border-bottom-color: #E2E8F0;
+    }
+    .project-see-all { color: #334155; }
+    .project-see-all:hover { color: #2563EB; }
+
+    .project-group-heading { border-color: #E2E8F0; }
+    .project-group-count {
+      background: #EFF6FF;
+      border-color: #BFDBFE;
+      color: #1D4ED8;
+    }
+    .project-filter {
+      background: #FFFFFF;
+      border-color: #CBD5E1;
+      color: #334155;
+    }
+    .project-filter:hover,
+    .project-filter[aria-pressed="true"] {
+      background: #2563EB;
+      border-color: #2563EB;
+      color: #FFFFFF;
+      font-weight: 700;
+    }
+    .project-badge {
+      background: rgba(255, 255, 255, 0.94);
+      border-color: #E2E8F0;
+      color: #0F2A44;
+    }
+    .project-link { color: #334155; }
+    .project-link.live { color: #2563EB; }
+    .project-link:hover,
+    .project-link.live:hover { color: #1D4ED8; }
+
+    /* Contact (#2563EB Steel Blue Executive Band) */
+    #contact {
+      background: #2563EB;
+      color: #FFFFFF;
+    }
+    #contact .section-tag,
+    #contact .section-title,
+    #contact .section-title span { color: #FFFFFF; }
+    #contact .section-tag::after { background: rgba(255, 255, 255, 0.35); }
+    #contact .contact-copy { color: rgba(255, 255, 255, 0.9); }
+    #contact .contact-copy a { color: #FFFFFF; }
+    #contact .contact-response { color: rgba(255, 255, 255, 0.8); }
+    #contact .inquiry-form {
+      background: #FFFFFF;
+      border: 1px solid rgba(15, 42, 68, 0.12);
+      border-radius: 12px;
+      box-shadow: 0 20px 44px rgba(15, 42, 68, 0.18);
+    }
+    #contact .inquiry-form label,
+    #contact .form-note { color: #334155; }
+    #contact .inquiry-form input,
+    #contact .inquiry-form select,
+    #contact .inquiry-form textarea {
+      background: #F8FAFC;
+      border-color: #CBD5E1;
+      color: #0F2A44;
+    }
+    #contact .inquiry-form button {
+      background: #0F2A44;
+      color: #FFFFFF;
+      font-weight: 700;
+    }
+    #contact .inquiry-form button:hover { background: #1E3A8A; }
+
+    /* Footer (#0F2A44 Midnight Navy Anchor) */
+    footer {
+      background: #0F2A44;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      color: #F8FAFC;
+    }
+    footer .footer-inner {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 2.5rem;
+      text-align: left;
+    }
+    footer .footer-brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      color: #FFFFFF;
+      font-family: var(--font-head);
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin-bottom: 0.8rem;
+    }
+    footer .footer-brand img {
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      border: 1px solid rgba(255,255,255,0.16);
+      background: #FFFFFF;
+      object-fit: contain;
+    }
+    footer .footer-description { max-width: 360px; color: #CBD5E1; line-height: 1.75; }
+    footer .footer-heading { color: #FFFFFF; font-size: 0.78rem; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 0.85rem; }
+    footer .footer-links,
+    footer .footer-contact { display: flex; flex-direction: column; align-items: flex-start; gap: 0.65rem; }
+    footer .footer-links a,
+    footer .footer-contact a { color: #CBD5E1; }
+    footer .footer-links a:hover,
+    footer .footer-contact a:hover { color: #D4AF37; }
+    footer .footer-contact i { width: 20px; color: #D4AF37; }
+    footer .footer-bottom {
+      max-width: 1200px;
+      margin: 2rem auto 0;
+      padding-top: 1.25rem;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      color: #CBD5E1;
+      font-size: 0.78rem;
+    }
+    footer .social-links { margin: 0; }
+    .footer-name { color: #F8FAFC; }
+    .footer-tagline,
+    .footer-contact-item,
+    .footer-copy { color: #CBD5E1; }
+    .footer-contact-item a { color: #FFFFFF; }
+    .footer-contact-item i,
+    .footer-contact-item a:hover { color: #60A5FA; }
+    .social-link {
+      background: rgba(255, 255, 255, 0.08);
+      border-color: rgba(255, 255, 255, 0.14);
+      color: #E2E8F0;
+    }
+    .social-link:hover { border-color: #2563EB; color: #FFFFFF; background: #2563EB; }
+    .whatsapp-float {
+      background: #2563EB;
+      color: #FFFFFF;
+      border: 2px solid #FFFFFF;
+      box-shadow: 0 10px 26px rgba(15, 42, 68, 0.28);
+    }
+
+    :root {
+      --bg: #F4F5F7;
+      --surface: #F8F9FA;
+      --card: #FFFFFF;
+      --blue: #D4AF37;
+      --blue-glow: rgba(212, 175, 55, 0.14);
+      --cyan: #8A6B17;
+      --white: #111827;
+      --muted: #626B78;
+      --border: #E5E7EB;
+    }
+
+    body { background: var(--bg); color: var(--white); }
+
+    nav.site-navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      min-height: 70px;
+      padding: 0.85rem max(4vw, calc((100vw - 1280px) / 2));
+      background: rgba(11, 15, 25, 0.94);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    nav.site-navbar .logo,
+    nav.site-navbar ul a { color: #F9FAFB; }
+    nav.site-navbar .logo span { color: #CBD5E1; }
+    nav.site-navbar ul a:hover { color: var(--blue); }
+    nav.site-navbar ul { gap: 1.4rem; }
+    nav.site-navbar ul a { font-size: 0.78rem; }
+    nav.site-navbar .nav-btn {
+      padding: 0.65rem 1.1rem;
+      border-radius: 999px;
+      background: var(--blue);
+      color: #111827;
+      font-weight: 700;
+    }
+    nav.site-navbar .nav-btn:hover { background: #E5C158; color: #111827; }
+    nav.site-navbar .nav-toggle {
+      display: none;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 10px;
+      background: transparent;
+      color: #FFFFFF;
+      width: 40px;
+      height: 40px;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    main#main-content { padding-top: 70px; }
+    #hero { background: var(--bg); }
+    #hero .hero-title { color: var(--white); }
+    #hero .hero-title span { color: var(--cyan) !important; }
+    #hero .hero-desc { color: var(--muted); }
+    #hero .hero-badge { background: var(--card); color: var(--muted); border-color: var(--border); }
+    #hero .badge-dot { background: var(--blue); }
+    #hero .hero-proof { border-top-color: var(--border); }
+    #hero .hero-proof strong { color: var(--white); }
+    #hero .hero-proof span { color: var(--muted); }
+    #hero .btn-primary { background: var(--blue); border-color: var(--blue); color: #111827; }
+    #hero .btn-primary:hover { background: #E5C158; border-color: #E5C158; color: #111827; }
+    #hero .btn-outline { color: var(--white); border-color: var(--border); }
+    #hero .btn-outline:hover { color: var(--cyan); border-color: var(--blue); background: var(--blue-glow); }
+
+    #hero {
+      background: #0A1931;
+    }
+    #hero::before {
+      z-index: 1;
+      background: linear-gradient(90deg, rgba(10, 25, 49, 0.76), rgba(10, 25, 49, 0.68));
+    }
+    #hero .hero-grid { z-index: 2; }
+    #hero .hero-badge {
+      background: rgba(255, 255, 255, 0.94);
+      border-color: rgba(255, 255, 255, 0.94);
+      color: #0A1931;
+      font-weight: 700;
+    }
+    #hero .hero-title {
+      max-width: 900px;
+      color: #FFFFFF;
+      font-size: clamp(2.5rem, 5.2vw, 4.25rem);
+      line-height: 1.08;
+    }
+    #hero .hero-title span { color: #BFDBFE !important; }
+    #hero .hero-desc {
+      max-width: 760px;
+      color: #F1F5F9;
+      font-size: clamp(1rem, 1.25vw, 1.15rem);
+      line-height: 1.7;
+    }
+    #hero .hero-proof { border-top-color: rgba(255, 255, 255, 0.32); }
+    #hero .hero-proof strong { color: #FFFFFF; }
+    #hero .hero-proof span { color: #E2E8F0; }
+    #hero .btn-outline {
+      border-color: rgba(255, 255, 255, 0.72);
+      background: rgba(10, 25, 49, 0.3);
+      color: #FFFFFF;
+    }
+    #hero .btn-outline:hover {
+      border-color: #FFFFFF;
+      background: rgba(255, 255, 255, 0.14);
+      color: #FFFFFF;
+    }
+
+    @media (max-width: 680px) {
+      #hero { padding: 4rem 1.25rem 3rem; }
+      #hero .hero-title { font-size: clamp(2.1rem, 8vw, 3rem); }
+    }
+
+    #about, #skills, #projects, #experience { background: #FFFFFF; }
+    #services, #process, #contact { background: var(--surface); color: var(--white); }
+    .section-tag, .section-title span, .project-group-title span,
+    .service-number, .skill-label { color: var(--cyan); }
+    #services .section-title span,
+    #process .section-title span { color: var(--cyan); }
+    .section-title, #services .section-title, #process .section-title,
+    #contact .section-title { color: var(--white); }
+    #services .section-tag, #process .section-tag,
+    #contact .section-tag, #contact .section-title span { color: var(--cyan); }
+    #services .section-tag::after,
+    #process .section-tag::after, #contact .section-tag::after { background: var(--blue); }
+    .service-card, .process-step, .skill-card, .exp-card, .project-card {
+      background: #FFFFFF;
+      border-color: var(--border);
+      color: var(--white);
+      box-shadow: 0 4px 16px rgba(17, 24, 39, 0.06);
+    }
+    .service-card:hover, .skill-card:hover, .exp-card:hover, .project-card:hover {
+      border-color: var(--blue);
+      box-shadow: 0 12px 32px rgba(17, 24, 39, 0.1);
+    }
+    .service-tags span, .skill-tags span, .stack-list span, .exp-tag, .tech-tag {
+      background: var(--surface);
+      border-color: var(--border);
+      color: var(--muted);
+    }
+    .project-filter[aria-pressed="true"], .project-filter:hover {
+      background: var(--blue);
+      border-color: var(--blue);
+      color: #111827;
+    }
+    #contact .contact-copy, #contact .contact-copy a { color: var(--white); }
+    #contact .contact-response { color: var(--muted); }
+    #contact .inquiry-form {
+      background: #FFFFFF;
+      border-color: var(--border);
+      box-shadow: 0 12px 32px rgba(17, 24, 39, 0.08);
+    }
+    #contact .inquiry-form label, #contact .form-note { color: var(--muted); }
+    #contact .inquiry-form input, #contact .inquiry-form select, #contact .inquiry-form textarea {
+      background: var(--bg);
+      border-color: var(--border);
+      color: var(--white);
+    }
+    #contact .inquiry-form button { background: var(--blue); color: #111827; }
+    #contact .inquiry-form button:hover { background: #E5C158; }
+    .whatsapp-float, .social-link:hover { background: var(--blue); color: #111827; }
+    .social-link:hover { border-color: var(--blue); }
+
+    @media (max-width: 960px) {
+      nav.site-navbar .nav-toggle { display: inline-flex; }
+      nav.site-navbar ul.nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0.4rem;
+        padding: 1rem 1.5rem;
+        background: #0B0F19;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      }
+      nav.site-navbar ul.nav-links.open { display: flex; }
+      nav.site-navbar ul.nav-links {
+        left: 0;
+        right: auto;
+        width: 100%;
+        align-items: flex-start;
+        border-radius: 0;
+      }
+      nav.site-navbar ul.nav-links li { display: list-item; width: 100%; }
+      nav.site-navbar ul a { display: block; width: 100%; padding: 0.55rem 0; text-align: left; }
+      nav.site-navbar .nav-btn { display: none; }
+    }
+
+    @media (max-width: 768px) {
+      footer .footer-inner {
+        grid-template-columns: 1fr;
+        gap: 1.75rem;
+      }
+
+      footer .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
   </style>
+  <link rel="stylesheet" href="services-diagram.css">
+  <link rel="stylesheet" href="portfolio-sections.css">
+  <link rel="stylesheet" href="footer.css">
 </head>
 
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
   <!-- NAV -->
-  <nav>
-    <a class="logo" href="#hero" aria-label="Aevora Studio home"><img src="assets/images/ae.webp" alt=""><span>Aevora
-        Studio</span></a>
-    <ul>
-      <li><a href="#about">About</a></li>
-      <li class="nav-demos"><a href="#demos">Demos</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#services">Services</a></li>
-      <li><a href="#process">Process</a></li>
-      <li class="nav-dropdown">
-        <details>
-          <summary>Portfolio</summary>
-          <div class="nav-dropdown-menu">
-            <a href="https://aevorawordpress.vercel.app/" target="_blank" rel="noopener noreferrer">WordPress &amp; Shopify Portfolio</a>
-            <a href="https://aevoradesign.netlify.app/" target="_blank" rel="noopener noreferrer">Browse Designs</a>
-          </div>
-        </details>
-      </li>
+  <nav class="site-navbar" aria-label="Main navigation">
+    <a class="logo" href="index.html" aria-label="Aevora Studios home"><img src="assets/images/ae.webp" alt=""><span>Aevora Studios</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" aria-current="page">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="contact.html">Contact</a></li>
     </ul>
-    <a class="nav-btn" href="#contact">Let's Talk</a>
+    <a class="nav-btn" href="contact.html">Let's Talk</a>
+    <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
   </nav>
   <main id="main-content">
   <!-- HERO -->
   <section id="hero">
+    <video id="hero-video" autoplay muted loop playsinline preload="metadata" poster="assets/images/hero.webp" aria-hidden="true">
+      <source src="assets/aevora-video.webm" type='video/webm; codecs="vp9"'>
+      <source src="assets/aevora-video-vp8.webm" type='video/webm; codecs="vp8"'>
+    </video>
     <div class="hero-grid">
       <div class="hero-content">
-        <div class="hero-badge"><span class="badge-dot"></span>Available for new projects</div>
         <h1 class="hero-title">
-          Crafting High-Performance <span style="color: #8A6B17;">Digital Experiences</span>
+          Digital experiences<br><span>built for growth.</span>
         </h1>
         <p class="hero-desc">
-          Custom web apps and digital solutions with MERN, WordPress, and Python.
+          I build fast, polished websites and custom web apps for clients worldwide, using WordPress, Shopify, and modern full-stack tools.
         </p>
         <div class="hero-btns">
           <a class="btn-primary" href="#projects">View My Work</a>
-          <a class="btn-outline" href="#contact">Start a Project</a>
+          <a class="btn-outline" href="#contact">Let’s Talk</a>
         </div>
-        <div class="hero-proof" aria-label="Aevora Studio capabilities">
-          <div><strong>1 year</strong><span>Professional training</span></div>
-          <div><strong>3 stacks</strong><span>MERN · WordPress · Python</span></div>
-          <div><strong>Pakistan</strong><span>Serving clients remotely</span></div>
+        <div class="hero-proof" aria-label="Aevora Studios capabilities">
+          <div><strong>3 years</strong><span>Freelance experience</span></div>
+          <div><strong>Worldwide</strong><span>Client collaboration</span></div>
+          <div><strong>Websites &amp; apps</strong><span>WordPress · MERN · Shopify</span></div>
         </div>
       </div>
     </div>
@@ -2617,7 +3061,7 @@
           <div class="section-tag">A little about us</div>
           <h2 class="section-title">About &amp; <span>Philosophy</span></h2>
           <div class="about-text">
-            <p>Aevora Studio is an independent digital studio in Karachi, Pakistan, bringing thoughtful design and
+            <p>Aevora Studios is an independent digital studio in Karachi, Pakistan, bringing thoughtful design and
               practical software engineering together to create useful, memorable online experiences.</p>
             <p>Our work spans custom web applications, business websites, e-commerce storefronts, and WordPress
               builds—each shaped around the people who use it and the teams who maintain it.</p>
@@ -2627,52 +3071,36 @@
           </div>
         </div>
         <div class="reveal-right">
-          <div class="section-tag">Contact</div>
-          <h2 class="section-title" style="margin-bottom:1.5rem;">Get In <span>Touch</span></h2>
-          <div class="contact-list">
-            <div class="contact-item">
-              <div class="contact-icon"><i class="fa-solid fa-phone" aria-hidden="true"></i></div>
-              <div>
-                <div style="font-size:0.72rem;color:var(--muted);margin-bottom:2px;">Call or WhatsApp</div>
-                <a href="tel:+923172807217">+92 317 2807217</a><br>
-                <a class="contact-whatsapp" href="https://wa.me/923172807217?text=Hi%20Aevora%20Studio%2C%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer"
-                  aria-label="Message Aevora Studio on WhatsApp at +92 317 2807217">
-                  <svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
-                    <path
-                      d="M16.02 3a12.76 12.76 0 0 0-10.9 19.4L3.5 29l6.78-1.77A12.76 12.76 0 1 0 16.02 3Zm0 23.2a10.4 10.4 0 0 1-5.3-1.45l-.38-.23-4.02 1.05 1.07-3.92-.25-.4a10.4 10.4 0 1 1 8.88 4.95Zm5.7-7.8c-.31-.16-1.83-.9-2.12-1-.28-.1-.49-.16-.7.16-.21.31-.8 1-1 1.2-.18.21-.36.23-.67.08-.31-.16-1.3-.48-2.48-1.52-.92-.82-1.54-1.83-1.72-2.14-.18-.31-.02-.48.14-.63.14-.14.31-.36.47-.54.16-.19.21-.32.31-.52.1-.21.05-.39-.03-.54-.08-.16-.7-1.68-.96-2.3-.25-.59-.5-.51-.7-.52l-.6-.01c-.2 0-.54.08-.82.39-.28.31-1.08 1.05-1.08 2.56s1.1 2.97 1.26 3.18c.15.2 2.16 3.3 5.24 4.63.73.32 1.3.51 1.74.65.73.23 1.4.2 1.93.12.59-.09 1.83-.75 2.09-1.48.26-.72.26-1.34.18-1.47-.08-.13-.28-.2-.59-.36Z" />
-                  </svg>
-                  WhatsApp directly
-                </a>
+          <div class="global-reach-v2" aria-label="Aevora Studios provides digital services worldwide">
+            <canvas id="globeCanvas" aria-label="Animated 3D globe showing worldwide web development services"></canvas>
+            <div class="globe-service-labels">
+              <div class="gsv-label gsv-top" data-anchor="top">
+                <span class="gsv-dot" style="background:#D4AF37"></span>
+                Web Development
+                <span class="gsv-arrow">↗</span>
+              </div>
+              <div class="gsv-label gsv-left" data-anchor="left">
+                <span class="gsv-dot" style="background:#0284C7"></span>
+                UI/UX Design
+                <span class="gsv-arrow">↗</span>
+              </div>
+              <div class="gsv-label gsv-right" data-anchor="right">
+                <span class="gsv-dot" style="background:#10B981"></span>
+                E-Commerce
+                <span class="gsv-arrow">↗</span>
+              </div>
+              <div class="gsv-label gsv-bottom-left" data-anchor="bottom-left">
+                <span class="gsv-dot" style="background:#8B5CF6"></span>
+                SEO &amp; Marketing
+                <span class="gsv-arrow">↗</span>
+              </div>
+              <div class="gsv-label gsv-bottom-right" data-anchor="bottom-right">
+                <span class="gsv-dot" style="background:#F97316"></span>
+                WordPress &amp; CMS
+                <span class="gsv-arrow">↗</span>
               </div>
             </div>
-            <div class="contact-item">
-              <div class="contact-icon"><i class="fa-solid fa-envelope" aria-hidden="true"></i></div>
-              <div>
-                <div style="font-size:0.72rem;color:var(--muted);margin-bottom:2px;">Email</div>
-                <a href="mailto:infoaevora00@gmail.com">infoaevora00@gmail.com</a>
-              </div>
-            </div>
-            <div class="contact-item">
-              <div class="contact-icon"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></div>
-              <div>
-                <div style="font-size:0.72rem;color:var(--muted);margin-bottom:2px;">Location</div>
-                <span style="color:var(--white)">North Karachi, Karachi</span>
-              </div>
-            </div>
-            <div class="contact-item">
-              <div class="contact-icon"><i class="fa-solid fa-clock" aria-hidden="true"></i></div>
-              <div>
-                <div style="font-size:0.72rem;color:var(--muted);margin-bottom:2px;">Typical response</div>
-                <span style="color:var(--white)">Within 24 hours</span>
-              </div>
-            </div>
-            <div class="contact-item">
-              <div class="contact-icon"><i class="fa-solid fa-globe" aria-hidden="true"></i></div>
-              <div>
-                <div style="font-size:0.72rem;color:var(--muted);margin-bottom:2px;">Languages</div>
-                <span style="color:var(--white)">English · Urdu</span>
-              </div>
-            </div>
+            <div class="gsv-worldwide-label"><strong>Worldwide</strong> · Remote · Reliable</div>
           </div>
         </div>
       </div>
@@ -2684,39 +3112,15 @@
     <div class="section-inner">
       <div class="section-tag reveal">What we do</div>
       <h2 class="section-title reveal">Core <span>Services</span></h2>
-      <div class="service-grid">
-        <article class="service-card reveal">
-          <span class="service-number">01 / WEB DEVELOPMENT</span>
-          <h3>Websites &amp; custom applications</h3>
-          <p>Responsive business websites and custom web applications, from polished frontends to practical backend
-            features and integrations.</p>
-          <div class="service-tags"><span>React</span><span>Node.js</span><span>PHP</span><span>Laravel</span><span>REST
-              APIs</span></div>
-        </article>
-        <article class="service-card reveal">
-          <span class="service-number">02 / E-COMMERCE</span>
-          <h3>Online stores &amp; product catalogues</h3>
-          <p>Easy-to-browse shopping experiences that help customers discover products and make purchasing
-            straightforward.</p>
-          <div class="service-tags"><span>Shopify</span><span>WooCommerce</span><span>Product
-              catalogues</span><span>Marketplaces</span></div>
-        </article>
-        <article class="service-card reveal">
-          <span class="service-number">03 / WORDPRESS</span>
-          <h3>WordPress websites</h3>
-          <p>Manageable business, editorial, and service websites with clear content structure and a responsive
-            experience.</p>
-          <div class="service-tags"><span>WordPress</span><span>WooCommerce</span><span>Business
-              websites</span><span>Blogs</span></div>
-        </article>
-        <article class="service-card reveal">
-          <span class="service-number">04 / UI/UX &amp; VISUAL DESIGN</span>
-          <h3>Digital product &amp; interface design</h3>
-          <p>Clear layouts and consistent visuals that make websites easier to understand and use across screen sizes.
-          </p>
-          <div class="service-tags"><span>UI/UX</span><span>Responsive design</span><span>Graphic
-              design</span><span>Landing pages</span></div>
-        </article>
+      <div class="services-feature-layout">
+        <div class="services-feature-copy">
+          <p class="services-feature-kicker"><i class="fa-solid fa-circle-nodes" aria-hidden="true"></i> Connected digital services</p>
+          <h3>Everything your digital project needs, working together.</h3>
+          <p>From the first sketch to launch day, we bring strategy, design, development, and ongoing care into one connected process.</p>
+          <p>Every service supports the same goal: a clear, reliable experience your customers can trust and your business can grow with.</p>
+          <a class="services-feature-cta" href="services.html">Explore all services <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+        <div class="services-diagram services-diagram--compact" data-services-diagram></div>
       </div>
     </div>
   </section>
@@ -2727,7 +3131,11 @@
       <div class="section-tag reveal">Tools change. Craft stays.</div>
       <h2 class="section-title reveal">Technical <span>Proficiency</span></h2>
       <div class="skills-grid">
-        <article class="skill-card reveal" data-delay="0">
+        <article class="skill-card skill-card--mern reveal" data-delay="0">
+          <div class="skill-card-top">
+            <span class="skill-icon" aria-hidden="true"><i class="fa-solid fa-layer-group"></i></span>
+            <span class="skill-index">01</span>
+          </div>
           <span class="skill-label">01 / FULL-STACK JAVASCRIPT</span>
           <h3 class="skill-name">MERN Stack</h3>
           <p class="skill-desc">End-to-end web applications with responsive interfaces and dependable APIs.</p>
@@ -2735,114 +3143,25 @@
             <span>MongoDB</span><span>Express</span><span>React</span><span>Node.js</span><span>JavaScript</span>
           </div>
         </article>
-        <article class="skill-card reveal" data-delay="100">
+        <article class="skill-card skill-card--wordpress reveal" data-delay="100">
+          <div class="skill-card-top">
+            <span class="skill-icon" aria-hidden="true"><i class="fa-brands fa-wordpress-simple"></i></span>
+            <span class="skill-index">02</span>
+          </div>
           <span class="skill-label">02 / CONTENT &amp; COMMERCE</span>
           <h3 class="skill-name">WordPress</h3>
           <p class="skill-desc">Flexible, easy-to-manage websites and online stores for growing businesses.</p>
           <div class="skill-tags"><span>WordPress</span><span>WooCommerce</span><span>Custom themes</span><span>PHP</span></div>
         </article>
-        <article class="skill-card reveal" data-delay="200">
+        <article class="skill-card skill-card--python reveal" data-delay="200">
+          <div class="skill-card-top">
+            <span class="skill-icon" aria-hidden="true"><i class="fa-brands fa-python"></i></span>
+            <span class="skill-index">03</span>
+          </div>
           <span class="skill-label">03 / AUTOMATION &amp; BACKEND</span>
           <h3 class="skill-name">Python Solutions</h3>
           <p class="skill-desc">Custom scripts, integrations, and backend tools tailored to real workflows.</p>
           <div class="skill-tags"><span>Python</span><span>REST APIs</span><span>Automation</span><span>MySQL</span></div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- DEMO WEBSITES -->
-  <section id="demos" aria-labelledby="demos-title">
-    <div class="section-inner">
-      <div class="demos-heading reveal">
-        <div class="section-tag">Explore the concepts</div>
-        <h2 class="section-title" id="demos-title">Digital concepts <span>&amp; demos</span></h2>
-        <p class="demos-intro">Browse our demo websites across different industries. Each concept is built to show how thoughtful design can fit a real business.</p>
-      </div>
-      <div class="demo-grid">
-        <article class="demo-card reveal">
-          <div class="demo-preview">
-            <img class="demo-preview-image" src="assets/images/demos/helio-solar.webp" alt="" width="1440" height="1152" loading="lazy" decoding="async">
-          </div>
-          <div class="demo-content">
-            <p class="demo-category">Energy · Solar</p>
-            <h3 class="demo-title">Helio Solar</h3>
-            <p class="demo-description">A clean, conversion-focused solar energy website for homes and businesses.</p>
-            <div class="demo-actions">
-              <a class="demo-link" href="https://comfy-duckanoo-7a10ed.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Explore the Helio Solar demo website">Explore demo ↗</a>
-              <a class="demo-contact-link" href="#contact" aria-label="Discuss a website like the Helio Solar demo">Need one like this? Let’s talk</a>
-            </div>
-          </div>
-        </article>
-        <article class="demo-card reveal">
-          <div class="demo-preview demo-preview--beauty">
-            <img class="demo-preview-image" src="assets/images/demos/noor-salon.webp" alt="" width="1440" height="1152" loading="lazy" decoding="async">
-          </div>
-          <div class="demo-content">
-            <p class="demo-category">Beauty · Salon</p>
-            <h3 class="demo-title">Noor Salon &amp; Atelier</h3>
-            <p class="demo-description">An elegant salon experience highlighting hair, skin, and bridal services.</p>
-            <div class="demo-actions">
-              <a class="demo-link" href="https://prismatic-vacherin-d4acb6.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Explore the Noor Salon and Atelier demo website">Explore demo ↗</a>
-              <a class="demo-contact-link" href="#contact" aria-label="Discuss a website like the Noor Salon demo">Need one like this? Let’s talk</a>
-            </div>
-          </div>
-        </article>
-        <article class="demo-card reveal">
-          <div class="demo-preview demo-preview--food">
-            <img class="demo-preview-image" src="assets/images/demos/dhuan-restaurant.webp" alt="" width="1440" height="1152" loading="lazy" decoding="async">
-          </div>
-          <div class="demo-content">
-            <p class="demo-category">Food · Restaurant</p>
-            <h3 class="demo-title">Dhuan Restaurant</h3>
-            <p class="demo-description">A warm restaurant concept centered around charcoal cooking and family recipes.</p>
-            <div class="demo-actions">
-              <a class="demo-link" href="https://heroic-fudge-27c350.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Explore the Dhuan Restaurant demo website">Explore demo ↗</a>
-              <a class="demo-contact-link" href="#contact" aria-label="Discuss a website like the Dhuan Restaurant demo">Need one like this? Let’s talk</a>
-            </div>
-          </div>
-        </article>
-        <article class="demo-card reveal">
-          <div class="demo-preview demo-preview--health">
-            <img class="demo-preview-image" src="assets/images/demos/meridian-hospital.webp" alt="" width="1440" height="1152" loading="lazy" decoding="async">
-          </div>
-          <div class="demo-content">
-            <p class="demo-category">Healthcare · Medical</p>
-            <h3 class="demo-title">Meridian Hospital</h3>
-            <p class="demo-description">A patient-friendly hospital and diagnostics website with clear care information and appointment booking.</p>
-            <div class="demo-actions">
-              <a class="demo-link" href="https://voluble-sunburst-d39943.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Explore the Meridian Hospital demo website">Explore demo ↗</a>
-              <a class="demo-contact-link" href="#contact" aria-label="Discuss a website like the Meridian Hospital demo">Need one like this? Let’s talk</a>
-            </div>
-          </div>
-        </article>
-        <article class="demo-card reveal">
-          <div class="demo-preview demo-preview--build">
-            <img class="demo-preview-image" src="assets/images/demos/monolith-builders.webp" alt="" width="1440" height="1152" loading="lazy" decoding="async">
-          </div>
-          <div class="demo-content">
-            <p class="demo-category">Property · Construction</p>
-            <h3 class="demo-title">Monolith Builders</h3>
-            <p class="demo-description">A construction and development website showcasing towers, villas, and industrial projects.</p>
-            <div class="demo-actions">
-              <a class="demo-link" href="https://regal-fox-79774f.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Explore the Monolith Builders demo website">Explore demo ↗</a>
-              <a class="demo-contact-link" href="#contact" aria-label="Discuss a website like the Monolith Builders demo">Need one like this? Let’s talk</a>
-            </div>
-          </div>
-        </article>
-        <article class="demo-card reveal">
-          <div class="demo-preview demo-preview--moto">
-            <img class="demo-preview-image" src="assets/images/demos/veloce-gear.webp" alt="" width="1440" height="1152" loading="lazy" decoding="async">
-          </div>
-          <div class="demo-content">
-            <p class="demo-category">E-commerce · Motorcycle gear</p>
-            <h3 class="demo-title">VELOCE Riding Gear</h3>
-            <p class="demo-description">A bold online storefront for race-grade motorcycle suits and riding essentials.</p>
-            <div class="demo-actions">
-              <a class="demo-link" href="https://harlequin-kerrie-18.tiiny.site" target="_blank" rel="noopener noreferrer" aria-label="Explore the VELOCE riding gear demo website">Explore demo ↗</a>
-              <a class="demo-contact-link" href="#contact" aria-label="Discuss a website like the VELOCE Riding Gear demo">Need one like this? Let’s talk</a>
-            </div>
-          </div>
         </article>
       </div>
     </div>
@@ -2881,7 +3200,7 @@
           <div class="project-card reveal" data-category="wordpress">
             <div class="project-media project-media--cyan">
               <img class="project-image"
-                src="assets/images/projects/www-tranzf-org.webp"
+                src="assets/images/projects/tranzf-org.webp"
                 alt="Tranzf blog website screenshot" loading="lazy" decoding="async">
               <span class="project-badge">WordPress</span>
               <div class="project-visual">Tranzf</div>
@@ -2915,24 +3234,6 @@
             </div>
           </div>
           <div class="project-card reveal" data-category="wordpress">
-            <div class="project-media project-media--green">
-              <img class="project-image"
-                src="assets/images/projects/herbalharmonyhaus-shop.webp"
-                alt="Herbal Harmony Haus online store screenshot" loading="lazy" decoding="async">
-              <span class="project-badge">WordPress · E-commerce</span>
-              <div class="project-visual">Herbal Harmony Haus</div>
-            </div>
-            <div class="project-content">
-              <div class="project-title">Herbal Harmony Haus</div>
-              <div class="project-desc">An online shop with a calm, product-led storefront for browsing a curated
-                collection of herbal and wellness goods.</div>
-              <div class="project-tech"><span class="tech-tag">WordPress</span><span
-                  class="tech-tag">E-commerce</span><span class="tech-tag">Wellness</span></div>
-              <div class="project-links"><a href="https://herbalharmonyhaus.shop/" class="project-link live"
-                  target="_blank" rel="noopener noreferrer">Live Demo ↗</a></div>
-            </div>
-          </div>
-          <div class="project-card reveal" data-category="wordpress">
             <div class="project-media project-media--orange">
               <img class="project-image"
                 src="assets/images/projects/oxhall-com.webp"
@@ -2953,7 +3254,7 @@
           <div class="project-card reveal" data-category="wordpress">
             <div class="project-media project-media--red">
               <img class="project-image"
-                src="assets/images/projects/www-glammaster-co-uk.webp"
+                src="assets/images/projects/glammaster-co-uk.webp"
                 alt="Glam Master services website screenshot" loading="lazy" decoding="async">
               <span class="project-badge">WordPress · Services</span>
               <div class="project-visual">Glam Master</div>
@@ -3007,7 +3308,7 @@
           <div class="project-card reveal" data-category="wordpress">
             <div class="project-media project-media--orange">
               <img class="project-image"
-                src="assets/images/projects/www-denvershoppers-com.webp"
+                src="assets/images/projects/denvershoppers-com.webp"
                 alt="Denver Shoppers clothing store screenshot" loading="lazy" decoding="async">
               <span class="project-badge">WordPress · E-commerce</span>
               <div class="project-visual">Denver Shoppers</div>
@@ -3099,23 +3400,6 @@
               <div class="project-tech"><span class="tech-tag">WordPress</span><span
                   class="tech-tag">Finance</span><span class="tech-tag">Lead generation</span></div>
               <div class="project-links"><a href="https://dashcapitalco.com/business-financing"
-                  class="project-link live" target="_blank" rel="noopener noreferrer">Live Demo ↗</a></div>
-            </div>
-          </div>
-          <div class="project-card reveal" data-category="wordpress">
-            <div class="project-media project-media--purple">
-              <img class="project-image" src="assets/images/projects/digital-marketing-agency.webp"
-                alt="The Digital Marketing Agency website screenshot" loading="lazy" decoding="async">
-              <span class="project-badge">WordPress · Marketing</span>
-              <div class="project-visual">Digital Marketing Agency</div>
-            </div>
-            <div class="project-content">
-              <div class="project-title">The Digital Marketing Agency</div>
-              <div class="project-desc">A marketing agency website presenting SEO, paid advertising, and web design
-                services for businesses.</div>
-              <div class="project-tech"><span class="tech-tag">WordPress</span><span class="tech-tag">SEO</span><span
-                  class="tech-tag">Digital marketing</span></div>
-              <div class="project-links"><a href="https://digitalmarketingagency-consultant.com/"
                   class="project-link live" target="_blank" rel="noopener noreferrer">Live Demo ↗</a></div>
             </div>
           </div>
@@ -3357,7 +3641,7 @@
           <div class="project-card reveal" data-category="custom" data-featured="true">
             <div class="project-media project-media--blue">
               <img class="project-image"
-                src="https://goldenvisa-psi.vercel.app/_next/image?url=%2Fassets%2Fgolden-visa%2Fdubai-residency.webp&amp;w=1080&amp;q=75"
+                src="assets/images/projects/golden-visa-dubai.webp"
                 alt="Golden Visa Dubai website project preview" loading="lazy" decoding="async">
               <span class="project-badge">Next.js · Custom</span>
               <div class="project-visual">Golden Visa Dubai</div>
@@ -3488,64 +3772,6 @@
                   target="_blank" rel="noopener noreferrer">Live Demo ↗</a></div>
             </div>
           </div>
-          <div class="project-card reveal" data-delay="200" data-category="custom">
-            <div class="project-media project-media--cyan">
-              <img class="project-image"
-                src="assets/images/projects/tech-olympic-2026-netlify-app.webp"
-                alt="Tech Olympic 2026 website screenshot" loading="lazy" decoding="async">
-              <span class="project-badge">Live</span>
-              <div class="project-visual">TO</div>
-            </div>
-            <div class="project-content">
-              <div class="project-title">Tech Olympic 2026</div>
-              <div class="project-desc">
-                A futuristic sports and event landing page built to showcase a major global competition with strong
-                branding and motion-rich sections.
-              </div>
-              <div class="project-tech">
-                <span class="tech-tag">Sports</span>
-                <span class="tech-tag">Branding</span>
-                <span class="tech-tag">Landing</span>
-                <span class="tech-tag">Animations</span>
-              </div>
-              <div class="project-links">
-                <a href="https://tech-olympic-2026.netlify.app/" class="project-link live" target="_blank"
-                  rel="noreferrer">View Live</a>
-                <a href="https://tech-olympic-2026.netlify.app/" class="project-link" target="_blank"
-                  rel="noreferrer">Open Site</a>
-              </div>
-            </div>
-          </div>
-
-          <div class="project-card reveal" data-delay="400" data-category="custom">
-            <div class="project-media project-media--purple">
-              <img class="project-image"
-                src="assets/images/projects/rajput-sports-netlify-app.webp"
-                alt="Rajput Sports website screenshot" loading="lazy" decoding="async">
-              <span class="project-badge">Live</span>
-              <div class="project-visual">RS</div>
-            </div>
-            <div class="project-content">
-              <div class="project-title">Rajput Sports</div>
-              <div class="project-desc">
-                A sporty, high-energy brand website with competitive visuals, event feel, and bold calls to action for
-                sports audiences.
-              </div>
-              <div class="project-tech">
-                <span class="tech-tag">Sports</span>
-                <span class="tech-tag">UI</span>
-                <span class="tech-tag">Branding</span>
-                <span class="tech-tag">Responsive</span>
-              </div>
-              <div class="project-links">
-                <a href="https://rajput-sports.netlify.app/" class="project-link live" target="_blank"
-                  rel="noreferrer">View Live</a>
-                <a href="https://rajput-sports.netlify.app/" class="project-link" target="_blank" rel="noreferrer">Open
-                  Site</a>
-              </div>
-            </div>
-          </div>
-
           <div class="project-card reveal" data-delay="600" data-category="custom">
             <div class="project-media project-media--green">
               <img class="project-image"
@@ -3676,19 +3902,39 @@
       <div class="section-tag reveal">A clear process</div>
       <h2 class="section-title reveal">Development <span>Workflow</span></h2>
       <div class="process-grid">
-        <article class="process-step reveal"><span>01 / DISCOVERY</span>
+        <article class="process-step workflow-card workflow-step--discover reveal" data-delay="0">
+          <div class="workflow-card-top">
+            <span class="workflow-icon" aria-hidden="true"><i class="fa-solid fa-compass"></i></span>
+            <span class="workflow-index">01</span>
+          </div>
+          <span class="workflow-step-label">01 / DISCOVERY</span>
           <h3>Start with the right questions</h3>
           <p>We learn about your goals, audience, and requirements before settling on the right solution.</p>
         </article>
-        <article class="process-step reveal"><span>02 / ARCHITECTURE</span>
+        <article class="process-step workflow-card workflow-step--plan reveal" data-delay="100">
+          <div class="workflow-card-top">
+            <span class="workflow-icon" aria-hidden="true"><i class="fa-solid fa-diagram-project"></i></span>
+            <span class="workflow-index">02</span>
+          </div>
+          <span class="workflow-step-label">02 / ARCHITECTURE</span>
           <h3>Plan for the right foundation</h3>
           <p>We shape the structure, design direction, and feature plan around the people using the product.</p>
         </article>
-        <article class="process-step reveal"><span>03 / BUILD</span>
+        <article class="process-step workflow-card workflow-step--build reveal" data-delay="200">
+          <div class="workflow-card-top">
+            <span class="workflow-icon" aria-hidden="true"><i class="fa-solid fa-code"></i></span>
+            <span class="workflow-index">03</span>
+          </div>
+          <span class="workflow-step-label">03 / BUILD</span>
           <h3>Build with care</h3>
           <p>We develop responsive pages and useful features, sharing progress so the work stays aligned.</p>
         </article>
-        <article class="process-step reveal"><span>04 / DEPLOY</span>
+        <article class="process-step workflow-card workflow-step--launch reveal" data-delay="300">
+          <div class="workflow-card-top">
+            <span class="workflow-icon" aria-hidden="true"><i class="fa-solid fa-rocket"></i></span>
+            <span class="workflow-index">04</span>
+          </div>
+          <span class="workflow-step-label">04 / DEPLOY</span>
           <h3>Test, launch, and improve</h3>
           <p>We check the experience across devices, refine the details, and prepare for a confident launch.</p>
         </article>
@@ -3701,6 +3947,20 @@
     <div class="section-inner">
       <div class="section-tag reveal">Work History</div>
       <h2 class="section-title reveal">My <span>Experience</span></h2>
+      <div class="exp-card reveal">
+        <div class="exp-company">Freelance · Remote / Worldwide</div>
+        <div class="exp-role">Independent Web Developer · 3 Years</div>
+        <div class="exp-text">
+          I have spent three years building websites and custom web applications for clients worldwide. I work remotely from project discovery through launch, with a focus on responsive experiences, reliable implementation, and clear communication.
+        </div>
+        <div class="exp-tags">
+          <span class="exp-tag">WordPress</span>
+          <span class="exp-tag">Shopify</span>
+          <span class="exp-tag">MERN Stack</span>
+          <span class="exp-tag">Custom Web Apps</span>
+          <span class="exp-tag">Remote Collaboration</span>
+        </div>
+      </div>
       <div class="exp-card reveal">
         <div class="exp-company">Aptech North Karachi</div>
         <div class="exp-role">Web Development Trainee · 1 Year Professional Training</div>
@@ -3759,31 +4019,42 @@
   </main>
 
   <!-- FOOTER -->
-  <footer>
+  <footer class="site-footer home-footer">
     <div class="footer-inner">
-      <img class="footer-logo" src="assets/images/ae.webp" alt="Aevora Studio logo">
-      <div class="footer-name">Aevora Studio</div>
-      <div class="footer-tagline">Thoughtful digital experiences · Karachi, Pakistan</div>
-      <div class="social-links" aria-label="Aevora Studio social profiles">
-        <a class="social-link" href="https://www.linkedin.com/in/aevora-studio-879459431" target="_blank"
-          rel="noopener noreferrer" title="Aevora Studio on LinkedIn" aria-label="Aevora Studio on LinkedIn">
-          <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
-        </a>
-        <a class="social-link" href="https://www.instagram.com/aevorastudiopk/" target="_blank"
-          rel="noopener noreferrer" title="Aevora Studio on Instagram" aria-label="Aevora Studio on Instagram">
-          <i class="fa-brands fa-instagram" aria-hidden="true"></i>
-        </a>
-        <a class="social-link" href="https://www.facebook.com/profile.php?id=61593982582330" target="_blank"
-          rel="noopener noreferrer" title="Aevora Studio on Facebook" aria-label="Aevora Studio on Facebook">
-          <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
-        </a>
+      <div class="footer-about">
+        <a class="footer-brand" href="index.html"><img src="assets/images/ae.webp" alt=""><span>Aevora Studios</span></a>
+        <p class="footer-description">Thoughtful websites and digital experiences built with clean design, dependable code, and measurable business goals.</p>
+        <div class="footer-socials" aria-label="Social profiles">
+          <a class="footer-social-link" href="https://www.linkedin.com/in/aevora-studio-879459431" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+          <a class="footer-social-link" href="https://www.instagram.com/aevorastudiopk/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+          <a class="footer-social-link" href="https://www.facebook.com/profile.php?id=61593982582330" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+        </div>
       </div>
-      <div class="footer-copy">© 2026 Aevora Studio · Crafted with care in Karachi</div>
+      <div class="footer-column">
+        <h2 class="footer-heading">Explore</h2>
+        <div class="footer-links" role="navigation" aria-label="Footer navigation">
+          <a href="about.html">About</a><a href="services.html">Services</a><a href="projects.html">Projects</a>
+          <a href="skills.html">Skills</a><a href="contact.html">Contact</a>
+        </div>
+      </div>
+      <div class="footer-column">
+        <h2 class="footer-heading">Get in touch</h2>
+        <p class="footer-note">Available for thoughtful digital projects, wherever you're based.</p>
+        <address class="footer-contact">
+          <a href="mailto:infoaevora00@gmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i><span>infoaevora00@gmail.com</span></a>
+          <a href="tel:+923172807217"><i class="fa-solid fa-phone" aria-hidden="true"></i><span>+92 317 2807217</span></a>
+          <a href="contact.html"><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>Karachi, Pakistan</span></a>
+        </address>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Aevora Studios. Crafted with care in Karachi, Pakistan.</span>
+      <a class="footer-cta" href="contact.html">Start a project <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
     </div>
   </footer>
 
   <a class="whatsapp-float" href="https://wa.me/923172807217?text=Hi%20Aevora%20Studio%2C%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer"
-    aria-label="Chat with Aevora Studio on WhatsApp at +92 317 2807217" title="Chat on WhatsApp">
+    aria-label="Chat with Aevora Studios on WhatsApp at +92 317 2807217" title="Chat on WhatsApp">
     <svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
       <path
         d="M16.02 3a12.76 12.76 0 0 0-10.9 19.4L3.5 29l6.78-1.77A12.76 12.76 0 1 0 16.02 3Zm0 23.2a10.4 10.4 0 0 1-5.3-1.45l-.38-.23-4.02 1.05 1.07-3.92-.25-.4a10.4 10.4 0 1 1 8.88 4.95Zm5.7-7.8c-.31-.16-1.83-.9-2.12-1-.28-.1-.49-.16-.7.16-.21.31-.8 1-1 1.2-.18.21-.36.23-.67.08-.31-.16-1.3-.48-2.48-1.52-.92-.82-1.54-1.83-1.72-2.14-.18-.31-.02-.48.14-.63.14-.14.31-.36.47-.54.16-.19.21-.32.31-.52.1-.21.05-.39-.03-.54-.08-.16-.7-1.68-.96-2.3-.25-.59-.5-.51-.7-.52l-.6-.01c-.2 0-.54.08-.82.39-.28.31-1.08 1.05-1.08 2.56s1.1 2.97 1.26 3.18c.15.2 2.16 3.3 5.24 4.63.73.32 1.3.51 1.74.65.73.23 1.4.2 1.93.12.59-.09 1.83-.75 2.09-1.48.26-.72.26-1.34.18-1.47-.08-.13-.28-.2-.59-.36Z" />
@@ -3792,17 +4063,18 @@
 
   <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
   <script>
-    const portfolioDropdown = document.querySelector('.nav-dropdown details');
-    if (window.matchMedia('(hover: hover)').matches) {
-      portfolioDropdown.addEventListener('mouseenter', () => {
-        portfolioDropdown.open = true;
-      });
-      portfolioDropdown.addEventListener('mouseleave', () => {
-        if (!portfolioDropdown.contains(document.activeElement)) {
-          portfolioDropdown.open = false;
-        }
-      });
-    }
+    const navToggle = document.getElementById('navToggle');
+    const navLinks = document.getElementById('navLinks');
+    navToggle.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', String(isOpen));
+    });
+    navLinks.addEventListener('click', event => {
+      if (event.target.closest('a')) {
+        navLinks.classList.remove('open');
+        navToggle.setAttribute('aria-expanded', 'false');
+      }
+    });
     // PROJECT FILTERS
     const projectFilters = document.querySelectorAll('.project-filter');
     const projectCards = document.querySelectorAll('.project-card');
@@ -3857,7 +4129,7 @@
 
     const aosTargets = document.querySelectorAll(
       '.hero-content, .hero-visual, #about .about-grid > *, .section-inner > .section-tag, ' +
-      '.section-inner > .section-title, .service-card, .skill-card, .demos-heading, .demo-card, ' +
+      '.section-inner > .section-title, .service-card, .skill-card, ' +
       '.projects-heading, .project-group, .stack-panel, .process-step, .exp-card, ' +
       '#contact .contact-grid > *, .footer-inner'
     );
@@ -3876,7 +4148,288 @@
       });
     }
 
+    (function(){
+      const canvas = document.getElementById('globeCanvas');
+      if(!canvas) return;
+      const ctx = canvas.getContext('2d');
+
+      const DPR = window.devicePixelRatio || 1;
+      const SIZE = 300;
+      canvas.width  = SIZE * DPR;
+      canvas.height = SIZE * DPR;
+      canvas.style.width  = SIZE + 'px';
+      canvas.style.height = SIZE + 'px';
+      ctx.scale(DPR, DPR);
+
+      const CX = SIZE / 2, CY = SIZE / 2, R = 118;
+      let rot = 0;
+
+      const DOTS = [
+        { lon: -74,  lat: 40,  color: '#D4AF37' },
+        { lon:   0,  lat: 51,  color: '#0284C7' },
+        { lon:  55,  lat: 25,  color: '#10B981' },
+        { lon: 121,  lat: 31,  color: '#8B5CF6' },
+        { lon: -43,  lat: -23, color: '#F97316' },
+        { lon:  28,  lat: -26, color: '#D4AF37' },
+        { lon: 139,  lat: 36,  color: '#0284C7' },
+        { lon:  73,  lat: 33,  color: '#10B981' },
+        { lon: -58,  lat: -34, color: '#8B5CF6' },
+      ];
+
+      const LABEL_ANCHORS = [
+        { x: CX,        y: 22 },
+        { x: 24,        y: CY - 10 },
+        { x: SIZE - 24, y: CY - 10 },
+        { x: 36,        y: SIZE - 48 },
+        { x: SIZE - 36, y: SIZE - 48 },
+      ];
+
+      const LABEL_DOT_IDX = [1, 0, 6, 4, 2];
+
+      function lonLatTo3D(lon, lat) {
+        const phi   = (90 - lat)  * Math.PI / 180;
+        const theta = (lon + 180) * Math.PI / 180;
+        return {
+          x: -Math.sin(phi) * Math.cos(theta),
+          y:  Math.cos(phi),
+          z:  Math.sin(phi) * Math.sin(theta),
+        };
+      }
+
+      function project(x3, y3, z3, radiusScale = 1) {
+        // Y-axis spin
+        const xr = x3 * Math.cos(rot) + z3 * Math.sin(rot);
+        const zr = -x3 * Math.sin(rot) + z3 * Math.cos(rot);
+        // X-axis forward tilt (26 deg)
+        const tilt = 26 * Math.PI / 180;
+        const yr = y3 * Math.cos(tilt) - zr * Math.sin(tilt);
+        const zf = y3 * Math.sin(tilt) + zr * Math.cos(tilt);
+        // Z-axis slight Earth axial roll (-8 deg)
+        const roll = -8 * Math.PI / 180;
+        const xRoll = xr * Math.cos(roll) - yr * Math.sin(roll);
+        const yRoll = xr * Math.sin(roll) + yr * Math.cos(roll);
+        // True 3D perspective camera projection
+        const fov = 3.4;
+        const persp = fov / (fov - zf * radiusScale);
+        return {
+          px: CX + xRoll * R * radiusScale * persp,
+          py: CY - yRoll * R * radiusScale * persp,
+          z: zf,
+        };
+      }
+
+      function drawSegmentLine(points) {
+        for (let i = 1; i < points.length; i++) {
+          const p0 = points[i - 1], p1 = points[i];
+          const avgZ = (p0.z + p1.z) * 0.5;
+          ctx.beginPath();
+          ctx.moveTo(p0.px, p0.py);
+          ctx.lineTo(p1.px, p1.py);
+          if (avgZ > 0) {
+            ctx.strokeStyle = `rgba(15, 23, 42, ${0.18 + avgZ * 0.38})`;
+            ctx.lineWidth = 0.5 + avgZ * 0.45;
+          } else {
+            ctx.strokeStyle = 'rgba(15, 23, 42, 0.055)';
+            ctx.lineWidth = 0.4;
+          }
+          ctx.stroke();
+        }
+      }
+
+      function drawGlobe() {
+        const STEPS = 72;
+
+        // Subtle 3D spherical volume shading inside the sphere only (transparent outside)
+        ctx.save();
+        ctx.beginPath();
+        ctx.arc(CX, CY, R * 1.03, 0, Math.PI * 2);
+        const sphereShade = ctx.createRadialGradient(
+          CX - R * 0.35, CY - R * 0.35, R * 0.08,
+          CX + R * 0.15, CY + R * 0.15, R * 1.05
+        );
+        sphereShade.addColorStop(0, 'rgba(255, 255, 255, 0.55)');
+        sphereShade.addColorStop(0.55, 'rgba(226, 232, 240, 0.15)');
+        sphereShade.addColorStop(1, 'rgba(15, 23, 42, 0.11)');
+        ctx.fillStyle = sphereShade;
+        ctx.fill();
+        ctx.restore();
+
+        // Dense 22 longitude meridians converging at the tilted North Pole
+        const NUM_MERIDIANS = 22;
+        for (let m = 0; m < NUM_MERIDIANS; m++) {
+          const lon = (m / NUM_MERIDIANS) * 360 - 180;
+          const pts = [];
+          for (let i = 0; i <= STEPS; i++) {
+            const lat = -90 + (i / STEPS) * 180;
+            const p3 = lonLatTo3D(lon, lat);
+            pts.push(project(p3.x, p3.y, p3.z));
+          }
+          drawSegmentLine(pts);
+        }
+
+        // Dense 13 latitude parallels
+        const NUM_PARALLELS = 13;
+        for (let p = 1; p < NUM_PARALLELS; p++) {
+          const lat = -90 + (p / NUM_PARALLELS) * 180;
+          const pts = [];
+          for (let i = 0; i <= STEPS; i++) {
+            const lon = -180 + (i / STEPS) * 360;
+            const p3 = lonLatTo3D(lon, lat);
+            pts.push(project(p3.x, p3.y, p3.z));
+          }
+          drawSegmentLine(pts);
+        }
+
+        // Crisp North Pole convergence highlight
+        const pole = project(0, 1, 0);
+        ctx.beginPath();
+        ctx.arc(pole.px, pole.py, 2.2, 0, Math.PI * 2);
+        ctx.fillStyle = 'rgba(15, 23, 42, 0.55)';
+        ctx.fill();
+
+        // Outer sphere rim (exact perspective horizon radius for fov=3.4)
+        ctx.beginPath();
+        ctx.arc(CX, CY, R * 1.046, 0, Math.PI * 2);
+        ctx.strokeStyle = 'rgba(15, 23, 42, 0.45)';
+        ctx.lineWidth = 1.1;
+        ctx.stroke();
+
+        // Subtle dotted outer orbital arc across the top
+        ctx.save();
+        ctx.setLineDash([1.5, 4.5]);
+        ctx.beginPath();
+        ctx.arc(CX, CY + 6, R + 22, Math.PI * 1.1, Math.PI * 1.9);
+        ctx.strokeStyle = 'rgba(15, 23, 42, 0.35)';
+        ctx.lineWidth = 1;
+        ctx.stroke();
+        ctx.restore();
+      }
+
+      function drawNetworkArcs(sortedDots, t) {
+        const PAIRS = [[7, 1], [1, 0], [2, 6]]; // Karachi->London, London->NY, Dubai->Tokyo
+        PAIRS.forEach(([aIdx, bIdx], i) => {
+          const a = sortedDots.find(d => d.idx === aIdx);
+          const b = sortedDots.find(d => d.idx === bIdx);
+          if (!a || !b || a.z < -0.1 || b.z < -0.1) return;
+
+          const mx = (a.px + b.px) / 2;
+          const my = (a.py + b.py) / 2;
+          const angle = Math.atan2(my - CY, mx - CX);
+          const cpx = mx + Math.cos(angle) * 26;
+          const cpy = my + Math.sin(angle) * 26;
+
+          ctx.save();
+          ctx.beginPath();
+          ctx.moveTo(a.px, a.py);
+          ctx.quadraticCurveTo(cpx, cpy, b.px, b.py);
+          ctx.strokeStyle = 'rgba(2, 132, 199, 0.34)';
+          ctx.lineWidth = 1;
+          ctx.stroke();
+
+          // Traveling pulse along arc
+          const u = ((t * 0.45 + i * 0.33) % 1);
+          const inv = 1 - u;
+          const px = inv * inv * a.px + 2 * inv * u * cpx + u * u * b.px;
+          const py = inv * inv * a.py + 2 * inv * u * cpy + u * u * b.py;
+          ctx.beginPath();
+          ctx.arc(px, py, 2.2, 0, Math.PI * 2);
+          ctx.fillStyle = '#0284C7';
+          ctx.fill();
+          ctx.restore();
+        });
+      }
+
+      function drawDots(t) {
+        const sorted = DOTS.map((d, i) => {
+          const p3 = lonLatTo3D(d.lon, d.lat);
+          const proj = project(p3.x, p3.y, p3.z);
+          return { ...d, ...proj, idx: i };
+        }).sort((a,b) => a.z - b.z);
+
+        sorted.forEach(d => {
+          if(d.z < -0.15) return;
+          const pulse = 0.6 + 0.4 * Math.sin(t * 2.2 + d.idx * 1.1);
+          ctx.beginPath();
+          ctx.arc(d.px, d.py, 7 * pulse, 0, Math.PI*2);
+          ctx.fillStyle = d.color;
+          ctx.globalAlpha = 0.22;
+          ctx.fill();
+          ctx.globalAlpha = 1;
+
+          ctx.beginPath();
+          ctx.arc(d.px, d.py, 3.4, 0, Math.PI*2);
+          ctx.fillStyle = '#fff';
+          ctx.fill();
+          ctx.beginPath();
+          ctx.arc(d.px, d.py, 2.2, 0, Math.PI*2);
+          ctx.fillStyle = d.color;
+          ctx.fill();
+        });
+        return sorted;
+      }
+
+      function drawConnections(sortedDots, t) {
+        LABEL_DOT_IDX.forEach((di, li) => {
+          const dot = sortedDots.find(d => d.idx === di);
+          if(!dot || dot.z < -0.1) return;
+
+          const lx = LABEL_ANCHORS[li].x;
+          const ly = LABEL_ANCHORS[li].y;
+          const dx = dot.px, dy = dot.py;
+
+          const mx = (dx + lx) / 2;
+          const my = (dy + ly) / 2;
+          const angle = Math.atan2(my - CY, mx - CX);
+          const bend  = 36;
+          const cpx = mx + Math.cos(angle) * bend;
+          const cpy = my + Math.sin(angle) * bend;
+
+          ctx.save();
+          ctx.setLineDash([4, 5]);
+          ctx.lineDashOffset = -(t * 18) % 9;
+          ctx.beginPath();
+          ctx.moveTo(dx, dy);
+          ctx.quadraticCurveTo(cpx, cpy, lx, ly);
+          ctx.strokeStyle = 'rgba(15, 23, 42, 0.38)';
+          ctx.lineWidth = 1;
+          ctx.stroke();
+          ctx.restore();
+
+          ctx.beginPath();
+          ctx.arc(lx, ly, 2.5, 0, Math.PI*2);
+          ctx.fillStyle = 'rgba(15, 23, 42, 0.55)';
+          ctx.fill();
+        });
+      }
+
+      let startTime = null;
+      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      function frame(ts) {
+        if(!startTime) startTime = ts;
+        const t = (ts - startTime) / 1000;
+        rot = reduceMotion ? 0 : t * 0.18;
+
+        ctx.clearRect(0, 0, SIZE, SIZE);
+        drawGlobe();
+        const sorted = drawDots(t);
+        drawNetworkArcs(sorted, t);
+        drawConnections(sorted, t);
+
+        if (!reduceMotion) requestAnimationFrame(frame);
+      }
+
+      const observer = new IntersectionObserver(entries => {
+        if(entries[0].isIntersecting) {
+          requestAnimationFrame(frame);
+          observer.disconnect();
+        }
+      }, { threshold: 0.15 });
+      observer.observe(canvas);
+    })();
+
   </script>
+  <script src="services-data.js"></script>
+  <script src="services-diagram.js"></script>
 </body>
 
 </html>

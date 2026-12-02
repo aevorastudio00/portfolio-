@@ -1,0 +1,552 @@
+.workflow-grid,
+#process .process-grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 1.1rem;
+}
+
+.workflow-grid::before,
+#process .process-grid::before {
+  position: absolute;
+  z-index: 0;
+  top: 2.85rem;
+  right: 12%;
+  left: 12%;
+  height: 1px;
+  background: linear-gradient(90deg, #d4af37, #60a5fa 42%, #14b8a6 70%, #8b5cf6);
+  content: "";
+  opacity: 0.48;
+  pointer-events: none;
+}
+
+.workflow-step--discover { --step-accent: #c49a28; }
+.workflow-step--plan { --step-accent: #3978d4; }
+.workflow-step--build { --step-accent: #159b8a; }
+.workflow-step--launch { --step-accent: #8057bb; }
+
+.workflow-card,
+#process .process-step {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  min-width: 0;
+  min-height: 286px;
+  flex-direction: column;
+  padding: 1.3rem 1.3rem 1.4rem;
+  overflow: hidden;
+  border: 1px solid #e3e8f0;
+  border-top: 3px solid var(--step-accent, #c49a28);
+  border-radius: 18px;
+  background: linear-gradient(160deg, #fff 0%, #fbfcff 100%);
+  box-shadow: 0 10px 28px rgba(17, 24, 39, 0.055);
+  transition: transform 200ms ease, border-color 200ms ease, box-shadow 200ms ease;
+}
+
+.workflow-card::after,
+#process .process-step::after {
+  position: absolute;
+  top: -55px;
+  right: -55px;
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  background: var(--step-accent, #c49a28);
+  content: "";
+  opacity: 0.055;
+  pointer-events: none;
+}
+
+.workflow-card:hover,
+#process .process-step:hover {
+  transform: translateY(-5px);
+  border-color: color-mix(in srgb, var(--step-accent, #c49a28) 45%, #e3e8f0);
+  box-shadow: 0 18px 38px rgba(17, 24, 39, 0.1);
+}
+
+.workflow-card-top {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 58px;
+  margin-bottom: 1.15rem;
+}
+
+.workflow-icon {
+  display: inline-grid;
+  width: 52px;
+  height: 52px;
+  place-items: center;
+  border: 1px solid color-mix(in srgb, var(--step-accent, #c49a28) 25%, #fff);
+  border-radius: 16px;
+  background: color-mix(in srgb, var(--step-accent, #c49a28) 11%, #fff);
+  color: var(--step-accent, #c49a28);
+  font-size: 1.1rem;
+}
+
+#process .workflow-icon {
+  color: var(--step-accent, #c49a28);
+  font-size: 1.1rem;
+  letter-spacing: normal;
+}
+
+.workflow-index {
+  color: color-mix(in srgb, var(--step-accent, #c49a28) 28%, #e5e7eb);
+  font-family: var(--font-head, "Space Grotesk", sans-serif);
+  font-size: 2.45rem;
+  font-weight: 700;
+  letter-spacing: -0.08em;
+  line-height: 1;
+}
+
+#process .workflow-index {
+  color: color-mix(in srgb, var(--step-accent, #c49a28) 28%, #e5e7eb);
+  font-size: 2.45rem;
+  letter-spacing: -0.08em;
+}
+
+.workflow-step-label {
+  position: relative;
+  z-index: 1;
+  margin-bottom: 0.55rem;
+  color: var(--step-accent, #c49a28);
+  font-size: 0.66rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+}
+
+#process .workflow-step-label {
+  color: var(--step-accent, #c49a28);
+  font-size: 0.66rem;
+  letter-spacing: 0.12em;
+}
+
+.workflow-card h3,
+#process .process-step h3 {
+  position: relative;
+  z-index: 1;
+  margin: 0 0 0.6rem;
+  color: #162238;
+  font-family: var(--font-head, "Space Grotesk", sans-serif);
+  font-size: 1.04rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.workflow-card p,
+#process .process-step p {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  color: #5b6678;
+  font-size: 0.84rem;
+  line-height: 1.7;
+}
+
+#skills .skills-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 1.2rem;
+}
+
+#skills .skill-card {
+  position: relative;
+  display: flex;
+  min-width: 0;
+  min-height: 320px;
+  flex-direction: column;
+  padding: 1.45rem;
+  overflow: hidden;
+  border: 1px solid #e3e8f0;
+  border-radius: 19px;
+  background: linear-gradient(160deg, #fff 0%, #fbfcff 100%);
+  box-shadow: 0 10px 28px rgba(17, 24, 39, 0.055);
+  transition: transform 200ms ease, border-color 200ms ease, box-shadow 200ms ease;
+}
+
+#skills .skill-card::before {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: var(--skill-accent, #c49a28);
+  content: "";
+}
+
+#skills .skill-card::after {
+  position: absolute;
+  top: -58px;
+  right: -58px;
+  width: 145px;
+  height: 145px;
+  border-radius: 50%;
+  background: var(--skill-accent, #c49a28);
+  content: "";
+  opacity: 0.055;
+  pointer-events: none;
+}
+
+#skills .skill-card--mern { --skill-accent: #c49a28; }
+#skills .skill-card--wordpress { --skill-accent: #177d9b; }
+#skills .skill-card--python { --skill-accent: #526bc5; }
+
+#skills .skill-card:hover {
+  transform: translateY(-5px);
+  border-color: color-mix(in srgb, var(--skill-accent, #c49a28) 38%, #e3e8f0);
+  box-shadow: 0 18px 38px rgba(17, 24, 39, 0.1);
+}
+
+.skill-card-top {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.15rem;
+}
+
+.skill-icon {
+  display: inline-grid;
+  width: 52px;
+  height: 52px;
+  place-items: center;
+  border: 1px solid color-mix(in srgb, var(--skill-accent, #c49a28) 24%, #fff);
+  border-radius: 16px;
+  background: color-mix(in srgb, var(--skill-accent, #c49a28) 10%, #fff);
+  color: var(--skill-accent, #c49a28);
+  font-size: 1.15rem;
+}
+
+.skill-index {
+  color: color-mix(in srgb, var(--skill-accent, #c49a28) 30%, #e5e7eb);
+  font-family: var(--font-head, "Space Grotesk", sans-serif);
+  font-size: 2.4rem;
+  font-weight: 700;
+  letter-spacing: -0.08em;
+  line-height: 1;
+}
+
+#skills .skill-label {
+  position: relative;
+  z-index: 1;
+  color: var(--skill-accent, #c49a28);
+  font-size: 0.66rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+}
+
+#skills .skill-name {
+  position: relative;
+  z-index: 1;
+  margin: 0.55rem 0 0.6rem;
+  color: #162238;
+  font-family: var(--font-head, "Space Grotesk", sans-serif);
+  font-size: 1.18rem;
+  line-height: 1.3;
+}
+
+#skills .skill-desc {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  color: #5b6678;
+  font-size: 0.86rem;
+  line-height: 1.7;
+}
+
+#skills .skill-tags {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.48rem;
+  margin-top: auto;
+  padding-top: 1.25rem;
+}
+
+#skills .skill-tags span {
+  padding: 0.38rem 0.65rem;
+  border: 1px solid #e4e9f0;
+  border-radius: 999px;
+  background: #f8fafc;
+  color: #576477;
+  font-size: 0.7rem;
+  line-height: 1.2;
+}
+
+.services-feature-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  align-items: center;
+  gap: clamp(1.5rem, 4vw, 3.75rem);
+  margin-top: clamp(1.5rem, 3vw, 2.5rem);
+}
+
+.services-feature-copy {
+  max-width: 520px;
+}
+
+.services-feature-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin-bottom: 0.85rem;
+  color: #9a7415;
+  font-size: 0.69rem;
+  font-weight: 800;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.services-feature-copy h3 {
+  margin-bottom: 1rem;
+  color: #162238;
+  font: 700 clamp(1.65rem, 3.1vw, 2.5rem)/1.13 var(--font-head, "Space Grotesk", sans-serif);
+  letter-spacing: -0.035em;
+}
+
+.services-feature-copy p:not(.services-feature-kicker) {
+  max-width: 490px;
+  margin-bottom: 0.85rem;
+  color: #5b6678;
+  font-size: 0.92rem;
+  line-height: 1.75;
+}
+
+.services-feature-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-top: 0.6rem;
+  padding: 0.78rem 1rem;
+  border: 1px solid #d6bd69;
+  border-radius: 10px;
+  background: #fff;
+  color: #80600e;
+  font-size: 0.83rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: color 160ms ease, background 160ms ease, transform 160ms ease;
+}
+
+.services-feature-cta:hover {
+  transform: translateY(-2px);
+  border-color: #d4af37;
+  background: #d4af37;
+  color: #111827;
+}
+
+.services-feature-cta:focus-visible {
+  outline: 3px solid #d4af37;
+  outline-offset: 3px;
+}
+
+.services-feature-layout .services-diagram--compact {
+  width: 100%;
+  max-width: 620px;
+  margin: 0 auto;
+}
+
+.services-catalog {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 1.2rem;
+  margin-top: clamp(1.5rem, 4vw, 2.5rem);
+}
+
+.service-overview-card {
+  position: relative;
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  padding: 1.35rem;
+  overflow: hidden;
+  border: 1px solid #e3e8f0;
+  border-radius: 18px;
+  background: linear-gradient(160deg, #fff 0%, #fbfcff 100%);
+  box-shadow: 0 10px 28px rgba(17, 24, 39, 0.055);
+  transition: transform 200ms ease, border-color 200ms ease, box-shadow 200ms ease;
+}
+
+.service-overview-card::before {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: var(--service-accent);
+  content: "";
+}
+
+.service-overview-card:hover {
+  transform: translateY(-4px);
+  border-color: color-mix(in srgb, var(--service-accent) 42%, #e3e8f0);
+  box-shadow: 0 18px 38px rgba(17, 24, 39, 0.1);
+}
+
+.service-overview-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.15rem;
+}
+
+.service-overview-icon {
+  display: inline-grid;
+  width: 50px;
+  height: 50px;
+  place-items: center;
+  border: 1px solid color-mix(in srgb, var(--service-accent) 24%, #fff);
+  border-radius: 15px;
+  background: color-mix(in srgb, var(--service-accent) 10%, #fff);
+  color: var(--service-accent);
+  font-size: 1.1rem;
+}
+
+.service-overview-number {
+  color: color-mix(in srgb, var(--service-accent) 32%, #e5e7eb);
+  font: 700 2.2rem/1 var(--font-head, "Space Grotesk", sans-serif);
+  letter-spacing: -0.08em;
+}
+
+.service-overview-tag {
+  margin-bottom: 0.4rem;
+  color: var(--service-accent);
+  font-size: 0.66rem;
+  font-weight: 800;
+  letter-spacing: 0.13em;
+}
+
+.service-overview-card h2 {
+  margin-bottom: 0.65rem;
+  color: #162238;
+  font: 700 1.12rem/1.3 var(--font-head, "Space Grotesk", sans-serif);
+}
+
+.service-overview-description {
+  margin-bottom: 1rem;
+  color: #5b6678;
+  font-size: 0.84rem;
+  line-height: 1.7;
+}
+
+.service-overview-card h3 {
+  margin: 0 0 0.65rem;
+  color: #233047;
+  font: 700 0.78rem var(--font-head, "Space Grotesk", sans-serif);
+}
+
+.service-overview-features {
+  display: grid;
+  gap: 0.55rem;
+  margin: 0 0 1.1rem;
+  padding: 0;
+  list-style: none;
+}
+
+.service-overview-features li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.55rem;
+  color: #536073;
+  font-size: 0.77rem;
+  line-height: 1.5;
+}
+
+.service-overview-features i {
+  flex: 0 0 auto;
+  margin-top: 0.2rem;
+  color: var(--service-accent);
+  font-size: 0.68rem;
+}
+
+.service-overview-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.42rem;
+  margin-top: auto;
+  padding-top: 0.25rem;
+}
+
+.service-overview-tools span {
+  padding: 0.34rem 0.58rem;
+  border: 1px solid #e4e9f0;
+  border-radius: 999px;
+  background: #f8fafc;
+  color: #576477;
+  font-size: 0.67rem;
+  line-height: 1.25;
+}
+
+@media (max-width: 1000px) {
+  .workflow-grid,
+  #process .process-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .workflow-grid::before,
+  #process .process-grid::before {
+    display: none;
+  }
+}
+
+@media (max-width: 900px) {
+  .services-feature-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .services-feature-copy {
+    max-width: 680px;
+  }
+
+  #skills .skills-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .services-catalog {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 580px) {
+  .services-feature-layout {
+    gap: 1rem;
+  }
+
+  .services-feature-layout .services-diagram--compact {
+    margin-top: 0.25rem;
+  }
+
+  .workflow-grid,
+  #process .process-grid,
+  #skills .skills-grid,
+  .services-catalog {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .workflow-card,
+  #process .process-step {
+    min-height: 0;
+    padding: 1.2rem;
+  }
+
+  #skills .skill-card {
+    min-height: 0;
+    padding: 1.25rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .workflow-card,
+  #process .process-step,
+  #skills .skill-card,
+  .service-overview-card,
+  .services-feature-cta {
+    transition: none;
+  }
+}
