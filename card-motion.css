@@ -1,0 +1,250 @@
+:is(
+  #skills .skill-card,
+  .project-card,
+  .service-card,
+  .studio-card,
+  .skill-card,
+  .skill-catalog-card,
+  .workflow-card,
+  .process-step,
+  .exp-card,
+  .service-overview-card,
+  .apple-demo-card,
+  .pcard
+) {
+  scale: 1;
+  transition:
+    transform 420ms cubic-bezier(0.4, 0, 0.2, 1),
+    scale 420ms cubic-bezier(0.4, 0, 0.2, 1),
+    opacity 260ms ease,
+    border-color 320ms ease,
+    box-shadow 360ms ease,
+    background 320ms ease;
+}
+
+:is(
+  #skills .skill-card,
+  .project-card,
+  .service-card,
+  .studio-card,
+  .skill-card,
+  .skill-catalog-card,
+  .workflow-card,
+  .process-step,
+  .exp-card,
+  .service-overview-card,
+  .apple-demo-card,
+  .pcard
+):has(:focus-visible) {
+  scale: 1.025;
+}
+
+@media (hover: hover) {
+  :is(
+    #skills .skill-card,
+    .project-card,
+    .service-card,
+    .studio-card,
+    .skill-card,
+    .skill-catalog-card,
+    .workflow-card,
+    .process-step,
+    .exp-card,
+    .service-overview-card,
+    .apple-demo-card,
+    .pcard
+  ):hover {
+    scale: 1.025;
+  }
+
+  :is(
+    .projects-grid:has(> .project-card:hover) > .project-card:not(:hover),
+    .project-grid:has(> .project-card:hover) > .project-card:not(:hover),
+    .featured-grid:has(> .project-card:hover) > .project-card:not(:hover),
+    .skills-grid:has(> .skill-card:hover) > .skill-card:not(:hover),
+    .skills-catalog-grid:has(> .skill-catalog-card:hover) > .skill-catalog-card:not(:hover),
+    .workflow-grid:has(> .workflow-card:hover) > .workflow-card:not(:hover),
+    .process-grid:has(> .process-step:hover) > .process-step:not(:hover),
+    .services-catalog:has(> .service-overview-card:hover) > .service-overview-card:not(:hover),
+    .grid-3:has(> .studio-card:hover) > .studio-card:not(:hover),
+    .studio-card-stack:has(> .studio-card:hover) > .studio-card:not(:hover),
+    #experience:has(.exp-card:hover) .exp-card:not(:hover),
+    .pcard-grid:has(> .pcard:hover) > .pcard:not(:hover),
+    .apple-demo-grid:has(> .apple-demo-card:hover) > .apple-demo-card:not(:hover),
+    .services-orbit:has(.service-card-button:hover) .service-card-button:not(:hover)
+  ) {
+    opacity: 0.68;
+    scale: 0.985;
+  }
+
+  .service-card-button:hover {
+    scale: 1.025;
+  }
+}
+
+:is(
+  .projects-grid:has(.project-card :focus-visible) > .project-card:not(:focus-within),
+  .project-grid:has(.project-card :focus-visible) > .project-card:not(:focus-within),
+  .featured-grid:has(.project-card :focus-visible) > .project-card:not(:focus-within),
+  .skills-grid:has(.skill-card :focus-visible) > .skill-card:not(:focus-within),
+  .skills-catalog-grid:has(.skill-catalog-card :focus-visible) > .skill-catalog-card:not(:focus-within),
+  .workflow-grid:has(.workflow-card :focus-visible) > .workflow-card:not(:focus-within),
+  .process-grid:has(.process-step :focus-visible) > .process-step:not(:focus-within),
+  .services-catalog:has(.service-overview-card :focus-visible) > .service-overview-card:not(:focus-within),
+  .grid-3:has(.studio-card :focus-visible) > .studio-card:not(:focus-within),
+  .studio-card-stack:has(.studio-card :focus-visible) > .studio-card:not(:focus-within),
+  #experience:has(.exp-card :focus-visible) .exp-card:not(:focus-within),
+  .pcard-grid:has(.pcard :focus-visible) > .pcard:not(:focus-within),
+  .apple-demo-grid:has(.apple-demo-card :focus-visible) > .apple-demo-card:not(:focus-within),
+  .services-orbit:has(.service-card-button:focus-visible) .service-card-button:not(:focus-visible)
+) {
+  opacity: 0.68;
+  scale: 0.985;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .project-card .project-image {
+    transition: transform 680ms cubic-bezier(0.22, 0.68, 0, 1);
+  }
+
+  .project-card:has(:focus-visible) .project-image {
+    transform: scale(1.035);
+  }
+
+  .service-dialog[open],
+  .detail-dialog[open] {
+    animation: card-dialog-followthrough 380ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  @keyframes card-dialog-followthrough {
+    0% {
+      opacity: 0;
+      transform: translateY(14px) scale(0.98);
+    }
+
+    68% {
+      opacity: 1;
+      transform: translateY(-2px) scale(1.005);
+    }
+
+    100% {
+      opacity: 1;
+      transform: none;
+    }
+  }
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .project-card:hover .project-image {
+    transform: scale(1.035);
+  }
+}
+
+@media (hover: none) {
+  :is(
+    #skills .skill-card,
+    .project-card,
+    .service-card,
+    .studio-card,
+    .skill-card,
+    .skill-catalog-card,
+    .workflow-card,
+    .process-step,
+    .exp-card,
+    .service-overview-card,
+    .apple-demo-card,
+    .pcard
+  ):hover,
+  .service-card-button:hover {
+    transform: none;
+    scale: 1;
+  }
+
+  .project-card:hover .project-image {
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :is(
+    #skills .skill-card,
+    .project-card,
+    .service-card,
+    .studio-card,
+    .skill-card,
+    .skill-catalog-card,
+    .workflow-card,
+    .process-step,
+    .exp-card,
+    .service-overview-card,
+    .apple-demo-card,
+    .pcard
+  ) {
+    scale: 1;
+    transition: none;
+  }
+
+  :is(
+    #skills .skill-card,
+    .project-card,
+    .service-card,
+    .studio-card,
+    .skill-card,
+    .skill-catalog-card,
+    .workflow-card,
+    .process-step,
+    .exp-card,
+    .service-overview-card,
+    .apple-demo-card,
+    .pcard
+  ):is(:hover, :has(:focus-visible)) {
+    scale: 1;
+  }
+
+  :is(
+    .projects-grid:has(> .project-card:hover) > .project-card:not(:hover),
+    .project-grid:has(> .project-card:hover) > .project-card:not(:hover),
+    .featured-grid:has(> .project-card:hover) > .project-card:not(:hover),
+    .skills-grid:has(> .skill-card:hover) > .skill-card:not(:hover),
+    .skills-catalog-grid:has(> .skill-catalog-card:hover) > .skill-catalog-card:not(:hover),
+    .workflow-grid:has(> .workflow-card:hover) > .workflow-card:not(:hover),
+    .process-grid:has(> .process-step:hover) > .process-step:not(:hover),
+    .services-catalog:has(> .service-overview-card:hover) > .service-overview-card:not(:hover),
+    .grid-3:has(> .studio-card:hover) > .studio-card:not(:hover),
+    .studio-card-stack:has(> .studio-card:hover) > .studio-card:not(:hover),
+    #experience:has(.exp-card:hover) .exp-card:not(:hover),
+    .pcard-grid:has(> .pcard:hover) > .pcard:not(:hover),
+    .apple-demo-grid:has(> .apple-demo-card:hover) > .apple-demo-card:not(:hover),
+    .services-orbit:has(.service-card-button:hover) .service-card-button:not(:hover),
+    .projects-grid:has(.project-card :focus-visible) > .project-card:not(:focus-within),
+    .project-grid:has(.project-card :focus-visible) > .project-card:not(:focus-within),
+    .featured-grid:has(.project-card :focus-visible) > .project-card:not(:focus-within),
+    .skills-grid:has(.skill-card :focus-visible) > .skill-card:not(:focus-within),
+    .skills-catalog-grid:has(.skill-catalog-card :focus-visible) > .skill-catalog-card:not(:focus-within),
+    .workflow-grid:has(.workflow-card :focus-visible) > .workflow-card:not(:focus-within),
+    .process-grid:has(.process-step :focus-visible) > .process-step:not(:focus-within),
+    .services-catalog:has(.service-overview-card :focus-visible) > .service-overview-card:not(:focus-within),
+    .grid-3:has(.studio-card :focus-visible) > .studio-card:not(:focus-within),
+    .studio-card-stack:has(.studio-card :focus-visible) > .studio-card:not(:focus-within),
+    #experience:has(.exp-card :focus-visible) .exp-card:not(:focus-within),
+    .pcard-grid:has(.pcard :focus-visible) > .pcard:not(:focus-within),
+    .apple-demo-grid:has(.apple-demo-card :focus-visible) > .apple-demo-card:not(:focus-within),
+    .services-orbit:has(.service-card-button:focus-visible) .service-card-button:not(:focus-visible)
+  ) {
+    scale: 1;
+  }
+
+  .service-card-button:hover,
+  .service-card-button:focus-visible {
+    scale: 1;
+  }
+
+  .project-card .project-image {
+    transition: none;
+  }
+
+  .project-card:hover .project-image,
+  .project-card:has(:focus-visible) .project-image {
+    transform: none;
+  }
+}

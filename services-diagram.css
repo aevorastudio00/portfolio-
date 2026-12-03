@@ -284,10 +284,6 @@
   backdrop-filter: blur(5px);
 }
 
-.service-dialog[open] {
-  animation: service-dialog-enter 180ms ease-out both;
-}
-
 .service-dialog-content {
   padding: clamp(1.35rem, 4vw, 2rem);
 }
@@ -417,11 +413,6 @@
 .service-dialog-cta:focus-visible {
   outline: 3px solid var(--service-accent);
   outline-offset: 3px;
-}
-
-@keyframes service-dialog-enter {
-  from { opacity: 0; transform: translateY(12px) scale(0.98); }
-  to { opacity: 1; transform: translateY(0) scale(1); }
 }
 
 @media (min-width: 821px) {

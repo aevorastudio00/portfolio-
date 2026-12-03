@@ -2855,7 +2855,7 @@
     main#main-content { padding-top: 70px; }
     #hero { background: var(--bg); }
     #hero .hero-title { color: var(--white); }
-    #hero .hero-title span { color: var(--cyan) !important; }
+    #hero .hero-title .line2 { color: var(--cyan) !important; }
     #hero .hero-desc { color: var(--muted); }
     #hero .hero-badge { background: var(--card); color: var(--muted); border-color: var(--border); }
     #hero .badge-dot { background: var(--blue); }
@@ -2887,7 +2887,7 @@
       font-size: clamp(2.5rem, 5.2vw, 4.25rem);
       line-height: 1.08;
     }
-    #hero .hero-title span { color: #BFDBFE !important; }
+    #hero .hero-title .line2 { color: #BFDBFE !important; }
     #hero .hero-desc {
       max-width: 760px;
       color: #F1F5F9;
@@ -2911,6 +2911,43 @@
     @media (max-width: 680px) {
       #hero { padding: 4rem 1.25rem 3rem; }
       #hero .hero-title { font-size: clamp(2.1rem, 8vw, 3rem); }
+    }
+
+    .hero-title-line {
+      display: block;
+      overflow: hidden;
+      padding-block: 0.06em;
+      margin-block: -0.06em;
+    }
+
+    .hero-title-line > span {
+      display: inline-block;
+      opacity: 0;
+      transform: translateY(115%);
+      animation: hero-mask-rise 1.3s cubic-bezier(0.16, 1, 0.3, 1) both;
+    }
+
+    .hero-title-line:first-child > span {
+      animation-delay: 450ms;
+    }
+
+    .hero-title-line:nth-child(2) > span {
+      animation-delay: 620ms;
+    }
+
+    @keyframes hero-mask-rise {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .hero-title-line > span {
+        animation: none;
+        opacity: 1;
+        transform: none;
+      }
     }
 
     #about, #skills, #projects, #experience { background: #FFFFFF; }
@@ -3006,6 +3043,8 @@
   <link rel="stylesheet" href="services-diagram.css">
   <link rel="stylesheet" href="portfolio-sections.css">
   <link rel="stylesheet" href="footer.css">
+  <link rel="stylesheet" href="button-motion.css">
+  <link rel="stylesheet" href="card-motion.css">
 </head>
 
 <body>
@@ -3035,7 +3074,8 @@
     <div class="hero-grid">
       <div class="hero-content">
         <h1 class="hero-title">
-          Digital experiences<br><span>built for growth.</span>
+          <span class="hero-title-line"><span>Digital experiences</span></span>
+          <span class="hero-title-line"><span class="line2">built for growth.</span></span>
         </h1>
         <p class="hero-desc">
           I build fast, polished websites and custom web apps for clients worldwide, using WordPress, Shopify, and modern full-stack tools.
