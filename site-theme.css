@@ -1,0 +1,751 @@
+:root {
+  color-scheme: dark;
+  --bg: #11150F;
+  --surface: #1A2018;
+  --card: #20271E;
+  --text: #F1F2E9;
+  --white: #F1F2E9;
+  --dark: #F1F2E9;
+  --muted: #A2AA97;
+  --border: #343C30;
+  --gold: #C7F36B;
+  --gold-dark: #C7F36B;
+  --gold-glow: rgba(199, 243, 107, 0.13);
+  --lime: #C7F36B;
+  --blue: #C7F36B;
+  --cyan: #C7F36B;
+  --blue-glow: rgba(199, 243, 107, 0.13);
+  --nav-bg: rgba(17, 21, 15, 0.94);
+  --shadow-sm: 0 8px 24px rgba(0, 0, 0, 0.16);
+  --shadow-md: 0 16px 38px rgba(0, 0, 0, 0.24);
+  --shadow-lg: 0 24px 56px rgba(0, 0, 0, 0.3);
+}
+
+html,
+body {
+  background: var(--bg) !important;
+  color: var(--text) !important;
+}
+
+body {
+  color-scheme: dark;
+}
+
+main,
+.page-main,
+.section-wrap,
+#about,
+#skills,
+#projects,
+#experience,
+#services,
+#process {
+  background-color: var(--bg) !important;
+  color: var(--text);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.page-title,
+.section-title,
+.project-title,
+.project-group-title,
+.featured-heading h2 {
+  color: var(--text);
+}
+
+.page-title span,
+.section-title span,
+.eyebrow,
+.section-tag,
+.section-tag::after,
+.eyebrow::before,
+.project-group-title span,
+.service-number,
+.skill-label,
+.workflow-step-label,
+.skill-category,
+.featured-kicker,
+.project-focus-label,
+.detail-category,
+.service-overview-tag {
+  color: var(--lime) !important;
+}
+
+.section-tag::after,
+.eyebrow::before {
+  background: var(--lime) !important;
+}
+
+p,
+.page-subtitle,
+.about-text,
+.intro,
+.project-desc,
+.projects-intro,
+.project-group-copy,
+.service-card p,
+.workflow-card p,
+.skill-desc,
+.exp-text {
+  color: var(--muted);
+}
+
+a {
+  text-decoration-color: rgba(199, 243, 107, 0.55);
+}
+
+a:hover,
+a:focus-visible {
+  color: var(--lime);
+}
+
+.site-navbar,
+nav.site-navbar {
+  background: rgba(17, 21, 15, 0.94) !important;
+  border-color: var(--border) !important;
+}
+
+.site-navbar .logo,
+.site-navbar .logo span,
+.site-navbar .nav-links a,
+nav.site-navbar ul a {
+  color: var(--text);
+}
+
+.site-navbar .nav-links a:hover,
+.site-navbar .nav-links a.active,
+.site-navbar .logo span:hover {
+  color: var(--lime);
+}
+
+.site-navbar .nav-links a::after {
+  background: var(--lime);
+}
+
+.nav-cta,
+.btn-primary,
+.nav-btn,
+.footer-cta,
+.contact-form button,
+.inquiry-form button,
+.project-filter[aria-pressed="true"],
+.project-filter:hover,
+.filter[aria-pressed="true"],
+.filter:hover {
+  border-color: var(--lime) !important;
+  background: var(--lime) !important;
+  color: #17200F !important;
+}
+
+.nav-cta:hover,
+.btn-primary:hover,
+.nav-btn:hover,
+.footer-cta:hover,
+.contact-form button:hover,
+.inquiry-form button:hover {
+  border-color: #D7FF8A !important;
+  background: #D7FF8A !important;
+  color: #17200F !important;
+}
+
+.btn-outline {
+  border-color: var(--border);
+  color: var(--text);
+}
+
+.btn-outline:hover {
+  border-color: var(--lime);
+  background: var(--gold-glow);
+  color: var(--lime);
+}
+
+.studio-card,
+.team-card,
+.service-card,
+.service-overview-card,
+.skill-card,
+.skill-catalog-card,
+.exp-card,
+.process-step,
+.workflow-card,
+.project-card,
+.featured-section,
+.contact-form,
+.inquiry-form,
+.detail-dialog,
+.search-box,
+.empty-state {
+  border-color: var(--border) !important;
+  background: var(--card) !important;
+  color: var(--text);
+  box-shadow: var(--shadow-sm);
+}
+
+.studio-card h3,
+.team-card h3,
+.service-card h3,
+.service-overview-card h3,
+.service-overview-card h2,
+.skill-card h3,
+.skill-catalog-card h3,
+.exp-card h3,
+.process-step h3,
+.workflow-card h3,
+.project-card .project-title {
+  color: var(--text) !important;
+}
+
+.studio-card p,
+.team-card p,
+.service-card p,
+.service-overview-card p,
+.service-overview-features li,
+.skill-card p,
+.skill-catalog-card p,
+.exp-card p,
+.process-step p,
+.workflow-card p,
+.project-card .project-desc {
+  color: var(--muted) !important;
+}
+
+.service-overview-card .service-overview-tag,
+.skill-catalog-card .skill-category {
+  color: var(--lime) !important;
+}
+
+.team-avatar {
+  border-color: rgba(199, 243, 107, 0.4) !important;
+  background-color: var(--surface) !important;
+}
+
+.tag-chip,
+.skill-tags span,
+.service-tags span,
+.skill-catalog-tags span,
+.stack-list span,
+.exp-tag,
+.tech-tag,
+.project-card .tech-tag,
+.detail-tags span {
+  border-color: rgba(199, 243, 107, 0.2) !important;
+  background: rgba(199, 243, 107, 0.08) !important;
+  color: #DDE8CF !important;
+}
+
+.skill-icon {
+  border: 1px solid rgba(199, 243, 107, 0.28);
+  background: rgba(199, 243, 107, 0.1);
+  color: var(--lime) !important;
+}
+
+.skill-icon i {
+  color: inherit;
+}
+
+.workflow-card,
+.process-step {
+  --step-accent: var(--lime);
+}
+
+.workflow-grid::before,
+#process .process-grid::before {
+  background: linear-gradient(90deg, transparent, var(--lime), transparent) !important;
+}
+
+.skill-catalog-card,
+.skill-card,
+.service-overview-card {
+  --skill-accent: var(--lime) !important;
+  --service-accent: var(--lime) !important;
+}
+
+.skill-card--mern,
+.skill-card--wordpress,
+.skill-card--python {
+  --skill-accent: var(--lime) !important;
+}
+
+.workflow-icon,
+.studio-card-icon,
+.service-overview-icon {
+  border-color: rgba(199, 243, 107, 0.28);
+  background: rgba(199, 243, 107, 0.1);
+  color: var(--lime) !important;
+}
+
+.service-overview-number,
+.service-overview-tag,
+.service-overview-features i {
+  color: var(--lime) !important;
+}
+
+.service-overview-tools span {
+  border-color: rgba(199, 243, 107, 0.2) !important;
+  background: rgba(199, 243, 107, 0.08) !important;
+  color: #DDE8CF !important;
+}
+
+.skill-bar-track,
+.image-placeholder {
+  border-color: var(--border);
+  background: var(--surface);
+}
+
+.skill-bar-fill {
+  background: var(--lime);
+}
+
+.contact-form,
+.inquiry-form {
+  background: #EEF0E6 !important;
+  color: #1B2118 !important;
+}
+
+.contact-form label,
+.inquiry-form label,
+.contact-form p,
+.inquiry-form p {
+  color: #454D40 !important;
+}
+
+.contact-form input,
+.contact-form textarea,
+.contact-form select,
+.inquiry-form input,
+.inquiry-form textarea,
+.inquiry-form select {
+  border-color: #D2D7C8 !important;
+  background: #F8F9F3 !important;
+  color: #1B2118 !important;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder,
+.inquiry-form input::placeholder,
+.inquiry-form textarea::placeholder {
+  color: #777F70;
+}
+
+.site-footer {
+  border-color: var(--border);
+  background: #0D110C;
+  color: var(--muted);
+}
+
+.site-footer::before {
+  background: linear-gradient(90deg, transparent, var(--lime), transparent);
+}
+
+.site-footer .footer-brand,
+.site-footer .footer-heading {
+  color: var(--text);
+}
+
+.site-footer .footer-brand img {
+  border-color: var(--border);
+  background: var(--surface);
+}
+
+.site-footer .footer-description,
+.site-footer .footer-note,
+.site-footer .footer-links a,
+.site-footer .footer-contact a,
+.site-footer .footer-bottom {
+  color: var(--muted);
+}
+
+.site-footer .footer-heading::after,
+.site-footer .footer-contact i {
+  color: var(--lime);
+}
+
+.site-footer .footer-heading::after {
+  background: var(--lime);
+}
+
+.site-footer .footer-contact i {
+  background: transparent;
+}
+
+.site-footer .footer-links a:hover,
+.site-footer .footer-contact a:hover {
+  color: var(--lime);
+}
+
+.site-footer .footer-social-link,
+.site-footer .footer-cta {
+  border-color: var(--border);
+  color: var(--lime);
+}
+
+.site-footer .footer-social-link:hover,
+.site-footer .footer-cta:hover {
+  border-color: var(--lime);
+  background: var(--lime);
+  color: #17200F;
+}
+
+#hero {
+  background-color: var(--bg) !important;
+}
+
+#hero::before {
+  background: linear-gradient(90deg, rgba(17, 21, 15, 0.9), rgba(17, 21, 15, 0.54)) !important;
+}
+
+#hero .hero-title,
+#hero .hero-proof strong {
+  color: var(--text) !important;
+}
+
+#hero .hero-title .line2,
+#hero .hero-badge,
+#hero .hero-badge .badge-dot {
+  color: var(--lime) !important;
+}
+
+#hero .hero-badge {
+  border-color: rgba(199, 243, 107, 0.34) !important;
+  background: rgba(17, 21, 15, 0.74) !important;
+}
+
+#hero .hero-desc,
+#hero .hero-proof span {
+  color: #C0C7B7 !important;
+}
+
+#hero .hero-proof {
+  border-color: rgba(199, 243, 107, 0.32) !important;
+}
+
+#about .gsv-dot {
+  background: var(--lime) !important;
+}
+
+.gsv-label {
+  border-color: var(--border) !important;
+  background: var(--card) !important;
+  color: var(--text) !important;
+  box-shadow: var(--shadow-sm);
+}
+
+.gsv-arrow,
+.gsv-worldwide-label strong {
+  color: var(--lime) !important;
+}
+
+.gsv-worldwide-label {
+  color: var(--muted) !important;
+}
+
+#services .services-feature-copy h3 {
+  color: var(--text) !important;
+}
+
+#services .services-feature-copy p:not(.services-feature-kicker) {
+  color: var(--muted) !important;
+}
+
+#services .services-feature-kicker {
+  color: var(--lime) !important;
+}
+
+#services .services-feature-cta,
+#services .services-feature-cta:hover {
+  border-color: var(--lime) !important;
+  background: var(--lime) !important;
+  color: #17200F !important;
+}
+
+#experience .exp-company {
+  color: var(--lime) !important;
+}
+
+#experience .exp-role {
+  color: var(--text) !important;
+}
+
+#experience .exp-text {
+  color: var(--muted) !important;
+}
+
+#experience .exp-card {
+  transform: none !important;
+  scale: 1 !important;
+}
+
+#about,
+#skills,
+#projects,
+#experience,
+#services,
+#process {
+  background: var(--bg) !important;
+}
+
+#contact {
+  background: var(--lime) !important;
+  color: #17200F !important;
+}
+
+#contact .section-title,
+#contact .section-title span,
+#contact .section-tag,
+#contact .contact-copy,
+#contact .contact-copy a,
+#contact .contact-response {
+  color: #17200F !important;
+}
+
+#contact .section-tag::after {
+  background: rgba(23, 32, 15, 0.42) !important;
+}
+
+.project-filter,
+.filter {
+  border-color: var(--border);
+  background: var(--surface);
+  color: var(--muted);
+}
+
+.project-filter[aria-pressed="true"],
+.project-filter:hover,
+.filter[aria-pressed="true"],
+.filter:hover {
+  color: #17200F;
+}
+
+.project-card:hover,
+.project-card:focus-visible,
+.studio-card:hover,
+.team-card:hover,
+.service-card:hover,
+.skill-card:hover,
+.skill-catalog-card:hover {
+  border-color: var(--lime) !important;
+}
+
+.project-card .project-media,
+.project-media {
+  border-color: var(--border);
+  background: var(--surface);
+}
+
+.project-card .project-link,
+.project-link {
+  color: var(--muted);
+}
+
+.project-card .project-link:hover,
+.project-card .project-link.live,
+.project-link:hover,
+.project-link.live {
+  color: var(--lime);
+}
+
+.project-card .project-link:not(.live) {
+  border-color: var(--border);
+  background: transparent;
+  color: var(--text);
+}
+
+.project-card .project-link:not(.live):hover {
+  border-color: var(--lime);
+  background: var(--gold-glow);
+  color: var(--lime);
+}
+
+.project-card .project-details {
+  border-color: var(--border);
+  background: var(--surface);
+  color: var(--text);
+}
+
+.project-card .project-details:hover {
+  border-color: var(--lime);
+  background: var(--gold-glow);
+  color: var(--lime);
+}
+
+.project-card .project-details:focus-visible,
+.filter:focus-visible,
+.detail-close:focus-visible,
+.detail-live:focus-visible {
+  outline: 3px solid rgba(199, 243, 107, 0.55);
+  outline-offset: 3px;
+}
+
+.projects-hero {
+  --hero-background: var(--bg);
+  background: var(--bg);
+}
+
+.projects-hero h1,
+.projects-hero .intro {
+  color: var(--text) !important;
+}
+
+.projects-hero h1 span {
+  color: var(--lime) !important;
+}
+
+.projects-hero .eyebrow::before {
+  background: var(--lime) !important;
+}
+
+.projects-hero-visual {
+  background: var(--surface);
+}
+
+.projects-hero-visual::before {
+  background: linear-gradient(90deg, var(--hero-background), rgba(17, 21, 15, 0.82) 35%, rgba(17, 21, 15, 0.22) 78%, transparent) !important;
+}
+
+#projectGrid.is-filtered .project-card:not([hidden]) {
+  opacity: 1 !important;
+}
+
+.detail-dialog {
+  color: var(--text);
+}
+
+.detail-image-wrap {
+  background: var(--bg);
+}
+
+.detail-close {
+  border-color: var(--border);
+  background: var(--surface);
+  color: var(--text);
+}
+
+.detail-close:hover,
+.detail-category,
+.detail-overview-label {
+  color: var(--lime);
+}
+
+.detail-description {
+  color: var(--muted);
+}
+
+.detail-live {
+  background: var(--lime);
+  color: #17200F;
+}
+
+.detail-live:hover {
+  background: #D7FF8A;
+  color: #17200F;
+}
+
+.services-feature-banner {
+  border-color: var(--border) !important;
+  background: var(--card) !important;
+}
+
+.services-diagram {
+  --services-ink: var(--text);
+  --services-muted: var(--muted);
+  --service-accent: var(--lime);
+  color: var(--text);
+}
+
+.services-diagram .services-orbit {
+  background:
+    radial-gradient(ellipse at 50% 50%, rgba(199, 243, 107, 0.08), transparent 34%),
+    radial-gradient(ellipse at 50% 50%, rgba(255, 255, 255, 0.025), transparent 72%);
+}
+
+.services-diagram .services-connector,
+.services-diagram .services-stand,
+.services-diagram .services-ground,
+.services-diagram .services-ground-hatch {
+  stroke: rgba(199, 243, 107, 0.58) !important;
+}
+
+.services-diagram .services-hub {
+  border-color: var(--lime);
+  background: linear-gradient(145deg, #283021, #151A12);
+  box-shadow: 0 0 0 1px rgba(199, 243, 107, 0.3), 0 14px 36px rgba(0, 0, 0, 0.28);
+  color: var(--text);
+}
+
+.services-diagram .services-hub-count {
+  color: var(--lime);
+}
+
+.services-diagram .service-node,
+.services-diagram .service-dialog {
+  --service-accent: var(--lime) !important;
+}
+
+.services-diagram .service-card-button::before,
+.services-diagram .service-tag::before {
+  background: var(--card);
+}
+
+.services-diagram .service-card-summary,
+.services-diagram .services-diagram-hint {
+  color: var(--muted);
+}
+
+.services-diagram .service-dialog {
+  border-color: var(--border);
+  background: var(--card);
+  color: var(--text);
+}
+
+.services-diagram .service-dialog-description,
+.services-diagram .service-dialog-features li {
+  color: var(--muted);
+}
+
+.services-diagram .service-dialog-icon,
+.services-diagram .service-dialog-tags span {
+  border-color: var(--border);
+  background: var(--surface);
+  color: var(--muted);
+}
+
+.services-diagram .service-dialog-close {
+  border-color: var(--border);
+  background: var(--surface);
+  color: var(--text);
+}
+
+.services-diagram .service-dialog-cta {
+  background: var(--lime);
+  color: #17200F;
+}
+
+.services-diagram .diagram-node,
+.services-diagram .service-label,
+.services-diagram .diagram-tooltip,
+.services-diagram .service-popover {
+  border-color: var(--border);
+  background: var(--card);
+  color: var(--text);
+}
+
+input:focus,
+textarea:focus,
+select:focus,
+button:focus-visible,
+a:focus-visible {
+  outline-color: var(--lime);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+  }
+}

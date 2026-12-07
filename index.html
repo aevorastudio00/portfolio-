@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#D4AF37">
+  <meta name="theme-color" content="#11150F">
   <meta name="robots" content="index, follow">
   <meta name="author" content="Aevora Studios">
   <meta name="keywords" content="Aevora Studios, web developer Karachi, MERN developer, WordPress developer, Shopify developer, Python developer">
@@ -3045,6 +3045,7 @@
   <link rel="stylesheet" href="footer.css">
   <link rel="stylesheet" href="button-motion.css">
   <link rel="stylesheet" href="card-motion.css">
+  <link rel="stylesheet" href="site-theme.css">
 </head>
 
 <body>
@@ -4207,15 +4208,15 @@
       let rot = 0;
 
       const DOTS = [
-        { lon: -74,  lat: 40,  color: '#D4AF37' },
-        { lon:   0,  lat: 51,  color: '#0284C7' },
-        { lon:  55,  lat: 25,  color: '#10B981' },
-        { lon: 121,  lat: 31,  color: '#8B5CF6' },
-        { lon: -43,  lat: -23, color: '#F97316' },
-        { lon:  28,  lat: -26, color: '#D4AF37' },
-        { lon: 139,  lat: 36,  color: '#0284C7' },
-        { lon:  73,  lat: 33,  color: '#10B981' },
-        { lon: -58,  lat: -34, color: '#8B5CF6' },
+        { lon: -74,  lat: 40,  color: '#61D8CC' },
+        { lon:   0,  lat: 51,  color: '#61D8CC' },
+        { lon:  55,  lat: 25,  color: '#61D8CC' },
+        { lon: 121,  lat: 31,  color: '#61D8CC' },
+        { lon: -43,  lat: -23, color: '#61D8CC' },
+        { lon:  28,  lat: -26, color: '#61D8CC' },
+        { lon: 139,  lat: 36,  color: '#61D8CC' },
+        { lon:  73,  lat: 33,  color: '#61D8CC' },
+        { lon: -58,  lat: -34, color: '#61D8CC' },
       ];
 
       const LABEL_ANCHORS = [
@@ -4268,10 +4269,10 @@
           ctx.moveTo(p0.px, p0.py);
           ctx.lineTo(p1.px, p1.py);
           if (avgZ > 0) {
-            ctx.strokeStyle = `rgba(15, 23, 42, ${0.18 + avgZ * 0.38})`;
+            ctx.strokeStyle = `rgba(255, 255, 255, ${0.18 + avgZ * 0.32})`;
             ctx.lineWidth = 0.5 + avgZ * 0.45;
           } else {
-            ctx.strokeStyle = 'rgba(15, 23, 42, 0.055)';
+            ctx.strokeStyle = 'rgba(255, 255, 255, 0.1)';
             ctx.lineWidth = 0.4;
           }
           ctx.stroke();
@@ -4280,21 +4281,6 @@
 
       function drawGlobe() {
         const STEPS = 72;
-
-        // Subtle 3D spherical volume shading inside the sphere only (transparent outside)
-        ctx.save();
-        ctx.beginPath();
-        ctx.arc(CX, CY, R * 1.03, 0, Math.PI * 2);
-        const sphereShade = ctx.createRadialGradient(
-          CX - R * 0.35, CY - R * 0.35, R * 0.08,
-          CX + R * 0.15, CY + R * 0.15, R * 1.05
-        );
-        sphereShade.addColorStop(0, 'rgba(255, 255, 255, 0.55)');
-        sphereShade.addColorStop(0.55, 'rgba(226, 232, 240, 0.15)');
-        sphereShade.addColorStop(1, 'rgba(15, 23, 42, 0.11)');
-        ctx.fillStyle = sphereShade;
-        ctx.fill();
-        ctx.restore();
 
         // Dense 22 longitude meridians converging at the tilted North Pole
         const NUM_MERIDIANS = 22;
@@ -4326,13 +4312,13 @@
         const pole = project(0, 1, 0);
         ctx.beginPath();
         ctx.arc(pole.px, pole.py, 2.2, 0, Math.PI * 2);
-        ctx.fillStyle = 'rgba(15, 23, 42, 0.55)';
+        ctx.fillStyle = 'rgba(255, 255, 255, 0.72)';
         ctx.fill();
 
         // Outer sphere rim (exact perspective horizon radius for fov=3.4)
         ctx.beginPath();
         ctx.arc(CX, CY, R * 1.046, 0, Math.PI * 2);
-        ctx.strokeStyle = 'rgba(15, 23, 42, 0.45)';
+        ctx.strokeStyle = 'rgba(255, 255, 255, 0.42)';
         ctx.lineWidth = 1.1;
         ctx.stroke();
 
@@ -4341,7 +4327,7 @@
         ctx.setLineDash([1.5, 4.5]);
         ctx.beginPath();
         ctx.arc(CX, CY + 6, R + 22, Math.PI * 1.1, Math.PI * 1.9);
-        ctx.strokeStyle = 'rgba(15, 23, 42, 0.35)';
+        ctx.strokeStyle = 'rgba(255, 255, 255, 0.24)';
         ctx.lineWidth = 1;
         ctx.stroke();
         ctx.restore();
@@ -4364,7 +4350,7 @@
           ctx.beginPath();
           ctx.moveTo(a.px, a.py);
           ctx.quadraticCurveTo(cpx, cpy, b.px, b.py);
-          ctx.strokeStyle = 'rgba(2, 132, 199, 0.34)';
+          ctx.strokeStyle = 'rgba(255, 255, 255, 0.32)';
           ctx.lineWidth = 1;
           ctx.stroke();
 
@@ -4375,7 +4361,7 @@
           const py = inv * inv * a.py + 2 * inv * u * cpy + u * u * b.py;
           ctx.beginPath();
           ctx.arc(px, py, 2.2, 0, Math.PI * 2);
-          ctx.fillStyle = '#0284C7';
+          ctx.fillStyle = '#74E3D8';
           ctx.fill();
           ctx.restore();
         });
@@ -4400,7 +4386,7 @@
 
           ctx.beginPath();
           ctx.arc(d.px, d.py, 3.4, 0, Math.PI*2);
-          ctx.fillStyle = '#fff';
+          ctx.fillStyle = '#D8F4F0';
           ctx.fill();
           ctx.beginPath();
           ctx.arc(d.px, d.py, 2.2, 0, Math.PI*2);
@@ -4432,14 +4418,14 @@
           ctx.beginPath();
           ctx.moveTo(dx, dy);
           ctx.quadraticCurveTo(cpx, cpy, lx, ly);
-          ctx.strokeStyle = 'rgba(15, 23, 42, 0.38)';
+          ctx.strokeStyle = 'rgba(255, 255, 255, 0.3)';
           ctx.lineWidth = 1;
           ctx.stroke();
           ctx.restore();
 
           ctx.beginPath();
           ctx.arc(lx, ly, 2.5, 0, Math.PI*2);
-          ctx.fillStyle = 'rgba(15, 23, 42, 0.55)';
+          ctx.fillStyle = 'rgba(97, 216, 204, 0.72)';
           ctx.fill();
         });
       }
