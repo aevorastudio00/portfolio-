@@ -641,7 +641,7 @@ main.page-main {
   min-width: 0;
   flex-direction: column;
   align-items: center;
-  padding: 2rem 1.5rem 1.75rem;
+  padding: 1rem 1rem 1.5rem;
   border: 1px solid var(--border);
   border-radius: 20px;
   background: linear-gradient(160deg, #FFFFFF 0%, #FBFCFF 100%);
@@ -659,21 +659,15 @@ main.page-main {
 .team-avatar {
   position: relative;
   display: grid;
-  width: 112px;
+  width: 100%;
   aspect-ratio: 1;
   place-items: center;
   overflow: hidden;
-  margin-bottom: 1.1rem;
-  border: 4px solid #FFFFFF;
-  border-radius: 50%;
-  outline: 2px solid rgba(212, 175, 55, 0.5);
-  background: radial-gradient(circle at 30% 25%, #FFF8DE, #E9D38A 72%, #D4AF37);
+  margin-bottom: 1rem;
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  border-radius: 14px;
+  background: #07152D;
   box-shadow: 0 8px 22px rgba(17, 24, 39, 0.1);
-  color: #5B4510;
-  font-family: var(--font-head);
-  font-size: 1.8rem;
-  font-weight: 700;
-  letter-spacing: -0.06em;
 }
 
 .team-avatar img {
@@ -681,8 +675,8 @@ main.page-main {
   inset: 0;
   width: 100%;
   height: 100%;
-  border-radius: 50%;
-  object-fit: cover;
+  border-radius: inherit;
+  object-fit: contain;
 }
 
 .team-card h3 {
