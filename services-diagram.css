@@ -153,8 +153,7 @@
 }
 
 .service-card-button:hover {
-  filter: drop-shadow(0 10px 12px rgba(17, 24, 39, 0.12));
-  transform: translateY(-3px);
+  filter: none;
 }
 
 .service-card-button:focus-visible,
@@ -533,7 +532,7 @@
     padding: 1.7rem 1.35rem 1.15rem;
     border: 1px solid var(--service-accent);
     border-radius: 18px;
-    background: #fff;
+    background: var(--card, #fff);
     clip-path: none;
     text-align: left;
   }

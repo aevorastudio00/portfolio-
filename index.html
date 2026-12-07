@@ -608,7 +608,6 @@
     }
 
     .skill-card:hover {
-      transform: translateY(-3px);
       border-color: var(--blue);
       box-shadow: none;
     }
@@ -861,7 +860,6 @@
     }
 
     .project-card:hover {
-      transform: translateY(-4px);
       border-color: var(--blue);
       box-shadow: none;
     }
@@ -1065,7 +1063,6 @@
 
     .service-card:hover {
       background: var(--surface);
-      transform: translateY(-3px);
     }
 
     .service-number {
@@ -1581,7 +1578,6 @@
 
     .skill-card:hover,
     .project-card:hover {
-      transform: translateY(-4px);
       border-color: var(--blue);
       box-shadow: none;
     }
@@ -1976,7 +1972,6 @@
     }
 
     .service-card:hover {
-      transform: translateY(-4px);
       border-color: #D1D5DB;
       background: #fff;
       box-shadow: 0 14px 30px rgba(17, 24, 39, 0.06);
@@ -2026,7 +2021,6 @@
     }
 
     .skill-card:hover {
-      transform: translateY(-4px);
       border-color: #D1D5DB;
       box-shadow: 0 14px 30px rgba(17, 24, 39, 0.06);
     }
@@ -2040,7 +2034,6 @@
     }
 
     .project-card:hover {
-      transform: translateY(-4px);
       border-color: #D1D5DB;
       box-shadow: 0 14px 30px rgba(17, 24, 39, 0.08);
     }
@@ -3094,6 +3087,13 @@
     </div>
   </section>
 
+  <section class="editorial-statement" aria-labelledby="home-statement-title">
+    <div class="editorial-statement__inner">
+      <p class="editorial-statement__eyebrow">A good digital partner should</p>
+      <h2 id="home-statement-title">Make the complex feel <span>clear.</span> Make the ambitious feel <em>possible.</em></h2>
+    </div>
+  </section>
+
   <!-- ABOUT -->
   <section id="about">
     <div class="section-inner">
@@ -3945,41 +3945,29 @@
       <div class="section-tag reveal">A clear process</div>
       <h2 class="section-title reveal">Development <span>Workflow</span></h2>
       <div class="process-grid">
-        <article class="process-step workflow-card workflow-step--discover reveal" data-delay="0">
-          <div class="workflow-card-top">
-            <span class="workflow-icon" aria-hidden="true"><i class="fa-solid fa-compass"></i></span>
-            <span class="workflow-index">01</span>
-          </div>
-          <span class="workflow-step-label">01 / DISCOVERY</span>
-          <h3>Start with the right questions</h3>
-          <p>We learn about your goals, audience, and requirements before settling on the right solution.</p>
+        <article class="process-step workflow-step--discover reveal" data-delay="0">
+          <span class="process-marker" aria-hidden="true"></span>
+          <span class="workflow-step-label">01</span>
+          <h3>Discovery</h3>
+          <p>We listen closely, ask better questions, and get aligned on what success should look like.</p>
         </article>
-        <article class="process-step workflow-card workflow-step--plan reveal" data-delay="100">
-          <div class="workflow-card-top">
-            <span class="workflow-icon" aria-hidden="true"><i class="fa-solid fa-diagram-project"></i></span>
-            <span class="workflow-index">02</span>
-          </div>
-          <span class="workflow-step-label">02 / ARCHITECTURE</span>
-          <h3>Plan for the right foundation</h3>
-          <p>We shape the structure, design direction, and feature plan around the people using the product.</p>
+        <article class="process-step workflow-step--plan reveal" data-delay="100">
+          <span class="process-marker" aria-hidden="true"></span>
+          <span class="workflow-step-label">02</span>
+          <h3>Strategy &amp; design</h3>
+          <p>We shape the experience, map the details, and turn the direction into something you can see.</p>
         </article>
-        <article class="process-step workflow-card workflow-step--build reveal" data-delay="200">
-          <div class="workflow-card-top">
-            <span class="workflow-icon" aria-hidden="true"><i class="fa-solid fa-code"></i></span>
-            <span class="workflow-index">03</span>
-          </div>
-          <span class="workflow-step-label">03 / BUILD</span>
-          <h3>Build with care</h3>
-          <p>We develop responsive pages and useful features, sharing progress so the work stays aligned.</p>
+        <article class="process-step workflow-step--build reveal" data-delay="200">
+          <span class="process-marker" aria-hidden="true"></span>
+          <span class="workflow-step-label">03</span>
+          <h3>Engineering</h3>
+          <p>We build with care, share progress often, and keep the work moving in the open.</p>
         </article>
-        <article class="process-step workflow-card workflow-step--launch reveal" data-delay="300">
-          <div class="workflow-card-top">
-            <span class="workflow-icon" aria-hidden="true"><i class="fa-solid fa-rocket"></i></span>
-            <span class="workflow-index">04</span>
-          </div>
-          <span class="workflow-step-label">04 / DEPLOY</span>
-          <h3>Test, launch, and improve</h3>
-          <p>We check the experience across devices, refine the details, and prepare for a confident launch.</p>
+        <article class="process-step workflow-step--launch reveal" data-delay="300">
+          <span class="process-marker" aria-hidden="true"></span>
+          <span class="workflow-step-label">04</span>
+          <h3>Testing &amp; launch</h3>
+          <p>We test the design, get your team ready to go live, then stay close as your product grows.</p>
         </article>
       </div>
     </div>
@@ -4040,6 +4028,7 @@
             href="mailto:infoaevora00@gmail.com">infoaevora00@gmail.com</a><br><span class="contact-response">Typical response: within 24 hours</span></p>
       </div>
       <form class="inquiry-form reveal-right" id="projectForm">
+        <p class="form-eyebrow">LET'S MAKE SOMETHING GOOD.<span aria-hidden="true">↗</span></p>
         <label>Your name<input name="name" autocomplete="name" required></label>
         <label>Your email<input name="email" type="email" autocomplete="email" required></label>
         <label>What do you need?
@@ -4053,7 +4042,7 @@
           </select>
         </label>
         <label>Tell us about your project<textarea name="message" required></textarea></label>
-        <button type="submit">Send project enquiry ↗</button>
+        <button type="submit"><span>Send your inquiry</span><span aria-hidden="true">↗</span></button>
         <p class="form-note">This opens your email app with your project details ready to send.</p>
       </form>
     </div>

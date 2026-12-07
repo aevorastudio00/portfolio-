@@ -71,34 +71,44 @@
           </div>
         </div>
 
-        <form class="contact-form" id="projectForm">
-          <div class="form-group">
-            <label for="contactName">Your name</label>
-            <input id="contactName" name="name" autocomplete="name" required placeholder="John Doe">
-          </div>
-          <div class="form-group">
-            <label for="contactEmail">Your email</label>
-            <input id="contactEmail" name="email" type="email" autocomplete="email" required placeholder="john@example.com">
-          </div>
-          <div class="form-group">
-            <label for="contactService">What do you need?</label>
-            <select id="contactService" name="service" required>
-              <option value="">Choose a service</option>
-              <option>WordPress / Shopify / e-commerce</option>
-              <option>Custom web app / full-stack development</option>
-              <option>Frontend / backend development</option>
-              <option>UI/UX / graphic design</option>
-              <option>Something else</option>
-            </select>
-          </div>
-          <div class="form-group">
-            <label for="contactMessage">Tell us about your project</label>
-            <textarea id="contactMessage" name="message" required rows="5" placeholder="Describe your project, timeline, and budget..."></textarea>
-          </div>
-          <button class="btn-primary" type="submit" style="width:100%;justify-content:center;">Send project enquiry <i class="fa-solid fa-arrow-right"></i></button>
-          <p style="font-size:0.8rem;color:var(--muted);text-align:center;">This opens your email app with your project details ready to send.</p>
-        </form>
+        <div class="contact-form-frame">
+          <form class="contact-form" id="projectForm">
+            <p class="form-eyebrow">LET'S MAKE SOMETHING GOOD.<span aria-hidden="true">↗</span></p>
+            <div class="form-group">
+              <label for="contactName">Your name</label>
+              <input id="contactName" name="name" autocomplete="name" required placeholder="John Doe">
+            </div>
+            <div class="form-group">
+              <label for="contactEmail">Your email</label>
+              <input id="contactEmail" name="email" type="email" autocomplete="email" required placeholder="john@example.com">
+            </div>
+            <div class="form-group">
+              <label for="contactService">What do you need?</label>
+              <select id="contactService" name="service" required>
+                <option value="">Choose a service</option>
+                <option>WordPress / Shopify / e-commerce</option>
+                <option>Custom web app / full-stack development</option>
+                <option>Frontend / backend development</option>
+                <option>UI/UX / graphic design</option>
+                <option>Something else</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="contactMessage">Tell us about your project</label>
+              <textarea id="contactMessage" name="message" required rows="5" placeholder="Describe your project, timeline, and budget..."></textarea>
+            </div>
+            <button class="btn-primary" type="submit"><span>Send your inquiry</span><span aria-hidden="true">↗</span></button>
+            <p style="font-size:0.8rem;color:var(--muted);text-align:center;">This opens your email app with your project details ready to send.</p>
+          </form>
+        </div>
       </div>
+
+      <section class="editorial-statement contact-statement" aria-labelledby="contact-statement-title">
+        <div class="editorial-statement__inner">
+          <p class="editorial-statement__eyebrow">A good place to begin</p>
+          <h2 id="contact-statement-title">Good work starts with a clear <span>conversation.</span></h2>
+        </div>
+      </section>
     </section>
   </main>
 

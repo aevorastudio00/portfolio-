@@ -57,7 +57,7 @@
       transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
     }
     .project-card:hover, .project-card:focus-visible {
-      transform: translateY(-4px); border-color: var(--lime);
+      border-color: var(--lime);
       box-shadow: none; outline: none;
     }
     .project-card .project-media {
@@ -148,7 +148,7 @@
     }
     .project-card { background: var(--card); box-shadow: none; transition: transform 0.2s ease, border-color 0.2s ease; }
     .project-card:hover, .project-card:focus-visible {
-      transform: translateY(-4px); border-color: var(--lime); box-shadow: none;
+      border-color: var(--lime); box-shadow: none;
     }
     .project-card .project-media { background-color: var(--surface); }
     .project-card .project-media::after { display: none; }
@@ -190,7 +190,6 @@
       transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
     }
     .project-card:hover, .project-card:focus-visible {
-      transform: translateY(-4px);
       border-color: #D1D5DB;
       box-shadow: 0 14px 30px rgba(17,24,39,0.08);
     }
@@ -588,6 +587,23 @@
     </div>
   </section>
   <main>
+    <section class="editorial-split projects-editorial" aria-labelledby="projects-story-title">
+      <div class="editorial-split__visual">
+        <img src="assets/images/aevora-team-workshop.webp" alt="Bright open-plan workspace prepared for collaborative digital projects" width="1800" height="1200" loading="eager" decoding="async">
+      </div>
+      <div class="editorial-split__copy">
+        <p class="editorial-split__eyebrow">01 / WORK WITH PURPOSE</p>
+        <h2 id="projects-story-title">Good work should move things <span>forward.</span></h2>
+        <p>Every project starts with a real business goal. We bring the right platform, a clear experience, and considered engineering together to help make that goal achievable.</p>
+        <p>Browse examples across WordPress, Shopify, and custom web applications, then explore the details behind each build.</p>
+        <a class="editorial-split__link" href="#projectCollection">Explore the work <span aria-hidden="true">↓</span></a>
+        <div class="editorial-stats" aria-label="Our project focus">
+          <div><strong>03</strong><span>platform pathways</span></div>
+          <div><strong>06</strong><span>connected services</span></div>
+          <div><strong>01</strong><span>goal: useful outcomes</span></div>
+        </div>
+      </div>
+    </section>
     <section class="featured-section" id="featuredSection" aria-labelledby="featuredTitle" hidden>
       <div class="featured-heading">
         <div>
@@ -749,11 +765,12 @@
       const title = card.querySelector('.project-title');
       const description = card.querySelector('.project-desc');
       const badge = card.querySelector('.project-badge');
+      const category = card.querySelector('.project-category');
       const liveLink = card.querySelector('.project-link.live');
       lastFocusedControl = trigger;
       detailImage.src = image.src;
       detailImage.alt = image.alt || `${title.textContent.trim()} project preview`;
-      detailCategory.textContent = badge ? badge.textContent.trim() : categories[card.dataset.category];
+      detailCategory.textContent = category ? category.textContent.trim() : badge ? badge.textContent.trim() : categories[card.dataset.category];
       detailTitle.textContent = title.textContent.trim();
       detailDescription.textContent = description.textContent.trim();
       detailTags.replaceChildren();
@@ -801,16 +818,12 @@
       const badge = card.querySelector('.project-badge');
       const image = card.querySelector('.project-image');
       if (featured) image.loading = 'eager';
-      const focusLabel = document.createElement('p');
-      focusLabel.className = 'project-focus-label';
-      focusLabel.textContent = 'Project focus';
-      description.before(focusLabel);
       const detailsButton = document.createElement('button');
       detailsButton.className = 'project-details';
       detailsButton.type = 'button';
       detailsButton.textContent = 'View details';
       detailsButton.setAttribute('aria-label', `View details for ${title.textContent.trim()}`);
-      card.querySelector('.project-links').append(detailsButton);
+      card.querySelector('.project-media').append(detailsButton);
       card.dataset.search = [
         title.textContent,
         description.textContent,
@@ -862,10 +875,13 @@
               <span class="project-badge">${project.featured ? 'Featured' : categories[project.category] || 'Project'}</span>
             </div>
             <div class="project-content">
-              <h2 class="project-title">${project.title}</h2>
+              <p class="project-category">${project.tech.slice(1, 3).reverse().join(' · ') || categories[project.category] || 'Selected work'}</p>
+              <div class="project-title-row">
+                <h2 class="project-title">${project.title}</h2>
+                ${project.live ? `<a class="project-link live" href="${project.live}" target="_blank" rel="noopener noreferrer">Live site <span aria-hidden="true">↗</span></a>` : ''}
+              </div>
               <p class="project-desc">${project.description}</p>
               <div class="project-tech">${project.tech.map(tag => `<span class="tech-tag">${tag}</span>`).join('')}</div>
-              <div class="project-links">${project.live ? `<a class="project-link live" href="${project.live}" target="_blank" rel="noopener noreferrer">View live</a>` : ''}</div>
             </div>`;
           const finalCard = prepareCard(card);
           grid.append(finalCard);
