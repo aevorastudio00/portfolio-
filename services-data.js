@@ -4,6 +4,7 @@ window.AEVORA_SERVICES = [
     number: "01",
     position: "top",
     tag: "BUILD",
+    featured: true,
     icon: "fa-solid fa-code",
     color: "#EAB308",
     title: "Web Development",

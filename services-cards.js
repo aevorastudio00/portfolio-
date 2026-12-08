@@ -27,16 +27,35 @@
         <span class="service-overview-icon"><i class="${escapeHtml(service.icon)}" aria-hidden="true"></i></span>
         <span class="service-overview-number">${escapeHtml(service.number)}</span>
       </div>
-      <p class="service-overview-tag">${escapeHtml(service.tag)}</p>
+      <p class="service-overview-tag">
+        ${escapeHtml(service.tag)}
+        ${service.featured ? '<span class="service-overview-featured">Featured</span>' : ""}
+      </p>
       <h2>${escapeHtml(service.title)}</h2>
       <p class="service-overview-description">${escapeHtml(service.description)}</p>
-      <h3>What's included</h3>
-      <ul class="service-overview-features">
-        ${service.features.map(feature => `<li><i class="fa-solid fa-check" aria-hidden="true"></i><span>${escapeHtml(feature)}</span></li>`).join("")}
-      </ul>
+      <h3 class="service-overview-includes-heading">What's included</h3>
+      <details class="service-overview-includes" open>
+        <summary>What's included</summary>
+        <ul class="service-overview-features">
+          ${service.features.map(feature => `<li><i class="fa-solid fa-check" aria-hidden="true"></i><span>${escapeHtml(feature)}</span></li>`).join("")}
+        </ul>
+      </details>
       <div class="service-overview-tools" aria-label="Tools and focus areas">
         ${service.stack.map(item => `<span>${escapeHtml(item)}</span>`).join("")}
       </div>
+      <a class="service-overview-cta" href="contact.html?service=${encodeURIComponent(service.title)}#projectForm">
+        Discuss this service <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+      </a>
     </article>
   `).join("");
+
+  const mobileLayout = window.matchMedia("(max-width: 640px)");
+  const syncIncludesVisibility = () => {
+    mount.querySelectorAll(".service-overview-includes").forEach(details => {
+      details.open = !mobileLayout.matches;
+    });
+  };
+
+  syncIncludesVisibility();
+  mobileLayout.addEventListener("change", syncIncludesVisibility);
 })();

@@ -158,6 +158,19 @@
       navLinks.classList.remove('open');
       navToggle?.setAttribute('aria-expanded', 'false');
     }));
+    const requestedService = new URLSearchParams(window.location.search).get('service');
+    const serviceSelections = {
+      'Web Development': 'Custom web app / full-stack development',
+      'E-commerce': 'WordPress / Shopify / e-commerce',
+      'WordPress & CMS': 'WordPress / Shopify / e-commerce',
+      'UI/UX Design': 'UI/UX / graphic design',
+      'SEO & Growth': 'Something else',
+      'Launch & Care': 'Something else'
+    };
+    if (requestedService && Object.prototype.hasOwnProperty.call(serviceSelections, requestedService)) {
+      document.getElementById('contactService').value = serviceSelections[requestedService];
+      document.getElementById('contactMessage').placeholder = `Tell us about your ${requestedService} project, timeline, and budget...`;
+    }
     document.getElementById('projectForm')?.addEventListener('submit', e => {
       e.preventDefault();
       const f = e.target;
