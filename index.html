@@ -780,6 +780,18 @@
       display: none;
     }
 
+    #projects.is-filtered {
+      padding-block: clamp(2.5rem, 5vw, 4rem);
+    }
+
+    #projects.is-filtered .project-group {
+      margin-top: 1.25rem;
+    }
+
+    #projects.is-filtered + #process {
+      padding-top: clamp(2.5rem, 5vw, 4rem);
+    }
+
     .project-group-heading {
       display: flex;
       align-items: end;
@@ -2661,9 +2673,9 @@
 
     .project-group-heading { border-color: #E2E8F0; }
     .project-group-count {
-      background: #EFF6FF;
-      border-color: #BFDBFE;
-      color: #1D4ED8;
+      background: var(--blue-glow);
+      border-color: var(--blue);
+      color: var(--cyan);
     }
     .project-filter {
       background: #FFFFFF;
@@ -3046,13 +3058,13 @@
 
   <!-- NAV -->
   <nav class="site-navbar" aria-label="Main navigation">
-    <a class="logo" href="index.html" aria-label="Aevora Studios home"><img src="assets/images/ae.webp" alt=""><span>Aevora Studios</span></a>
+    <a class="logo" href="index.html" aria-label="Aevora Studios home"><span>Aevora Studios</span></a>
     <ul class="nav-links" id="navLinks">
       <li><a href="index.html" aria-current="page">Home</a></li>
       <li><a href="about.html">About</a></li>
       <li><a href="projects.html">Projects</a></li>
       <li><a href="services.html">Services</a></li>
-      <li><a href="skills.html">Skills</a></li>
+      <li><a href="skills.html">Capabilities</a></li>
       <li><a href="contact.html">Contact</a></li>
     </ul>
     <a class="nav-btn" href="contact.html">Let's Talk</a>
@@ -3079,7 +3091,7 @@
           <a class="btn-outline" href="#contact">Let’s Talk</a>
         </div>
         <div class="hero-proof" aria-label="Aevora Studios capabilities">
-          <div><strong>3 years</strong><span>Freelance experience</span></div>
+          <div><strong>3 years</strong><span>Web development experience</span></div>
           <div><strong>Worldwide</strong><span>Client collaboration</span></div>
           <div><strong>Websites &amp; apps</strong><span>WordPress · MERN · Shopify</span></div>
         </div>
@@ -3102,15 +3114,14 @@
           <div class="section-tag">A little about us</div>
           <h2 class="section-title">About &amp; <span>Philosophy</span></h2>
           <div class="about-text">
-            <p>Aevora Studios is an independent digital studio in Karachi, Pakistan, bringing thoughtful design and
-              practical software engineering together to create useful, memorable online experiences.</p>
+            <p>Aevora Studios is an independent digital studio in Karachi, Pakistan, combining design thinking with
+              practical software engineering to create useful, memorable online experiences.</p>
             <p>Our work spans custom web applications, business websites, e-commerce storefronts, and WordPress
               builds—each shaped around the people who use it and the teams who maintain it.</p>
-            <p>Built on hands-on web development training and an ongoing software engineering education, our approach is
-              collaborative, detail-oriented, and focused on delivering a polished result from first conversation to
-              launch.</p>
+            <p>Our approach is collaborative, detail-oriented, and focused on delivering a polished result from first
+              conversation to launch.</p>
             <p>Our team brings together Aaliyan Amir, Eman Kanwal, and Arisha Baig to make that
-              thoughtful approach a reality.</p>
+              collaborative approach a reality.</p>
           </div>
         </div>
         <div class="reveal-right">
@@ -3129,7 +3140,7 @@
               </div>
               <div class="gsv-label gsv-right" data-anchor="right">
                 <span class="gsv-dot" style="background:#10B981"></span>
-                E-Commerce
+                E-commerce
                 <span class="gsv-arrow">↗</span>
               </div>
               <div class="gsv-label gsv-bottom-left" data-anchor="bottom-left">
@@ -3172,7 +3183,7 @@
   <section id="skills">
     <div class="section-inner">
       <div class="section-tag reveal">Tools change. Craft stays.</div>
-      <h2 class="section-title reveal">Technical <span>Proficiency</span></h2>
+      <h2 class="section-title reveal">Our <span>Capabilities</span></h2>
       <div class="skills-grid">
         <article class="skill-card skill-card--mern reveal" data-delay="0">
           <div class="skill-card-top">
@@ -3215,8 +3226,8 @@
     <div class="section-inner">
       <div class="projects-heading reveal">
         <div>
-          <div class="section-tag">Selected work</div>
-          <h2 class="section-title">Selected <span>Projects</span></h2>
+          <div class="section-tag">Our work</div>
+          <h2 class="section-title">Our <span>Projects</span></h2>
         </div>
         <p class="projects-intro">Explore the work by platform: WordPress websites, Shopify stores, and custom-coded
           digital experiences.</p>
@@ -3255,7 +3266,7 @@
               <div class="project-tech"><span class="tech-tag">WordPress</span><span class="tech-tag">Blog</span><span
                   class="tech-tag">Editorial</span></div>
               <div class="project-links"><a href="https://www.tranzf.org/" class="project-link live" target="_blank"
-                  rel="noopener noreferrer">Live Demo ↗</a></div>
+                  rel="noopener noreferrer">Live site ↗</a></div>
             </div>
           </div>
           <div class="project-card reveal" data-category="wordpress">
@@ -3273,7 +3284,7 @@
               <div class="project-tech"><span class="tech-tag">WordPress</span><span
                   class="tech-tag">E-commerce</span><span class="tech-tag">Online store</span></div>
               <div class="project-links"><a href="https://odinstyl.com/" class="project-link live" target="_blank"
-                  rel="noopener noreferrer">Live Demo ↗</a></div>
+                  rel="noopener noreferrer">Live site ↗</a></div>
             </div>
           </div>
           <div class="project-card reveal" data-category="wordpress">
@@ -3291,7 +3302,7 @@
               <div class="project-tech"><span class="tech-tag">WordPress</span><span
                   class="tech-tag">E-commerce</span><span class="tech-tag">Storefront</span></div>
               <div class="project-links"><a href="https://oxhall.com/" class="project-link live" target="_blank"
-                  rel="noopener noreferrer">Live Demo ↗</a></div>
+                  rel="noopener noreferrer">Live site ↗</a></div>
             </div>
           </div>
           <div class="project-card reveal" data-category="wordpress">
@@ -3309,7 +3320,7 @@
               <div class="project-tech"><span class="tech-tag">WordPress</span><span
                   class="tech-tag">Services</span><span class="tech-tag">Business site</span></div>
               <div class="project-links"><a href="https://www.glammaster.co.uk/" class="project-link live"
-                  target="_blank" rel="noopener noreferrer">Live Demo ↗</a></div>
+                  target="_blank" rel="noopener noreferrer">Live site ↗</a></div>
             </div>
           </div>
           <div class="project-card reveal" data-category="wordpress">
@@ -3327,7 +3338,7 @@
               <div class="project-tech"><span class="tech-tag">WordPress</span><span class="tech-tag">IT
                   services</span><span class="tech-tag">Business site</span></div>
               <div class="project-links"><a href="https://rezaitsolutions.com/" class="project-link live"
-                  target="_blank" rel="noopener noreferrer">Live Demo ↗</a></div>
+                  target="_blank" rel="noopener noreferrer">Live site ↗</a></div>
             </div>
           </div>
           <div class="project-card reveal" data-category="wordpress">
@@ -3345,7 +3356,7 @@
               <div class="project-tech"><span class="tech-tag">WordPress</span><span class="tech-tag">Local
                   services</span><span class="tech-tag">Lead generation</span></div>
               <div class="project-links"><a href="https://riteawaybinhire.com.au/" class="project-link live"
-                  target="_blank" rel="noopener noreferrer">Live Demo ↗</a></div>
+                  target="_blank" rel="noopener noreferrer">Live site ↗</a></div>
             </div>
           </div>
           <div class="project-card reveal" data-category="wordpress">
@@ -3358,12 +3369,12 @@
             </div>
             <div class="project-content">
               <div class="project-title">Denver Shoppers</div>
-              <div class="project-desc">A clothing e-commerce website with a fashion-focused product catalogue and a
+              <div class="project-desc">A clothing e-commerce website with a fashion-focused product catalog and a
                 streamlined online shopping journey.</div>
               <div class="project-tech"><span class="tech-tag">WordPress</span><span
                   class="tech-tag">Fashion</span><span class="tech-tag">E-commerce</span></div>
               <div class="project-links"><a href="https://www.denvershoppers.com/" class="project-link live"
-                  target="_blank" rel="noopener noreferrer">Live Demo ↗</a></div>
+                  target="_blank" rel="noopener noreferrer">Live site ↗</a></div>
             </div>
           </div>
           <div class="project-card reveal" data-category="wordpress">
@@ -3381,7 +3392,7 @@
               <div class="project-tech"><span class="tech-tag">WordPress</span><span
                   class="tech-tag">Listings</span><span class="tech-tag">Marketplace</span></div>
               <div class="project-links"><a href="https://mylittlerentals.com/" class="project-link live"
-                  target="_blank" rel="noopener noreferrer">Live Demo ↗</a></div>
+                  target="_blank" rel="noopener noreferrer">Live site ↗</a></div>
             </div>
           </div>
           <div class="project-card reveal" data-category="wordpress">
@@ -3426,7 +3437,7 @@
               <div class="project-tech"><span class="tech-tag">WordPress</span><span
                   class="tech-tag">Education</span><span class="tech-tag">Academy</span></div>
               <div class="project-links"><a href="https://maarifulquranacademy.com/" class="project-link live"
-                  target="_blank" rel="noopener noreferrer">Live Demo ↗</a></div>
+                  target="_blank" rel="noopener noreferrer">Live site ↗</a></div>
             </div>
           </div>
           <div class="project-card reveal" data-category="wordpress">
@@ -3443,7 +3454,7 @@
               <div class="project-tech"><span class="tech-tag">WordPress</span><span
                   class="tech-tag">Finance</span><span class="tech-tag">Lead generation</span></div>
               <div class="project-links"><a href="https://dashcapitalco.com/business-financing"
-                  class="project-link live" target="_blank" rel="noopener noreferrer">Live Demo ↗</a></div>
+                  class="project-link live" target="_blank" rel="noopener noreferrer">Live site ↗</a></div>
             </div>
           </div>
           <div class="project-card reveal" data-category="wordpress">
@@ -3458,9 +3469,9 @@
               <div class="project-desc">An automotive parts website showcasing replacement parts for a broad range of
                 vehicle makes and models.</div>
               <div class="project-tech"><span class="tech-tag">WordPress</span><span
-                  class="tech-tag">Automotive</span><span class="tech-tag">Parts catalogue</span></div>
+                  class="tech-tag">Automotive</span><span class="tech-tag">Parts catalog</span></div>
               <div class="project-links"><a href="https://charlis-distribution.co/" class="project-link live"
-                  target="_blank" rel="noopener noreferrer">Live Demo ↗</a></div>
+                  target="_blank" rel="noopener noreferrer">Live site ↗</a></div>
             </div>
           </div>
           <div class="project-card reveal" data-category="wordpress">
@@ -3477,7 +3488,7 @@
               <div class="project-tech"><span class="tech-tag">WordPress</span><span
                   class="tech-tag">E-learning</span><span class="tech-tag">Education</span></div>
               <div class="project-links"><a href="https://mindup.co.za/" class="project-link live" target="_blank"
-                  rel="noopener noreferrer">Live Demo ↗</a></div>
+                  rel="noopener noreferrer">Live site ↗</a></div>
             </div>
           </div>
           <div class="project-card reveal" data-category="wordpress">
@@ -3494,7 +3505,7 @@
               <div class="project-tech"><span class="tech-tag">WordPress</span><span class="tech-tag">Auto
                   detailing</span><span class="tech-tag">Services</span></div>
               <div class="project-links"><a href="https://nathansdetailing.com/" class="project-link live"
-                  target="_blank" rel="noopener noreferrer">Live Demo ↗</a></div>
+                  target="_blank" rel="noopener noreferrer">Live site ↗</a></div>
             </div>
           </div>
           <div class="project-card reveal" data-category="wordpress">
@@ -3511,7 +3522,7 @@
               <div class="project-tech"><span class="tech-tag">WordPress</span><span
                   class="tech-tag">Education</span><span class="tech-tag">Learning</span></div>
               <div class="project-links"><a href="https://dlieducation.com/" class="project-link live" target="_blank"
-                  rel="noopener noreferrer">Live Demo ↗</a></div>
+                  rel="noopener noreferrer">Live site ↗</a></div>
             </div>
           </div>
           <div class="project-card reveal" data-category="wordpress">
@@ -3528,7 +3539,7 @@
               <div class="project-tech"><span class="tech-tag">WordPress</span><span
                   class="tech-tag">WooCommerce</span><span class="tech-tag">E-commerce</span></div>
               <div class="project-links"><a href="https://hattrix.shop/" class="project-link live" target="_blank"
-                  rel="noopener noreferrer">Live Demo ↗</a></div>
+                  rel="noopener noreferrer">Live site ↗</a></div>
             </div>
           </div>
           <div class="project-card reveal" data-category="wordpress">
@@ -3545,7 +3556,7 @@
               <div class="project-tech"><span class="tech-tag">WordPress</span><span class="tech-tag">Industrial
                   safety</span><span class="tech-tag">Training</span></div>
               <div class="project-links"><a href="https://gulfskillpro.com/" class="project-link live" target="_blank"
-                  rel="noopener noreferrer">Live Demo ↗</a></div>
+                  rel="noopener noreferrer">Live site ↗</a></div>
             </div>
           </div>
         </div>
@@ -3577,7 +3588,7 @@
               <div class="project-tech"><span class="tech-tag">Shopify</span><span
                   class="tech-tag">E-commerce</span><span class="tech-tag">Storefront</span></div>
               <div class="project-links"><a href="https://mavrro.store/" class="project-link live" target="_blank"
-                  rel="noopener noreferrer">Live Demo ↗</a></div>
+                  rel="noopener noreferrer">Live site ↗</a></div>
             </div>
           </div>
           <div class="project-card reveal" data-category="shopify">
@@ -3595,7 +3606,7 @@
               <div class="project-tech"><span class="tech-tag">Shopify</span><span
                   class="tech-tag">E-commerce</span><span class="tech-tag">Responsive</span></div>
               <div class="project-links"><a href="https://yanno.store/" class="project-link live" target="_blank"
-                  rel="noopener noreferrer">Live Demo ↗</a></div>
+                  rel="noopener noreferrer">Live site ↗</a></div>
             </div>
           </div>
         </div>
@@ -3626,7 +3637,7 @@
               <div class="project-tech"><span class="tech-tag">Custom code</span><span
                   class="tech-tag">Leadership</span><span class="tech-tag">Responsive</span></div>
               <div class="project-links"><a href="https://lighthouseleadership.today/" class="project-link live"
-                  target="_blank" rel="noopener noreferrer">Live Demo ↗</a></div>
+                  target="_blank" rel="noopener noreferrer">Live site ↗</a></div>
             </div>
           </div>
           <div class="project-card reveal" data-category="custom" data-featured="true">
@@ -3643,7 +3654,7 @@
               <div class="project-tech"><span class="tech-tag">Custom code</span><span
                   class="tech-tag">Healthcare</span><span class="tech-tag">Wellness</span></div>
               <div class="project-links"><a href="https://wellnesswayhealth.ae/" class="project-link live"
-                  target="_blank" rel="noopener noreferrer">Live Demo ↗</a></div>
+                  target="_blank" rel="noopener noreferrer">Live site ↗</a></div>
             </div>
           </div>
           <div class="project-card reveal" data-category="custom" data-featured="true">
@@ -3660,7 +3671,7 @@
               <div class="project-tech"><span class="tech-tag">Custom code</span><span
                   class="tech-tag">Beauty</span><span class="tech-tag">Booking</span></div>
               <div class="project-links"><a href="https://hairbymargaret.com/" class="project-link live"
-                  target="_blank" rel="noopener noreferrer">Live Demo ↗</a></div>
+                  target="_blank" rel="noopener noreferrer">Live site ↗</a></div>
             </div>
           </div>
           <div class="project-card reveal" data-category="custom" data-featured="true">
@@ -3678,7 +3689,7 @@
               <div class="project-tech"><span class="tech-tag">Custom code</span><span
                   class="tech-tag">E-commerce</span><span class="tech-tag">Responsive</span></div>
               <div class="project-links"><a href="https://watchstore-nine.vercel.app/" class="project-link live"
-                  target="_blank" rel="noopener noreferrer">Live Demo ↗</a></div>
+                  target="_blank" rel="noopener noreferrer">Live site ↗</a></div>
             </div>
           </div>
           <div class="project-card reveal" data-category="custom" data-featured="true">
@@ -3696,7 +3707,7 @@
               <div class="project-tech"><span class="tech-tag">Next.js</span><span class="tech-tag">Custom
                   code</span><span class="tech-tag">Responsive</span></div>
               <div class="project-links"><a href="https://goldenvisa-psi.vercel.app/en" class="project-link live"
-                  target="_blank" rel="noopener noreferrer">Live Demo ↗</a></div>
+                  target="_blank" rel="noopener noreferrer">Live site ↗</a></div>
             </div>
           </div>
           <div class="project-card reveal" data-category="custom">
@@ -3713,7 +3724,7 @@
               <div class="project-tech"><span class="tech-tag">Portfolio</span><span class="tech-tag">Custom
                   build</span><span class="tech-tag">Responsive</span></div>
               <div class="project-links"><a href="https://ubaidportfolio.infinityfree.me/" class="project-link live"
-                  target="_blank" rel="noopener noreferrer">Live Demo ↗</a></div>
+                  target="_blank" rel="noopener noreferrer">Live site ↗</a></div>
             </div>
           </div>
           <div class="project-card reveal" data-category="custom">
@@ -3731,7 +3742,7 @@
               <div class="project-tech"><span class="tech-tag">Custom build</span><span class="tech-tag">Web
                   app</span><span class="tech-tag">Responsive</span></div>
               <div class="project-links"><a href="https://fan-hub-plus.vercel.app/" class="project-link live"
-                  target="_blank" rel="noopener noreferrer">Live Demo ↗</a></div>
+                  target="_blank" rel="noopener noreferrer">Live site ↗</a></div>
             </div>
           </div>
           <div class="project-card reveal" data-category="custom">
@@ -3749,7 +3760,7 @@
               <div class="project-tech"><span class="tech-tag">Pet care</span><span class="tech-tag">Custom
                   build</span><span class="tech-tag">Responsive</span></div>
               <div class="project-links"><a href="https://frontend-nine-indol-48.vercel.app/" class="project-link live"
-                  target="_blank" rel="noopener noreferrer">Live Demo ↗</a></div>
+                  target="_blank" rel="noopener noreferrer">Live site ↗</a></div>
             </div>
           </div>
           <div class="project-card reveal" data-category="custom">
@@ -3794,7 +3805,7 @@
               <div class="project-tech"><span class="tech-tag">Custom build</span><span class="tech-tag">Business
                   site</span><span class="tech-tag">Responsive</span></div>
               <div class="project-links"><a href="https://construction-np55.vercel.app/" class="project-link live"
-                  target="_blank" rel="noopener noreferrer">Live Demo ↗</a></div>
+                  target="_blank" rel="noopener noreferrer">Live site ↗</a></div>
             </div>
           </div>
           <div class="project-card reveal" data-category="custom">
@@ -3812,7 +3823,7 @@
               <div class="project-tech"><span class="tech-tag">Custom build</span><span
                   class="tech-tag">Restaurant</span><span class="tech-tag">Responsive</span></div>
               <div class="project-links"><a href="https://burgershopy.netlify.app/" class="project-link live"
-                  target="_blank" rel="noopener noreferrer">Live Demo ↗</a></div>
+                  target="_blank" rel="noopener noreferrer">Live site ↗</a></div>
             </div>
           </div>
           <div class="project-card reveal" data-delay="600" data-category="custom">
@@ -3976,13 +3987,13 @@
   <!-- EXPERIENCE -->
   <section id="experience">
     <div class="section-inner">
-      <div class="section-tag reveal">Work History</div>
+      <div class="section-tag reveal">Studio track record</div>
       <h2 class="section-title reveal">Our <span>Experience</span></h2>
       <div class="exp-card reveal">
-        <div class="exp-company">Freelance · Remote / Worldwide</div>
-        <div class="exp-role">Independent Web Developer · 3 Years</div>
+        <div class="exp-company">Aevora Studios · 3 years</div>
+        <div class="exp-role">Web development &amp; digital delivery</div>
         <div class="exp-text">
-          We have spent three years building websites and custom web applications for clients worldwide. We work remotely from project discovery through launch, with a focus on responsive experiences, reliable implementation, and clear communication.
+          Over three years, our team has built responsive websites, e-commerce stores, and custom web applications for clients worldwide. Our work spans discovery, design, development, testing, launch, and ongoing support.
         </div>
         <div class="exp-tags">
           <span class="exp-tag">WordPress</span>
@@ -3990,28 +4001,6 @@
           <span class="exp-tag">MERN Stack</span>
           <span class="exp-tag">Custom Web Apps</span>
           <span class="exp-tag">Remote Collaboration</span>
-        </div>
-      </div>
-      <div class="exp-card reveal">
-        <div class="exp-company">Aptech North Karachi</div>
-        <div class="exp-role">Web Development Trainee · 1 Year Professional Training</div>
-        <div class="exp-text">
-          Completed one year of professional web development training, gaining strong hands-on experience in designing
-          and developing responsive and user-friendly websites. Worked on multiple real-world projects including
-          business websites, landing pages, login systems, and e-commerce layouts.<br><br>
-          Developed skills in HTML, CSS, JavaScript, Bootstrap, PHP, and MySQL, focusing on clean code, responsive
-          design, and modern UI/UX practices. Learned to convert design concepts into fully functional web pages,
-          optimize performance, and ensure cross-browser compatibility.
-        </div>
-        <div class="exp-tags">
-          <span class="exp-tag">HTML/CSS</span>
-          <span class="exp-tag">JavaScript</span>
-          <span class="exp-tag">Bootstrap</span>
-          <span class="exp-tag">PHP</span>
-          <span class="exp-tag">MySQL</span>
-          <span class="exp-tag">Responsive Design</span>
-          <span class="exp-tag">UI/UX</span>
-          <span class="exp-tag">Cross-browser</span>
         </div>
       </div>
     </div>
@@ -4055,7 +4044,7 @@
     <div class="footer-inner">
       <div class="footer-about">
         <a class="footer-brand" href="index.html"><img src="assets/images/ae.webp" alt=""><span>Aevora Studios</span></a>
-        <p class="footer-description">Thoughtful websites and digital experiences built with clean design, dependable code, and measurable business goals.</p>
+        <p class="footer-description">Digital products built with clean design, dependable code, and measurable business goals.</p>
         <div class="footer-socials" aria-label="Social profiles">
           <a class="footer-social-link" href="https://www.linkedin.com/in/aevora-studio-879459431" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
           <a class="footer-social-link" href="https://www.instagram.com/aevorastudiopk/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
@@ -4065,13 +4054,13 @@
       <div class="footer-column">
         <h2 class="footer-heading">Explore</h2>
         <div class="footer-links" role="navigation" aria-label="Footer navigation">
-          <a href="about.html">About</a><a href="services.html">Services</a><a href="projects.html">Projects</a>
-          <a href="skills.html">Skills</a><a href="contact.html">Contact</a>
+          <a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a>
+          <a href="services.html">Services</a><a href="skills.html">Capabilities</a><a href="contact.html">Contact</a>
         </div>
       </div>
       <div class="footer-column">
         <h2 class="footer-heading">Get in touch</h2>
-        <p class="footer-note">Available for thoughtful digital projects, wherever you're based.</p>
+        <p class="footer-note">Available for web and digital projects, wherever you're based.</p>
         <address class="footer-contact">
           <a href="mailto:infoaevora00@gmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i><span>infoaevora00@gmail.com</span></a>
           <a href="tel:+923172807217"><i class="fa-solid fa-phone" aria-hidden="true"></i><span>+92 317 2807217</span></a>
@@ -4111,6 +4100,7 @@
     const projectFilters = document.querySelectorAll('.project-filter');
     const projectCards = document.querySelectorAll('.project-card');
     const projectGroups = document.querySelectorAll('.project-group');
+    const projectsSection = document.getElementById('projects');
     const projectStatus = document.getElementById('projectStatus');
     const projectCategoryNames = { wordpress: 'WordPress', shopify: 'Shopify', custom: 'custom code' };
     const projectCounts = {};
@@ -4126,6 +4116,7 @@
     });
     function filterProjects(category) {
       let visibleCount = 0;
+      projectsSection.classList.toggle('is-filtered', category !== 'all');
       projectCards.forEach(card => {
         const matchesCategory = category === 'all' || card.dataset.category === category;
         const isVisible = matchesCategory && card.dataset.previewHidden !== 'true';

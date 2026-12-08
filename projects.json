@@ -85,7 +85,7 @@
   },
   {
     "title": "Denver Shoppers",
-    "description": "A clothing e-commerce website with a fashion-focused product catalogue and a\n                streamlined online shopping journey.",
+    "description": "A clothing e-commerce website with a fashion-focused product catalog and a\n                streamlined online shopping journey.",
     "category": "wordpress",
     "image": "assets/images/projects/denvershoppers-com.webp",
     "alt": "Denver Shoppers clothing store screenshot",
@@ -164,7 +164,7 @@
     "tech": [
       "WordPress",
       "Automotive",
-      "Parts catalogue"
+      "Parts catalog"
     ],
     "featured": false
   },

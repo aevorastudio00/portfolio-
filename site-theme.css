@@ -27,6 +27,10 @@ body {
   color: var(--text) !important;
 }
 
+.aos-init[data-aos] {
+  opacity: 1 !important;
+}
+
 body {
   color-scheme: dark;
 }
@@ -1629,6 +1633,10 @@ a:focus-visible {
   border-radius: 0 !important;
   background: transparent !important;
   box-shadow: none !important;
+}
+
+.about-training-list > .studio-card {
+  background: transparent !important;
 }
 
 #experience .section-title + .exp-card,

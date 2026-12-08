@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#11150F">
   <meta name="description" content="Explore WordPress, Shopify, and custom-coded projects by Aevora Studios.">
-  <title>Selected Projects — Aevora Studios</title>
+  <title>Projects — Aevora Studios</title>
   <link rel="icon" href="assets/images/favicon.png" type="image/png" sizes="192x192">
   <link rel="apple-touch-icon" href="assets/images/favicon.png">
   <link rel="preconnect" href="https://s.wordpress.com" crossorigin>
@@ -36,6 +36,7 @@
     }
     a { color: inherit; }
     main { width: min(1280px, calc(100% - 3rem)); margin: 0 auto; padding: 0 0 clamp(4rem, 8vw, 7rem); }
+    main.has-filtered-projects { padding-bottom: clamp(2rem, 4vw, 4rem); }
     .eyebrow { display: flex; align-items: center; gap: 0.65rem; color: var(--lime); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; }
     .eyebrow::before { width: 26px; height: 1px; background: var(--lime); content: ""; }
     h1 { max-width: 800px; margin: 1rem 0 0.9rem; font: 600 clamp(2.8rem, 7vw, 5.6rem)/1.02 var(--font-head); letter-spacing: -0.065em; }
@@ -92,7 +93,7 @@
     .project-card[hidden] { display: none; }
     .empty-state { grid-column: 1 / -1; padding: 3rem; border: 1px solid var(--border); border-radius: 14px; color: var(--muted); text-align: center; }
     .detail-dialog {
-      position: fixed; width: min(1120px, calc(100% - 2rem)); max-width: none; max-height: min(90vh, 900px);
+      position: fixed; inset: 0; margin: auto; width: min(1120px, calc(100% - 2rem)); max-width: none; max-height: min(90vh, 900px);
       padding: 0; overflow: auto; border: 1px solid var(--border); border-radius: 20px;
       background: var(--card); color: var(--white); box-shadow: 0 24px 60px rgba(0,0,0,0.45);
     }
@@ -486,10 +487,9 @@
       position: absolute;
       inset: 0 0 0 38%;
       overflow: hidden;
-      background: #0A1931;
+      background: var(--hero-background);
     }
-    .projects-hero-visual img,
-    .projects-hero-visual video {
+    .projects-hero-visual img {
       display: block;
       width: 100%;
       height: 100%;
@@ -507,9 +507,6 @@
       content: "";
       filter: blur(15px);
       pointer-events: none;
-    }
-    @media(prefers-reduced-motion: reduce) {
-      .projects-hero-visual video { display: none; }
     }
     @media(max-width: 900px) {
       .projects-hero {
@@ -561,29 +558,26 @@
 </head>
 <body>
   <nav class="site-navbar" aria-label="Main navigation">
-    <a class="logo" href="index.html" aria-label="Aevora Studios home"><img src="assets/images/ae.webp" alt=""><span>Aevora Studios</span></a>
+    <a class="logo" href="index.html" aria-label="Aevora Studios home"><span>Aevora Studios</span></a>
     <ul class="nav-links" id="navLinks">
       <li><a href="index.html">Home</a></li>
       <li><a href="about.html">About</a></li>
       <li><a href="projects.html" class="active" aria-current="page">Projects</a></li>
       <li><a href="services.html">Services</a></li>
-      <li><a href="skills.html">Skills</a></li>
+      <li><a href="skills.html">Capabilities</a></li>
       <li><a href="contact.html">Contact</a></li>
     </ul>
     <a class="nav-cta" href="contact.html">Let's Talk</a>
     <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
   </nav>
-  <section class="projects-hero" aria-label="Selected projects introduction">
+  <section class="projects-hero" aria-label="Projects introduction">
     <div class="projects-hero-copy">
-      <div class="eyebrow"><span class="visually-hidden">Selected work</span></div>
+      <div class="eyebrow"><span class="visually-hidden">Projects</span></div>
       <h1>Projects made to<br><span>move things forward.</span></h1>
       <p class="intro">A closer look at digital experiences built across WordPress, Shopify, and custom code.</p>
     </div>
     <div class="projects-hero-visual" aria-hidden="true">
-      <video autoplay muted loop playsinline preload="metadata">
-        <source src="assets/aevora-video.webm" type='video/webm; codecs="vp9"'>
-        <source src="assets/aevora-video-vp8.webm" type='video/webm; codecs="vp8"'>
-      </video>
+      <img src="assets/images/aevora-development.webp" alt="" width="1600" height="1065" loading="eager" fetchpriority="high" decoding="async">
     </div>
   </section>
   <main>
@@ -639,7 +633,7 @@
     <div class="footer-inner">
       <div class="footer-about">
         <a class="footer-brand" href="index.html"><img src="assets/images/ae.webp" alt=""><span>Aevora Studios</span></a>
-        <p class="footer-description">Thoughtful websites and digital experiences built with clean design, dependable code, and measurable business goals.</p>
+        <p class="footer-description">Digital products built with clean design, dependable code, and measurable business goals.</p>
         <div class="footer-socials" aria-label="Social profiles">
           <a class="footer-social-link" href="https://www.linkedin.com/in/aevora-studio-879459431" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
           <a class="footer-social-link" href="https://www.instagram.com/aevorastudiopk/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
@@ -649,13 +643,13 @@
       <div class="footer-column">
         <h2 class="footer-heading">Explore</h2>
         <div class="footer-links" role="navigation" aria-label="Footer navigation">
-          <a href="about.html">About</a><a href="services.html">Services</a><a href="projects.html">Projects</a>
-          <a href="skills.html">Skills</a><a href="contact.html">Contact</a>
+          <a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a>
+          <a href="services.html">Services</a><a href="skills.html">Capabilities</a><a href="contact.html">Contact</a>
         </div>
       </div>
       <div class="footer-column">
         <h2 class="footer-heading">Get in touch</h2>
-        <p class="footer-note">Available for thoughtful digital projects, wherever you're based.</p>
+        <p class="footer-note">Available for web and digital projects, wherever you're based.</p>
         <address class="footer-contact">
           <a href="mailto:infoaevora00@gmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i><span>infoaevora00@gmail.com</span></a>
           <a href="tel:+923172807217"><i class="fa-solid fa-phone" aria-hidden="true"></i><span>+92 317 2807217</span></a>
@@ -679,7 +673,7 @@
         <p class="detail-overview-label">Project focus</p>
         <p class="detail-description" id="detailDescription"></p>
         <div class="detail-tags" id="detailTags"></div>
-        <a class="detail-live" id="detailLive" href="#" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
+        <a class="detail-live" id="detailLive" href="#" target="_blank" rel="noopener noreferrer">Live site ↗</a>
       </div>
     </div>
   </dialog>
@@ -706,6 +700,7 @@
       custom: 'Custom code'
     };
     const grid = document.getElementById('projectGrid');
+    const projectsMain = grid.closest('main');
     const featuredGrid = document.getElementById('featuredGrid');
     const featuredSection = document.getElementById('featuredSection');
     const status = document.getElementById('projectStatus');
@@ -748,7 +743,9 @@
         card.hidden = !visible;
         if (visible) shown++;
       });
-      grid.classList.toggle('is-filtered', activeCategory !== 'all' || Boolean(query) || updateAddressBar);
+      const hasFilteredResults = activeCategory !== 'all' || Boolean(query);
+      grid.classList.toggle('is-filtered', hasFilteredResults);
+      projectsMain.classList.toggle('has-filtered-projects', hasFilteredResults);
       filters.forEach(button => {
         button.setAttribute('aria-pressed', String(button.dataset.filter === activeCategory));
       });
@@ -875,7 +872,7 @@
               <span class="project-badge">${project.featured ? 'Featured' : categories[project.category] || 'Project'}</span>
             </div>
             <div class="project-content">
-              <p class="project-category">${project.tech.slice(1, 3).reverse().join(' · ') || categories[project.category] || 'Selected work'}</p>
+              <p class="project-category">${project.tech.slice(1, 3).reverse().join(' · ') || categories[project.category] || 'Projects'}</p>
               <div class="project-title-row">
                 <h2 class="project-title">${project.title}</h2>
                 ${project.live ? `<a class="project-link live" href="${project.live}" target="_blank" rel="noopener noreferrer">Live site <span aria-hidden="true">↗</span></a>` : ''}
