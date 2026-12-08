@@ -178,6 +178,10 @@ main.page-main {
   padding-top: 96px;
 }
 
+main.page-main--services {
+  padding-top: 70px;
+}
+
 .section-wrap {
   max-width: 1240px;
   margin: 0 auto;
@@ -204,36 +208,58 @@ main.page-main {
 
 .services-feature-image {
   display: block;
-  width: 100%;
-  max-width: 416px;
-  height: auto;
-  justify-self: center;
+  width: auto;
+  max-width: 100%;
+  height: min(760px, calc(100svh - 170px));
+  justify-self: end;
+  align-self: center;
+  object-fit: contain;
   border-radius: 14px;
 }
 
+.services-feature-banner {
+  display: grid;
+  min-height: calc(100svh - 70px);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 620px);
+  gap: clamp(1.5rem, 3vw, 3rem);
+  align-items: center;
+  overflow: hidden;
+  padding-left: max(1.5rem, 6.8vw);
+  padding-right: max(1.5rem, 6.8vw);
+}
+
 .services-feature-copy {
-  max-width: 44rem;
+  position: relative;
+  z-index: 1;
+  max-width: 38rem;
 }
 
 .services-feature-copy .eyebrow {
-  margin-bottom: 0.9rem;
+  margin-bottom: 1.4rem;
 }
 
 .services-feature-copy .page-title {
-  max-width: 15ch;
-  margin-bottom: 1rem;
-  font-size: clamp(2rem, 3.4vw, 3rem);
-  line-height: 1.06;
+  max-width: 16ch;
+  margin-bottom: 1.2rem;
+  font-size: clamp(2.6rem, 4vw, 3.5rem);
+  line-height: 1.08;
+  letter-spacing: -0.035em;
+}
+
+.services-feature-copy .page-title span {
+  display: block;
 }
 
 .services-feature-copy .page-subtitle {
-  max-width: 38rem;
-  font-size: 1.1rem;
-  line-height: 1.7;
+  max-width: 29rem;
+  font-size: 1.08rem;
+  line-height: 1.6;
 }
 
 .services-feature-cta {
-  margin-top: 1.5rem;
+  margin-top: 1.7rem;
+  padding: 0.95rem 1.2rem;
+  font-size: 1rem;
 }
 
 @media (max-width: 680px) {
@@ -1547,12 +1573,24 @@ main.page-main {
   }
   .services-feature-banner {
     grid-template-columns: 1fr !important;
+    min-height: 0;
+    gap: 2rem;
+    padding: 3rem max(1.5rem, 6vw);
+  }
+  .services-feature-image {
+    width: min(100%, 80svh);
+    height: auto;
+    max-width: 620px;
+    justify-self: center;
+  }
+  .services-feature-copy {
+    max-width: 620px;
   }
 }
 
 @media (max-width: 640px) {
   .services-feature-copy .page-title {
-    font-size: clamp(1.9rem, 8vw, 2.4rem);
+    font-size: clamp(1.9rem, 8.5vw, 2.8rem);
   }
   .services-feature-copy .page-subtitle {
     font-size: 1rem;

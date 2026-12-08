@@ -633,7 +633,9 @@ nav.site-navbar ul a {
 }
 
 #services .services-feature-cta,
-#services .services-feature-cta:hover {
+#services .services-feature-cta:hover,
+.services-feature-banner .services-feature-cta,
+.services-feature-banner .services-feature-cta:hover {
   border-color: var(--lime) !important;
   background: var(--lime) !important;
   color: #17200F !important;
@@ -1845,11 +1847,21 @@ a:focus-visible {
   }
 }
 
-.services-feature-banner,
 .skills-hero {
   border-color: transparent !important;
   background: transparent !important;
   box-shadow: none !important;
+}
+
+.services-feature-banner {
+  border-color: transparent !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+.services-feature-banner .services-feature-cta {
+  border-radius: 5px !important;
 }
 
 #process .process-grid > .process-step:is(:hover, :focus-within) {
