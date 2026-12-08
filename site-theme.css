@@ -927,8 +927,12 @@ button:not(.service-card-button):not(.service-tag):not(.footer-social-link):not(
   clip-path: polygon(12% 0, 88% 0, 100% 50%, 88% 100%, 12% 100%, 0 50%);
   border: 0 !important;
   border-radius: 0 !important;
-  background: var(--lime) !important;
+  background: #FFFFFF !important;
   color: var(--text) !important;
+}
+
+.services-diagram .service-tag {
+  background: #FFFFFF !important;
 }
 
 .services-diagram .service-card-button::before {
@@ -1004,7 +1008,7 @@ a:focus-visible {
 @media (max-width: 820px) {
   .services-diagram .service-card-button {
     clip-path: none;
-    border: 1px solid #3A403A !important;
+    border: 1px solid #FFFFFF !important;
     background: linear-gradient(145deg, #252A25, #202520) !important;
   }
 
