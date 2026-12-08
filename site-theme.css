@@ -284,6 +284,11 @@ nav.site-navbar ul a {
 
 .skills-hero-image {
   border-radius: 0 !important;
+  background: #f7faed !important;
+}
+
+.skills-hero-image img {
+  object-fit: contain;
 }
 
 .team-avatar {
@@ -1088,6 +1093,16 @@ a:focus-visible {
   object-fit: cover;
 }
 
+.about-editorial .editorial-split__visual,
+.projects-editorial .editorial-split__visual {
+  background: #f7faed;
+}
+
+.about-editorial .editorial-split__visual img,
+.projects-editorial .editorial-split__visual img {
+  object-fit: contain;
+}
+
 .editorial-split__copy {
   display: flex;
   flex-direction: column;
@@ -1585,6 +1600,10 @@ a:focus-visible {
   box-shadow: none !important;
 }
 
+.team-grid > .team-card {
+  padding: 0.85rem !important;
+}
+
 :is(
   #skills .skills-grid,
   .grid-3,
@@ -1847,6 +1866,15 @@ a:focus-visible {
 @media (max-width: 640px) {
   :is(#skills, body) .skills-catalog-grid,
   :is(#skills, body) .services-catalog {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  #skills .skills-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  :is(#skills, body) .team-grid {
+    max-width: 340px;
     grid-template-columns: minmax(0, 1fr) !important;
   }
 

@@ -583,7 +583,7 @@
   <main>
     <section class="editorial-split projects-editorial" aria-labelledby="projects-story-title">
       <div class="editorial-split__visual">
-        <img src="assets/images/aevora-team-workshop.webp" alt="Bright open-plan workspace prepared for collaborative digital projects" width="1800" height="1200" loading="eager" decoding="async">
+        <img src="assets/pic6.jpeg" alt="Aevora Studios website design and development services showcased on a laptop" width="1122" height="1402" loading="eager" decoding="async">
       </div>
       <div class="editorial-split__copy">
         <p class="editorial-split__eyebrow">01 / WORK WITH PURPOSE</p>
@@ -855,11 +855,6 @@
           }));
           }
         }
-        projects.sort((first, second) => {
-          if (first.title.toLocaleLowerCase() === 'watch store') return -1;
-          if (second.title.toLocaleLowerCase() === 'watch store') return 1;
-          return 0;
-        });
         if (!projects.length) throw new Error('No project cards were found');
         projects.forEach(project => {
           const card = document.createElement('article');

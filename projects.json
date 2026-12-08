@@ -267,15 +267,30 @@
     "featured": false
   },
   {
-    "title": "Lighthouse Leadership",
-    "description": "A custom leadership and executive development website focused on coaching,\n                training, and organizational growth.",
+    "title": "Golden Visa Dubai",
+    "description": "A custom Next.js website presenting UAE residency eligibility, visa services,\n                and consultation pathways.",
     "category": "custom",
-    "image": "assets/images/projects/lighthouse.webp",
-    "alt": "Lighthouse Leadership custom website preview",
-    "live": "https://lighthouseleadership.today/",
+    "image": "assets/images/projects/golden-visa-dubai.webp",
+    "alt": "Golden Visa Dubai website project preview",
+    "live": "https://goldenvisa-psi.vercel.app/en",
     "tech": [
-      "Custom code",
-      "Leadership",
+      "Next.js",
+      "Custom\n                  code",
+      "Responsive"
+    ],
+    "featured": true
+  },
+  {
+    "title": "Aurelia Atelier",
+    "description": "A luxury e-commerce experience for artisanal apparel, precision timepieces, handcrafted leather goods,\n                and refined lifestyle collections.",
+    "category": "custom",
+    "image": "assets/images/projects/aurelia-atelia-vercel-app.webp",
+    "alt": "Aurelia Atelier website screenshot",
+    "live": "https://aurelia-atelia.vercel.app/",
+    "tech": [
+      "E-commerce",
+      "Luxury",
+      "Fashion",
       "Responsive"
     ],
     "featured": true
@@ -291,6 +306,20 @@
       "Custom code",
       "Healthcare",
       "Wellness"
+    ],
+    "featured": true
+  },
+  {
+    "title": "Lighthouse Leadership",
+    "description": "A custom leadership and executive development website focused on coaching,\n                training, and organizational growth.",
+    "category": "custom",
+    "image": "assets/images/projects/lighthouse.webp",
+    "alt": "Lighthouse Leadership custom website preview",
+    "live": "https://lighthouseleadership.today/",
+    "tech": [
+      "Custom code",
+      "Leadership",
+      "Responsive"
     ],
     "featured": true
   },
@@ -323,20 +352,6 @@
     "featured": true
   },
   {
-    "title": "Golden Visa Dubai",
-    "description": "A custom Next.js website presenting UAE residency eligibility, visa services,\n                and consultation pathways.",
-    "category": "custom",
-    "image": "assets/images/projects/golden-visa-dubai.webp",
-    "alt": "Golden Visa Dubai website project preview",
-    "live": "https://goldenvisa-psi.vercel.app/en",
-    "tech": [
-      "Next.js",
-      "Custom\n                  code",
-      "Responsive"
-    ],
-    "featured": true
-  },
-  {
     "title": "MarketLink",
     "description": "A professional online marketplace showcasing a wide range of products.",
     "category": "custom",
@@ -360,20 +375,6 @@
     "tech": [
       "Custom build",
       "Web\n                  app",
-      "Responsive"
-    ],
-    "featured": false
-  },
-  {
-    "title": "Pet Care",
-    "description": "A pet care website designed to present services and helpful information for pet\n                owners in a clear, responsive layout.",
-    "category": "custom",
-    "image": "assets/images/projects/frontend-nine-indol-48-vercel-app.webp",
-    "alt": "Pet Care website screenshot",
-    "live": "https://frontend-nine-indol-48.vercel.app/",
-    "tech": [
-      "Pet care",
-      "Custom\n                  build",
       "Responsive"
     ],
     "featured": false
@@ -408,20 +409,6 @@
     "featured": false
   },
   {
-    "title": "Burger Shopy",
-    "description": "A bold restaurant website showcasing a burger menu and inviting customers to\n                explore the food offering.",
-    "category": "custom",
-    "image": "assets/images/projects/burgershopy-netlify-app.webp",
-    "alt": "Burger Shopy website screenshot",
-    "live": "https://burgershopy.netlify.app/",
-    "tech": [
-      "Custom build",
-      "Restaurant",
-      "Responsive"
-    ],
-    "featured": false
-  },
-  {
     "title": "Beauty of Beaches",
     "description": "An immersive travel and beach destination website with warm storytelling design and scenic, premium\n                hospitality vibes.",
     "category": "custom",
@@ -433,21 +420,6 @@
       "Tourism",
       "UI/UX",
       "Responsive"
-    ],
-    "featured": false
-  },
-  {
-    "title": "Free AI New",
-    "description": "A modern AI-focused landing experience designed to present tools, resources, and smart product\n                positioning in a polished way.",
-    "category": "custom",
-    "image": "assets/images/projects/freeainew-m275-vercel-app.webp",
-    "alt": "Free AI New website screenshot",
-    "live": "https://freeainew-m275.vercel.app/",
-    "tech": [
-      "AI",
-      "Tools",
-      "Landing",
-      "Brand"
     ],
     "featured": false
   },
@@ -467,16 +439,44 @@
     "featured": false
   },
   {
-    "title": "Aurelia Atelier",
-    "description": "A luxury e-commerce experience for artisanal apparel, precision timepieces, handcrafted leather goods,\n                and refined lifestyle collections.",
+    "title": "Food & Restaurant Ordering UI",
+    "description": "A restaurant-focused website showcasing menu and food-brand content in a clear, responsive experience.",
     "category": "custom",
-    "image": "assets/images/projects/aurelia-atelia-vercel-app.webp",
-    "alt": "Aurelia Atelier website screenshot",
-    "live": "https://aurelia-atelia.vercel.app/",
+    "image": "assets/images/projects/burgershopy-netlify-app.webp",
+    "alt": "Burger Shopy website screenshot",
+    "live": "https://burgershopy.netlify.app/",
     "tech": [
-      "E-commerce",
-      "Luxury",
-      "Fashion",
+      "Custom build",
+      "Restaurant",
+      "Responsive"
+    ],
+    "featured": false
+  },
+  {
+    "title": "AI Tools Landing Page",
+    "description": "A polished landing page presenting AI tools and resources with clear product positioning.",
+    "category": "custom",
+    "image": "assets/images/projects/freeainew-m275-vercel-app.webp",
+    "alt": "Free AI New website screenshot",
+    "live": "https://freeainew-m275.vercel.app/",
+    "tech": [
+      "AI",
+      "Tools",
+      "Landing",
+      "Brand"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Pet Care Services Website",
+    "description": "A responsive pet-care business website presenting services and useful information for pet owners.",
+    "category": "custom",
+    "image": "assets/images/projects/frontend-nine-indol-48-vercel-app.webp",
+    "alt": "Pet Care website screenshot",
+    "live": "https://frontend-nine-indol-48.vercel.app/",
+    "tech": [
+      "Pet care",
+      "Custom\n                  build",
       "Responsive"
     ],
     "featured": false
