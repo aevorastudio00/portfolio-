@@ -4,6 +4,8 @@
   margin-top: auto;
   padding: clamp(2.5rem, 4vw, 3rem) clamp(1.25rem, 5vw, 5rem) 0.9rem;
   overflow: hidden;
+  font-size: 1rem;
+  text-align: start;
   border-top: 1px solid rgba(212, 175, 55, 0.3);
   background:
     radial-gradient(ellipse at 82% 0%, rgba(37, 99, 235, 0.14), transparent 38%),
@@ -177,10 +179,6 @@
   border-top: 1px solid rgba(203, 213, 225, 0.13);
   color: #9eabbd;
   font-size: 0.77rem;
-}
-
-.site-footer.home-footer .footer-bottom {
-  padding-right: 3rem;
 }
 
 .site-footer .footer-cta {

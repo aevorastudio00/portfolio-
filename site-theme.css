@@ -1656,9 +1656,6 @@ a:focus-visible {
   box-shadow: none !important;
 }
 
-.about-training-list > .studio-card {
-  background: transparent !important;
-}
 
 #experience .section-title + .exp-card,
 #experience .exp-card + .exp-card,
