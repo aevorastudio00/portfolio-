@@ -1433,10 +1433,10 @@ main.page-main--services {
 .skills-hero h2 {
   font-family: var(--font-head);
   color: var(--dark);
-  font-size: clamp(1.8rem, 4vw, 3.15rem);
-  line-height: 1.08;
-  letter-spacing: -0.04em;
-  margin-bottom: 1rem;
+  font-size: clamp(1.5rem, 2.5vw, 2rem);
+  line-height: 1.16;
+  letter-spacing: -0.03em;
+  margin-bottom: 0.8rem;
 }
 
 .skills-hero h2 span {

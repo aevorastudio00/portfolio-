@@ -18,6 +18,11 @@
   <link rel="stylesheet" href="site-theme.css">
   <style>
     @media (max-width: 760px) {
+      #about-overview-cards,
+      #about-process-cards {
+        grid-template-columns: minmax(0, 1fr) !important;
+      }
+
       .about-overview .grid-3,
       .about-overview .studio-card-stack,
       .team-grid {
@@ -85,7 +90,7 @@
       </section>
 
       <div class="about-overview">
-        <div class="grid-3" style="margin-top:4rem;">
+        <div class="grid-3" id="about-overview-cards" style="margin-top:4rem;">
           <div class="studio-card">
             <div class="studio-card-icon"><i class="fa-solid fa-compass"></i></div>
             <p style="color:var(--gold-dark);font-weight:700;font-size:0.74rem;letter-spacing:0.14em;">01 / OUR APPROACH</p>
@@ -110,7 +115,7 @@
           <div>
             <div class="eyebrow">How we work</div>
             <h2 class="page-title" style="font-size:clamp(1.8rem,3.5vw,2.6rem);">A focused process,<br><span>from idea to launch.</span></h2>
-            <div class="studio-card-stack" style="display:grid;gap:1rem;margin-top:1.25rem;">
+            <div class="studio-card-stack" id="about-process-cards" style="display:grid;gap:1rem;margin-top:1.25rem;">
               <div class="studio-card"><h3>1. Discover</h3><p>Define the audience, goals, scope, content, and success criteria.</p></div>
               <div class="studio-card"><h3>2. Design</h3><p>Create a clear visual direction and responsive interface structure.</p></div>
               <div class="studio-card"><h3>3. Develop</h3><p>Build a fast, accessible, and maintainable digital experience.</p></div>
@@ -211,6 +216,35 @@
     const navToggle=document.getElementById('navToggle'),navLinks=document.getElementById('navLinks');
     navToggle?.setAttribute('aria-expanded','false');
     navToggle?.addEventListener('click',()=>{const open=navLinks.classList.toggle('open');navToggle.setAttribute('aria-expanded',String(open));});
+
+    const aboutPhoneQuery = window.matchMedia('(max-width: 760px)');
+    const applyAboutPhoneLayout = () => {
+      const grids = [
+        document.querySelector('#about-overview-cards'),
+        document.querySelector('#about-process-cards'),
+        document.querySelector('.team-grid')
+      ];
+
+      grids.forEach((grid) => {
+        if (!grid) return;
+        if (aboutPhoneQuery.matches) {
+          grid.style.setProperty('grid-template-columns', 'minmax(0, 1fr)', 'important');
+          grid.querySelectorAll(':scope > *').forEach((card) => {
+            card.style.setProperty('width', '100%', 'important');
+            card.style.setProperty('min-width', '0', 'important');
+          });
+        } else {
+          grid.style.removeProperty('grid-template-columns');
+          grid.querySelectorAll(':scope > *').forEach((card) => {
+            card.style.removeProperty('width');
+            card.style.removeProperty('min-width');
+          });
+        }
+      });
+    };
+
+    applyAboutPhoneLayout();
+    aboutPhoneQuery.addEventListener?.('change', applyAboutPhoneLayout);
   </script>
 </body>
 </html>
