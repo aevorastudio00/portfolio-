@@ -1873,6 +1873,25 @@ a:focus-visible {
 }
 
 @media (max-width: 640px) {
+  .about-overview .grid-3,
+  .studio-card-stack,
+  .team-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  .about-overview .grid-3 > .studio-card,
+  .studio-card-stack > .studio-card,
+  .team-grid > .team-card {
+    border-right: 0 !important;
+    border-bottom: 1px solid var(--border) !important;
+  }
+
+  .about-overview .grid-3 > .studio-card:last-child,
+  .studio-card-stack > .studio-card:last-child,
+  .team-grid > .team-card:last-child {
+    border-bottom: 0 !important;
+  }
+
   :is(#skills, body) .skills-catalog-grid,
   :is(#skills, body) .services-catalog {
     grid-template-columns: minmax(0, 1fr) !important;
@@ -2049,5 +2068,27 @@ a:focus-visible {
     padding: 0.28rem 0.52rem;
     font-size: 0.68rem;
     letter-spacing: 0.015em;
+  }
+}
+
+/* About page: keep every card on its own row on phones. */
+@media (max-width: 760px) {
+  body .about-overview .grid-3,
+  body .about-overview .studio-card-stack,
+  body .team-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  body .about-overview .grid-3 > .studio-card,
+  body .about-overview .studio-card-stack > .studio-card,
+  body .team-grid > .team-card {
+    border-right: 0 !important;
+    border-bottom: 1px solid var(--border) !important;
+  }
+
+  body .about-overview .grid-3 > .studio-card:last-child,
+  body .about-overview .studio-card-stack > .studio-card:last-child,
+  body .team-grid > .team-card:last-child {
+    border-bottom: 0 !important;
   }
 }

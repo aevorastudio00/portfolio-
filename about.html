@@ -16,6 +16,33 @@
   <link rel="stylesheet" href="button-motion.css">
   <link rel="stylesheet" href="card-motion.css">
   <link rel="stylesheet" href="site-theme.css">
+  <style>
+    @media (max-width: 760px) {
+      .about-overview .grid-3,
+      .about-overview .studio-card-stack,
+      .team-grid {
+        display: grid !important;
+        grid-template-columns: minmax(0, 1fr) !important;
+        width: 100% !important;
+      }
+
+      .about-overview .grid-3 > .studio-card,
+      .about-overview .studio-card-stack > .studio-card,
+      .team-grid > .team-card {
+        width: 100% !important;
+        min-width: 0 !important;
+        border-right: 0 !important;
+        border-bottom: 1px solid var(--border) !important;
+        border-radius: 0 !important;
+      }
+
+      .about-overview .grid-3 > .studio-card:last-child,
+      .about-overview .studio-card-stack > .studio-card:last-child,
+      .team-grid > .team-card:last-child {
+        border-bottom: 0 !important;
+      }
+    }
+  </style>
 </head>
 <body>
   <nav class="site-navbar" aria-label="Main navigation">
