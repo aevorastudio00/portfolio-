@@ -4,6 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#11150F">
+  <meta name="description" content="Explore Aevora Studios' web development, e-commerce, WordPress, UI/UX, SEO, and launch support services.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://aevorastudios.is-a.dev/service-detail.html">
   <title>Service — Aevora Studios</title>
   <link rel="icon" href="assets/images/favicon.png" type="image/png" sizes="500x500">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -53,9 +56,12 @@
     const mount = document.getElementById('serviceDetail');
 
     if (!service) {
+      document.querySelector('meta[name="robots"]').content = 'noindex, follow';
       mount.innerHTML = '<div class="page-header"><div class="eyebrow">Service not found</div><h1 class="page-title">Choose a <span>service</span>.</h1><a class="btn-primary" href="services.html">View all services</a></div>';
     } else {
       document.title = `${service.title} — Aevora Studios`;
+      document.querySelector('meta[name="description"]').content = service.summary;
+      document.querySelector('link[rel="canonical"]').href = `${window.location.origin}/service-detail.html?service=${encodeURIComponent(service.id)}`;
       mount.innerHTML = `
         <div class="page-header">
           <div class="eyebrow">${service.number} / ${service.tag}</div>

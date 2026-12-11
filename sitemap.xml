@@ -2,50 +2,58 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://aevorastudios.is-a.dev/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://aevorastudios.is-a.dev/about.html</loc>
     <lastmod>2026-12-11</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://aevorastudios.is-a.dev/projects.html</loc>
-    <lastmod>2026-12-11</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://aevorastudios.is-a.dev/services.html</loc>
     <lastmod>2026-12-11</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://aevorastudios.is-a.dev/service-detail.html?service=web-development</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://aevorastudios.is-a.dev/service-detail.html?service=ecommerce</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://aevorastudios.is-a.dev/service-detail.html?service=wordpress-cms</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://aevorastudios.is-a.dev/service-detail.html?service=ui-ux-design</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://aevorastudios.is-a.dev/service-detail.html?service=seo-growth</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://aevorastudios.is-a.dev/service-detail.html?service=launch-support</loc>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://aevorastudios.is-a.dev/skills.html</loc>
     <lastmod>2026-12-11</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://aevorastudios.is-a.dev/contact.html</loc>
     <lastmod>2026-12-11</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://aevorastudios.is-a.dev/privacy.html</loc>
-    <lastmod>2026-12-11</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://aevorastudios.is-a.dev/terms.html</loc>
-    <lastmod>2026-12-11</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
+    <lastmod>2026-12-12</lastmod>
   </url>
 </urlset>
