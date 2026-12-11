@@ -3990,7 +3990,7 @@
         <p class="form-eyebrow">LET'S MAKE SOMETHING GOOD.<span aria-hidden="true">↗</span></p>
         <label>Your name<input name="name" autocomplete="name" required></label>
         <label>Your email<input name="email" type="email" autocomplete="email" required></label>
-        <label>WhatsApp number <span>(optional)</span><input name="whatsapp" type="tel" autocomplete="tel" inputmode="tel" placeholder="+92 300 1234567"></label>
+        <label>WhatsApp number <span>(optional)</span><input name="whatsapp" type="tel" autocomplete="tel" inputmode="tel"></label>
         <label>What do you need?
           <select name="service" required>
             <option value="">Choose a service</option>
@@ -4092,12 +4092,12 @@
     const projectGroups = document.querySelectorAll('.project-group');
     const projectsSection = document.getElementById('projects');
     const projectStatus = document.getElementById('projectStatus');
+    const projectCategoryNames = { wordpress: 'WordPress', shopify: 'Shopify', custom: 'custom code' };
     projectCards.forEach(card => {
       const categoryLabel = projectCategoryNames[card.dataset.category] || 'Custom code';
       const categoryElement = card.querySelector('.project-category');
       if (categoryElement) categoryElement.textContent = categoryLabel;
     });
-    const projectCategoryNames = { wordpress: 'WordPress', shopify: 'Shopify', custom: 'custom code' };
     const projectCounts = {};
     const customProjectOrder = [
       'Golden Visa Dubai', 'Aurelia Atelier', 'Wellness Way Health', 'Lighthouse Leadership',
