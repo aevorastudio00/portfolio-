@@ -30,7 +30,7 @@
       <li><a href="skills.html">Capabilities</a></li>
       <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
     </ul>
-    <a class="nav-cta" href="contact.html">Let's Talk</a>
+    <a class="nav-cta" href="contact.html#projectForm">Let's Talk</a>
     <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
   </nav>
 
@@ -53,7 +53,10 @@
               <div class="studio-card-icon" style="margin-bottom:0;flex-shrink:0;"><i class="fa-solid fa-phone"></i></div>
               <div>
                 <h3 style="font-size:1rem;">Call or WhatsApp</h3>
-                <a href="tel:+923172807217" style="color:var(--gold-dark);font-weight:600;">+92 317 2807217</a>
+                <div style="display:flex;flex-wrap:wrap;gap:.6rem;">
+                  <a href="tel:+923172807217" style="color:var(--gold-dark);font-weight:600;">Call</a>
+                  <a href="https://wa.me/923172807217?text=Hi%20Aevora%20Studios%2C%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer" style="color:#15803d;font-weight:600;">WhatsApp</a>
+                </div>
               </div>
             </div>
             <div class="studio-card" style="display:flex;align-items:center;gap:1rem;">
@@ -78,29 +81,63 @@
             <p class="form-eyebrow">LET'S MAKE SOMETHING GOOD.<span aria-hidden="true">↗</span></p>
             <div class="form-group">
               <label for="contactName">Your name</label>
-              <input id="contactName" name="name" autocomplete="name" required placeholder="John Doe">
+              <input id="contactName" name="name" autocomplete="name" required placeholder="Your name">
             </div>
             <div class="form-group">
               <label for="contactEmail">Your email</label>
-              <input id="contactEmail" name="email" type="email" autocomplete="email" required placeholder="john@example.com">
+              <input id="contactEmail" name="email" type="email" autocomplete="email" required>
+            </div>
+            <div class="form-group">
+              <label for="contactWhatsApp">WhatsApp number <span aria-label="optional">(optional)</span></label>
+              <input id="contactWhatsApp" name="whatsapp" type="tel" autocomplete="tel" inputmode="tel" placeholder="+92 300 1234567">
             </div>
             <div class="form-group">
               <label for="contactService">What do you need?</label>
               <select id="contactService" name="service" required>
                 <option value="">Choose a service</option>
-                <option>WordPress / Shopify / e-commerce</option>
-                <option>Custom web app / full-stack development</option>
-                <option>Frontend / backend development</option>
-                <option>UI/UX / graphic design</option>
-                <option>Something else</option>
+                <option value="Web Development">Web Development</option>
+                <option value="E-commerce">E-commerce</option>
+                <option value="WordPress & CMS">WordPress & CMS</option>
+                <option value="UI/UX Design">UI/UX Design</option>
+                <option value="SEO & Growth">SEO & Growth</option>
+                <option value="Launch & Care">Launch & Care</option>
+                <option value="Branding">Branding</option>
+                <option value="Frontend / Backend Development">Frontend / Backend Development</option>
+                <option value="Python / Automation">Python / Automation</option>
+                <option value="Something Else">Something Else</option>
               </select>
+            </div>
+            <div class="grid-2" style="gap:1rem;">
+              <div class="form-group">
+                <label for="contactBudget">Estimated budget</label>
+                <select id="contactBudget" name="budget" required>
+                  <option value="">Choose a range</option>
+                  <option>Under $500</option>
+                  <option>$500–$1,500</option>
+                  <option>$1,500–$5,000</option>
+                  <option>$5,000–$10,000</option>
+                  <option>$10,000+</option>
+                  <option>Not sure yet</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="contactTimeline">Ideal timeline</label>
+                <select id="contactTimeline" name="timeline" required>
+                  <option value="">Choose a timeline</option>
+                  <option>As soon as possible</option>
+                  <option>Within 1 month</option>
+                  <option>1–3 months</option>
+                  <option>3–6 months</option>
+                  <option>Flexible</option>
+                </select>
+              </div>
             </div>
             <div class="form-group">
               <label for="contactMessage">Tell us about your project</label>
-              <textarea id="contactMessage" name="message" required rows="5" placeholder="Describe your project, timeline, and budget..."></textarea>
+              <textarea id="contactMessage" name="message" required rows="5" placeholder="Describe your goals, target audience, and required features"></textarea>
             </div>
-            <button class="btn-primary" type="submit"><span>Send your inquiry</span><span aria-hidden="true">↗</span></button>
-            <p style="font-size:0.8rem;color:var(--muted);text-align:center;">This opens your email app with your project details ready to send.</p>
+            <button class="btn-primary" type="submit"><span>Send via WhatsApp</span><span aria-hidden="true">↗</span></button>
+            <p id="formStatus" role="status" aria-live="polite" style="font-size:0.8rem;color:var(--muted);text-align:center;">Opens WhatsApp with your project details ready to send.</p>
           </form>
         </div>
       </div>
@@ -136,13 +173,14 @@
         <p class="footer-note">Available for web and digital projects, wherever you're based.</p>
         <address class="footer-contact">
           <a href="mailto:infoaevora00@gmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i><span>infoaevora00@gmail.com</span></a>
-          <a href="tel:+923172807217"><i class="fa-solid fa-phone" aria-hidden="true"></i><span>+92 317 2807217</span></a>
-          <a href="contact.html"><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>Karachi, Pakistan</span></a>
+          <a href="tel:+923172807217"><i class="fa-solid fa-phone" aria-hidden="true"></i><span>Call +92 317 2807217</span></a>
+          <a href="https://wa.me/923172807217?text=Hi%20Aevora%20Studios%2C%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i><span>WhatsApp</span></a>
+          <a href="https://www.google.com/maps/search/?api=1&query=Karachi%2C%20Pakistan" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>Karachi, Pakistan</span></a>
         </address>
       </div>
     </div>
     <div class="footer-bottom">
-      <span>&copy; 2026 Aevora Studios. Crafted with care in Karachi, Pakistan.</span>
+      <span>&copy; 2026 Aevora Studios. Crafted with care in Karachi, Pakistan. <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></span>
       <a class="footer-cta" href="contact.html">Start a project <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
     </div>
   </footer>
@@ -159,25 +197,32 @@
       navToggle?.setAttribute('aria-expanded', 'false');
     }));
     const requestedService = new URLSearchParams(window.location.search).get('service');
-    const serviceSelections = {
-      'Web Development': 'Custom web app / full-stack development',
-      'E-commerce': 'WordPress / Shopify / e-commerce',
-      'WordPress & CMS': 'WordPress / Shopify / e-commerce',
-      'UI/UX Design': 'UI/UX / graphic design',
-      'SEO & Growth': 'Something else',
-      'Launch & Care': 'Something else'
-    };
-    if (requestedService && Object.prototype.hasOwnProperty.call(serviceSelections, requestedService)) {
-      document.getElementById('contactService').value = serviceSelections[requestedService];
-      document.getElementById('contactMessage').placeholder = `Tell us about your ${requestedService} project, timeline, and budget...`;
+    if (requestedService) {
+      const serviceSelect = document.getElementById('contactService');
+      const matchingOption = Array.from(serviceSelect.options).find(option => option.value === requestedService);
+      if (matchingOption) serviceSelect.value = matchingOption.value;
+      document.getElementById('contactMessage').placeholder = `Tell us about your ${requestedService} project, goals, and required features`;
     }
     document.getElementById('projectForm')?.addEventListener('submit', e => {
       e.preventDefault();
       const f = e.target;
-      const subject = encodeURIComponent(`Project enquiry: ${f.service.value}`);
-      const body = encodeURIComponent(`Name: ${f.name.value}\nEmail: ${f.email.value}\nService: ${f.service.value}\n\nProject details:\n${f.message.value}`);
-      window.location.href = `mailto:infoaevora00@gmail.com?subject=${subject}&body=${body}`;
+      const body = encodeURIComponent([
+        'Hi Aevora Studios,',
+        '',
+        `Name: ${f.name.value}`,
+        `Email: ${f.email.value}`,
+        `WhatsApp: ${f.whatsapp.value || 'Not provided'}`,
+        `Service: ${f.service.value}`,
+        `Budget: ${f.budget.value}`,
+        `Timeline: ${f.timeline.value}`,
+        '',
+        'Project details:',
+        f.message.value
+      ].join('\n'));
+      document.getElementById('formStatus').textContent = 'Opening WhatsApp with your enquiry...';
+      window.open(`https://wa.me/923172807217?text=${body}`, '_blank', 'noopener,noreferrer');
     });
   </script>
+  <script src="enhancements.js"></script>
 </body>
 </html>

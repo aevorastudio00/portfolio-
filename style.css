@@ -53,6 +53,13 @@ img {
   display: block;
 }
 
+.image-load-fallback {
+  min-height: 8rem;
+  object-fit: contain !important;
+  background: #f1f5f9;
+  padding: 1.25rem;
+}
+
 /* ==========================================================================
    Navigation Bar
    ========================================================================== */

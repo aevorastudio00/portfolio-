@@ -119,7 +119,7 @@
         <div class="service-dialog-tags">
           ${service.stack.map(item => `<span>${escapeHtml(item)}</span>`).join("")}
         </div>
-        <a class="service-dialog-cta" href="contact.html">Start a project <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        <a class="service-dialog-cta" href="service-detail.html?service=${encodeURIComponent(service.id)}">View service details <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
       `;
 
       dialog.showModal();

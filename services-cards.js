@@ -43,8 +43,8 @@
       <div class="service-overview-tools" aria-label="Tools and focus areas">
         ${service.stack.map(item => `<span>${escapeHtml(item)}</span>`).join("")}
       </div>
-      <a class="service-overview-cta" href="contact.html?service=${encodeURIComponent(service.title)}#projectForm">
-        Discuss this service <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+      <a class="service-overview-cta" href="service-detail.html?service=${encodeURIComponent(service.id)}">
+        View service details <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
       </a>
     </article>
   `).join("");

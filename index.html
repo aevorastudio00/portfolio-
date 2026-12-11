@@ -3060,7 +3060,7 @@
       <li><a href="skills.html">Capabilities</a></li>
       <li><a href="contact.html">Contact</a></li>
     </ul>
-    <a class="nav-btn" href="contact.html">Let's Talk</a>
+    <a class="nav-btn" href="contact.html#projectForm">Let's Talk</a>
     <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
   </nav>
   <main id="main-content">
@@ -3938,6 +3938,22 @@
     </div>
   </section>
 
+  <!-- SELECTED CLIENT WORK -->
+  <section id="client-work" aria-labelledby="client-work-title">
+    <div class="section-inner">
+      <div class="section-tag reveal">Selected client work</div>
+      <h2 class="section-title reveal" id="client-work-title">Built for <span>real businesses</span></h2>
+      <div class="client-logo-row reveal" aria-label="Selected clients and projects">
+        <a href="https://www.glammaster.co.uk/" target="_blank" rel="noopener noreferrer">Glam Master</a>
+        <a href="https://goodforwellness.com/" target="_blank" rel="noopener noreferrer">Good for Wellness</a>
+        <a href="https://wellnesswayhealth.ae/" target="_blank" rel="noopener noreferrer">Wellness Way Health</a>
+        <a href="https://mavrro.store/" target="_blank" rel="noopener noreferrer">Mavrro</a>
+        <a href="https://lighthouseleadership.today/" target="_blank" rel="noopener noreferrer">Lighthouse Leadership</a>
+      </div>
+      <p class="client-review-note reveal">Public testimonials are not fabricated. Feedback and project-specific reviews can be added here with client approval.</p>
+    </div>
+  </section>
+
   <!-- EXPERIENCE -->
   <section id="experience">
     <div class="section-inner">
@@ -3967,26 +3983,46 @@
         <div class="section-tag">Contact / Collaboration</div>
         <h2 class="section-title">Let’s build something <span>meaningful.</span></h2>
         <p class="contact-copy">Have a project in mind? Tell us what you’re working on, and we can map out the right next
-          step.<br><br>Call or WhatsApp: <a href="tel:+923172807217">+92 317 2807217</a><br>Prefer email? <a
+          step.<br><br><a href="tel:+923172807217">Call +92 317 2807217</a> · <a href="https://wa.me/923172807217?text=Hi%20Aevora%20Studios%2C%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer">WhatsApp</a><br>Prefer email? <a
             href="mailto:infoaevora00@gmail.com">infoaevora00@gmail.com</a><br><span class="contact-response">Typical response: within 24 hours</span></p>
       </div>
       <form class="inquiry-form reveal-right" id="projectForm">
         <p class="form-eyebrow">LET'S MAKE SOMETHING GOOD.<span aria-hidden="true">↗</span></p>
         <label>Your name<input name="name" autocomplete="name" required></label>
         <label>Your email<input name="email" type="email" autocomplete="email" required></label>
+        <label>WhatsApp number <span>(optional)</span><input name="whatsapp" type="tel" autocomplete="tel" inputmode="tel" placeholder="+92 300 1234567"></label>
         <label>What do you need?
           <select name="service" required>
             <option value="">Choose a service</option>
-            <option>WordPress / Shopify / e-commerce</option>
-            <option>Custom web app / full-stack development</option>
-            <option>Frontend / backend development</option>
-            <option>UI/UX / graphic design</option>
-            <option>Something else</option>
+            <option value="Web Development">Web Development</option>
+            <option value="E-commerce">E-commerce</option>
+            <option value="WordPress & CMS">WordPress & CMS</option>
+            <option value="UI/UX Design">UI/UX Design</option>
+            <option value="SEO & Growth">SEO & Growth</option>
+            <option value="Launch & Care">Launch & Care</option>
+            <option value="Branding">Branding</option>
+            <option value="Frontend / Backend Development">Frontend / Backend Development</option>
+            <option value="Python / Automation">Python / Automation</option>
+            <option value="Something Else">Something Else</option>
           </select>
         </label>
-        <label>Tell us about your project<textarea name="message" required></textarea></label>
-        <button type="submit"><span>Send your inquiry</span><span aria-hidden="true">↗</span></button>
-        <p class="form-note">This opens your email app with your project details ready to send.</p>
+        <label>Estimated budget
+          <select name="budget" required>
+            <option value="">Choose a range</option>
+            <option>Under $500</option><option>$500–$1,500</option><option>$1,500–$5,000</option>
+            <option>$5,000–$10,000</option><option>$10,000+</option><option>Not sure yet</option>
+          </select>
+        </label>
+        <label>Ideal timeline
+          <select name="timeline" required>
+            <option value="">Choose a timeline</option>
+            <option>As soon as possible</option><option>Within 1 month</option><option>1–3 months</option>
+            <option>3–6 months</option><option>Flexible</option>
+          </select>
+        </label>
+        <label>Tell us about your project<textarea name="message" required placeholder="Describe your goals, target audience, and required features"></textarea></label>
+        <button type="submit"><span>Send via WhatsApp</span><span aria-hidden="true">↗</span></button>
+        <p class="form-note" id="formStatus" role="status">Opens WhatsApp with your project details ready to send.</p>
       </form>
     </div>
   </section>
@@ -4016,13 +4052,14 @@
         <p class="footer-note">Available for web and digital projects, wherever you're based.</p>
         <address class="footer-contact">
           <a href="mailto:infoaevora00@gmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i><span>infoaevora00@gmail.com</span></a>
-          <a href="tel:+923172807217"><i class="fa-solid fa-phone" aria-hidden="true"></i><span>+92 317 2807217</span></a>
-          <a href="contact.html"><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>Karachi, Pakistan</span></a>
+          <a href="tel:+923172807217"><i class="fa-solid fa-phone" aria-hidden="true"></i><span>Call +92 317 2807217</span></a>
+          <a href="https://wa.me/923172807217?text=Hi%20Aevora%20Studios%2C%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i><span>WhatsApp</span></a>
+          <a href="https://www.google.com/maps/search/?api=1&query=Karachi%2C%20Pakistan" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>Karachi, Pakistan</span></a>
         </address>
       </div>
     </div>
     <div class="footer-bottom">
-      <span>&copy; 2026 Aevora Studios. Crafted with care in Karachi, Pakistan.</span>
+      <span>&copy; 2026 Aevora Studios. Crafted with care in Karachi, Pakistan. <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></span>
       <a class="footer-cta" href="contact.html">Start a project <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
     </div>
   </footer>
@@ -4055,6 +4092,11 @@
     const projectGroups = document.querySelectorAll('.project-group');
     const projectsSection = document.getElementById('projects');
     const projectStatus = document.getElementById('projectStatus');
+    projectCards.forEach(card => {
+      const categoryLabel = projectCategoryNames[card.dataset.category] || 'Custom code';
+      const categoryElement = card.querySelector('.project-category');
+      if (categoryElement) categoryElement.textContent = categoryLabel;
+    });
     const projectCategoryNames = { wordpress: 'WordPress', shopify: 'Shopify', custom: 'custom code' };
     const projectCounts = {};
     const customProjectOrder = [
@@ -4111,14 +4153,33 @@
 
     // PROJECT ENQUIRY
     const projectForm = document.getElementById('projectForm');
+    const requestedService = new URLSearchParams(window.location.search).get('service');
+    if (requestedService) {
+      const serviceSelect = projectForm.querySelector('[name="service"]');
+      const matchingOption = Array.from(serviceSelect.options).find(option => option.value === requestedService);
+      if (matchingOption) {
+        serviceSelect.value = matchingOption.value;
+        projectForm.querySelector('[name="message"]').placeholder = `Tell us about your ${requestedService} project, goals, and required features`;
+      }
+    }
     projectForm.addEventListener('submit', event => {
       event.preventDefault();
       const details = new FormData(projectForm);
-      const subject = encodeURIComponent(`Project enquiry: ${details.get('service')}`);
-      const body = encodeURIComponent(
-        `Name: ${details.get('name')}\nEmail: ${details.get('email')}\nService: ${details.get('service')}\n\nProject details:\n${details.get('message')}`
-      );
-      window.location.href = `mailto:infoaevora00@gmail.com?subject=${subject}&body=${body}`;
+      const body = encodeURIComponent([
+        'Hi Aevora Studios,',
+        '',
+        `Name: ${details.get('name')}`,
+        `Email: ${details.get('email')}`,
+        `WhatsApp: ${details.get('whatsapp') || 'Not provided'}`,
+        `Service: ${details.get('service')}`,
+        `Budget: ${details.get('budget')}`,
+        `Timeline: ${details.get('timeline')}`,
+        '',
+        'Project details:',
+        details.get('message')
+      ].join('\n'));
+      document.getElementById('formStatus').textContent = 'Opening WhatsApp with your enquiry...';
+      window.open(`https://wa.me/923172807217?text=${body}`, '_blank', 'noopener,noreferrer');
     });
 
     const aosTargets = document.querySelectorAll(
@@ -4409,6 +4470,7 @@
   </script>
   <script src="services-data.js"></script>
   <script src="services-diagram.js"></script>
+  <script src="enhancements.js"></script>
 </body>
 
 </html>
