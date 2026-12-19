@@ -1,35 +1,59 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://sitemaps.org">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://aevorastudios.is-a.dev/</loc>
-    <lastmod>2026-12-19</lastmod>
-  </url>
-  <url>
-    <loc>https://is-a.dev</loc>
-    <lastmod>2026-12-19</lastmod>
-  </url>
-  <url>
-    <loc>https://is-a.dev</loc>
-    <lastmod>2026-12-19</lastmod>
-  </url>
-  <url>
-    <loc>https://is-a.dev</loc>
-    <lastmod>2026-12-19</lastmod>
-  </url>
-  <url>
-    <loc>https://is-a.dev</loc>
-    <lastmod>2026-12-19</lastmod>
-  </url>
-  <url>
-    <loc>https://is-a.dev</loc>
-    <lastmod>2026-12-19</lastmod>
-  </url>
-  <url>
-    <loc>https://is-a.dev</loc>
     <lastmod>2026-12-12</lastmod>
   </url>
   <url>
-    <loc>https://is-a.dev</loc>
+    <loc>https://aevorastudios.is-a.dev/about.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://aevorastudios.is-a.dev/projects.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://aevorastudios.is-a.dev/services.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://aevorastudios.is-a.dev/service-detail.html?service=web-development</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://aevorastudios.is-a.dev/service-detail.html?service=ecommerce</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://aevorastudios.is-a.dev/service-detail.html?service=wordpress-cms</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://aevorastudios.is-a.dev/service-detail.html?service=ui-ux-design</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://aevorastudios.is-a.dev/service-detail.html?service=seo-growth</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://aevorastudios.is-a.dev/service-detail.html?service=launch-support</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://aevorastudios.is-a.dev/skills.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://aevorastudios.is-a.dev/contact.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://aevorastudios.is-a.dev/privacy.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://aevorastudios.is-a.dev/terms.html</loc>
     <lastmod>2026-12-12</lastmod>
   </url>
 </urlset>
